@@ -1,0 +1,1 @@
+Redraw the reference changing only rendering style. Keep exact identity, expression, pose, anatomy, framing, clothing, colors, light and all props in place.

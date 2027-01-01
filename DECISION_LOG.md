@@ -21,3 +21,5 @@
 - D018 作業記録（採否変更なし） 旧詳細未移管のため空の実カード配列を維持し、別途60設計枠を再構成。AUDIT_CP003_5.md、data/README.md、data/slots_v0.2.json、tests/check_slots.py、TASK_QUEUE.md、DEVELOPMENT_STATUS.md と本履歴を更新。枠照合・配分集計通過。個別割当と比較条件は未承認、ゲーム試験未実施。
 
 - D019 試作　画風比較のため assets/elf に4原画・プロンプト・評価・合成PDFと生成コードを追加。ART_GUIDELINES と進捗・タスクを更新。縮小表示を検査。実印刷未実施、採用保留。
+
+- D020 ユーザー指示で過剰な装飾を避け人物中心へ変更。ART_GUIDELINES.md、assets/everyday、進捗・タスクを更新。3案縮小確認済み。B推奨は暫定。世界観・画風は未確定。性能・ルール変更なし。
