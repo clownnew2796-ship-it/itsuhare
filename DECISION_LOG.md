@@ -19,3 +19,5 @@
 変更ごとに前後・理由・影響ファイル・テスト・承認状況を記録。
 
 - D018 作業記録（採否変更なし） 旧詳細未移管のため空の実カード配列を維持し、別途60設計枠を再構成。AUDIT_CP003_5.md、data/README.md、data/slots_v0.2.json、tests/check_slots.py、TASK_QUEUE.md、DEVELOPMENT_STATUS.md と本履歴を更新。枠照合・配分集計通過。個別割当と比較条件は未承認、ゲーム試験未実施。
+
+- D019 試作　画風比較のため assets/elf に4原画・プロンプト・評価・合成PDFと生成コードを追加。ART_GUIDELINES と進捗・タスクを更新。縮小表示を検査。実印刷未実施、採用保留。
