@@ -1,0 +1,52 @@
+{
+  "version": "0.2",
+  "status": "provisional",
+  "validated": false,
+  "players": 2,
+  "rounds": 4,
+  "hand_size": 7,
+  "deck_cards": 60,
+  "copies_per_card": 1,
+  "resource_order": [
+    "MAT",
+    "MANA",
+    "KNOW",
+    "REN",
+    "REL"
+  ],
+  "resource_names": {
+    "MAT": "物資",
+    "MANA": "魔力",
+    "KNOW": "知識",
+    "REN": "名声",
+    "REL": "秘宝"
+  },
+  "starter": {
+    "id": "S000",
+    "name": "はじまりの領地",
+    "copies": 2,
+    "production": {
+      "MAT": 2,
+      "MANA": 1,
+      "KNOW": 1,
+      "REN": 0,
+      "REL": 0
+    },
+    "vp": 0,
+    "character_gender": "female"
+  },
+  "surplus_per_wild": 5,
+  "recycle_per_card": 1,
+  "recycle_planned": false,
+  "reuse_deck": false,
+  "production_multiplier": false,
+  "majority_reward": false,
+  "completion_reward": false,
+  "score_types": [
+    "fixed",
+    "count_character"
+  ],
+  "tie": "shared_victory",
+  "card_type": "character",
+  "character_gender": "female"
+}
