@@ -1,0 +1,1048 @@
+{
+  "status": "revision_proposal_not_approved_not_for_runtime",
+  "source_character_blob": "388846244943f21cb33af1ebeb08a43dcf351c6f",
+  "source_commit": "acc65c391e95f9be459738d0ee264d31b1b8b56c",
+  "notes": "差分比較用。data/characters.json/CSVの正本ではない。採用前にユーザー承認とCodex連携形式検証。実年齢・人物別プロンプト未確定。",
+  "characters": [
+    {
+      "id": "C003",
+      "art_id": "A003",
+      "species": "獣人",
+      "gender": "female",
+      "appearance_age": 32,
+      "original_card_name": "街角の時計職人 ミレナ",
+      "proposal": {
+        "card_name": "思い出の時計職人 ミレナ",
+        "title": "思い出の時計職人",
+        "given_name": "ミレナ",
+        "given_name_reading": "ミレナ",
+        "occupation": "時計修理職人",
+        "appeal_primary": "親近感",
+        "personality": "聞き上手でお節介。修理を急かされると頑固になる。",
+        "private_contrast": "自分の店の時計だけは五分遅れている。",
+        "hook": "持ち主の思い出ごと時計を直す。",
+        "visual": {
+          "species_features": "猫系の小さな尖耳と細い尾",
+          "face_shape": "丸みのある輪郭",
+          "eye_shape": "穏やかな丸い目",
+          "hair_style": "ボブ",
+          "hair_color": "茶",
+          "eyes": "琥珀",
+          "build": "標準",
+          "height": "158cm",
+          "clothes": "生成りシャツと革前掛け、耳用開口の作業帽",
+          "scene": "午後の工房、古い懐中時計を手に微笑む。腰上。"
+        },
+        "flavor": "この時計、まだ誰かを待っているみたいね。",
+        "relations": [
+          {
+            "id": "C007",
+            "note": "紬希が作った時計用の布ケースを愛用する。",
+            "status": "candidate"
+          }
+        ]
+      },
+      "performance_reference": {
+        "source_commit": "4af85d55355789c5b0b6b2e5c005cb6d1de7fd7c",
+        "attribute_candidate": "産業",
+        "phase": "early",
+        "role": "producer",
+        "context": "修理と部品再利用で物資を供給",
+        "review": "baseline_only; recheck after template selection"
+      },
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started"
+      }
+    },
+    {
+      "id": "C007",
+      "art_id": "A007",
+      "species": "人間",
+      "gender": "female",
+      "appearance_age": 24,
+      "original_card_name": "織物工房の仕立師 紬希",
+      "proposal": {
+        "card_name": "異種族の仕立師 紬希",
+        "title": "異種族の仕立師",
+        "given_name": "紬希",
+        "given_name_reading": "ツムギ",
+        "occupation": "織物・服飾職人",
+        "appeal_primary": "意外性",
+        "personality": "勝ち気な若手職人。型紙の常識を疑い、試作を繰り返す。",
+        "private_contrast": "服を作るのは得意だが、自分の服選びには迷う。",
+        "hook": "翼や尾があっても、おしゃれを諦めさせない。",
+        "visual": {
+          "species_features": "人間、種族装飾なし",
+          "face_shape": "卵型",
+          "eye_shape": "丸みのある明るい目",
+          "hair_style": "編髪",
+          "hair_color": "黒",
+          "eyes": "緑",
+          "build": "華奢",
+          "height": "154cm",
+          "clothes": "藍の作業着、白シャツ、メジャー",
+          "scene": "春の窓辺で布を広げ得意げに笑う。膝上。"
+        },
+        "flavor": "その翼、隠すんじゃなくて見せようよ。",
+        "relations": [
+          {
+            "id": "C076",
+            "note": "ユリエに試着と翼周辺の着心地の確認を頼む。",
+            "status": "candidate"
+          }
+        ]
+      },
+      "performance_reference": {
+        "source_commit": "4af85d55355789c5b0b6b2e5c005cb6d1de7fd7c",
+        "attribute_candidate": "産業",
+        "phase": "early",
+        "role": "producer",
+        "context": "異種族向けの型紙・技術を蓄積する知識生産",
+        "review": "baseline_only; recheck after template selection"
+      },
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started"
+      }
+    },
+    {
+      "id": "C036",
+      "art_id": "A036",
+      "species": "エルフ",
+      "gender": "female",
+      "appearance_age": 38,
+      "original_card_name": "市電の機関技師 エルネ",
+      "proposal": {
+        "card_name": "始発の機関技師 エルネ",
+        "title": "始発の機関技師",
+        "given_name": "エルネ",
+        "given_name_reading": "エルネ",
+        "occupation": "魔導交通機関技師",
+        "appeal_primary": "専門性",
+        "personality": "寡黙な完璧主義者。故障の音を聞くと口数が増える。",
+        "private_contrast": "休日は乗客として市電の終点まで乗る。",
+        "hook": "始発を守る技師。車両一台ずつの癖を知っている。",
+        "visual": {
+          "species_features": "短く後方へ伸びる尖耳",
+          "face_shape": "やや面長",
+          "eye_shape": "穏やかな切れ長",
+          "hair_style": "結髪",
+          "hair_color": "深緑",
+          "eyes": "青灰",
+          "build": "引き締まった体格",
+          "height": "170cm",
+          "clothes": "紺の整備服、耳を圧迫しない通信具",
+          "scene": "冬の車庫、手袋を外して運転台を点検。環境寄り。"
+        },
+        "flavor": "よし。今日も、定刻に出せる。",
+        "relations": [
+          {
+            "id": "C004",
+            "note": "フィーネと停留所の照明の点検を分担する。",
+            "status": "candidate"
+          }
+        ]
+      },
+      "performance_reference": {
+        "source_commit": "4af85d55355789c5b0b6b2e5c005cb6d1de7fd7c",
+        "attribute_candidate": "産業",
+        "phase": "mid",
+        "role": "hybrid",
+        "context": "交通設備の魔導動力整備と公共的貢献",
+        "review": "baseline_only; recheck after template selection"
+      },
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started"
+      }
+    },
+    {
+      "id": "C060",
+      "art_id": "A060",
+      "species": "エルフ",
+      "gender": "female",
+      "appearance_age": 56,
+      "original_card_name": "工房組合の代表 マルヴァ",
+      "proposal": {
+        "card_name": "工房連盟の代表 マルヴァ",
+        "title": "工房連盟の代表",
+        "given_name": "マルヴァ",
+        "given_name_reading": "マルヴァ",
+        "occupation": "工芸職人組合代表",
+        "appeal_primary": "威厳",
+        "personality": "交渉では一歩も引かない。若手の挑戦には寛容。",
+        "private_contrast": "大の甘党で会議後の菓子選びには真剣。",
+        "hook": "小さな工房が大企業に負けない仕組みを作る。",
+        "visual": {
+          "species_features": "横へ広がる尖耳、小さな耳飾り",
+          "face_shape": "丸みのある成熟した輪郭",
+          "eye_shape": "穏やかで芯のある目",
+          "hair_style": "ショート",
+          "hair_color": "銀灰",
+          "eyes": "青",
+          "build": "ふくよか",
+          "height": "165cm",
+          "clothes": "深緑のジャケット、織物ストール、陶器ブローチ",
+          "scene": "共同工房で椅子に座り見本帳を開く。腰上。"
+        },
+        "flavor": "値段は譲らないわ。あの子たちの仕事だから。",
+        "relations": [
+          {
+            "id": "C007",
+            "note": "若手の試作品を共同受注につなげる支援者。",
+            "status": "candidate"
+          }
+        ]
+      },
+      "performance_reference": {
+        "source_commit": "4af85d55355789c5b0b6b2e5c005cb6d1de7fd7c",
+        "attribute_candidate": "産業",
+        "phase": "late",
+        "role": "count_character",
+        "context": "組合ネットワークを所属総数倍率のフレーバーに対応（数値変更なし）",
+        "review": "baseline_only; recheck after template selection"
+      },
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started"
+      }
+    },
+    {
+      "id": "C004",
+      "art_id": "A004",
+      "species": "竜人",
+      "gender": "female",
+      "appearance_age": 27,
+      "original_card_name": "灯火の魔導職人 フィーネ",
+      "proposal": {
+        "card_name": "灯りの魔導職人 フィーネ",
+        "title": "灯りの魔導職人",
+        "given_name": "フィーネ",
+        "given_name_reading": "フィーネ",
+        "occupation": "魔導灯修理職人",
+        "appeal_primary": "親近感",
+        "personality": "陽気でせっかち。思いつきで作業を始めて後から手順を整える。",
+        "private_contrast": "暗い部屋で一人で過ごすのが苦手。",
+        "hook": "街の帰り道を明るくする小さな魔導灯の職人。",
+        "visual": {
+          "species_features": "短い後向き角、手首に局所的な鱗",
+          "face_shape": "丸顔",
+          "eye_shape": "金色の丸い目",
+          "hair_style": "ショート",
+          "hair_color": "赤褐色",
+          "eyes": "金",
+          "build": "曲線豊か",
+          "height": "160cm",
+          "clothes": "ベージュの作業コート、橙色の手袋",
+          "scene": "冬の夕暮れ、点いた街灯を見上げ満面の笑み。腰上。"
+        },
+        "flavor": "ほら、点いた！　これで帰り道も安心だね。",
+        "relations": [
+          {
+            "id": "C036",
+            "note": "エルネの厳密な点検手順に助けられている。",
+            "status": "candidate"
+          }
+        ]
+      },
+      "performance_reference": {
+        "source_commit": "4af85d55355789c5b0b6b2e5c005cb6d1de7fd7c",
+        "attribute_candidate": "魔導",
+        "phase": "early",
+        "role": "producer",
+        "context": "発光結晶の再生を秘宝生産として解釈",
+        "review": "baseline_only; recheck after template selection"
+      },
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started"
+      }
+    },
+    {
+      "id": "C076",
+      "art_id": "A076",
+      "species": "天使",
+      "gender": "female",
+      "appearance_age": 29,
+      "original_card_name": "魔導具修理士 ユリエ",
+      "proposal": {
+        "card_name": "翼ある修理士 ユリエ",
+        "title": "翼ある修理士",
+        "given_name": "ユリエ",
+        "given_name_reading": "ユリエ",
+        "occupation": "魔導具修理士",
+        "appeal_primary": "専門性",
+        "personality": "控えめな口調だが修理不能という判断には納得するまで食い下がる。",
+        "private_contrast": "休日は中古市で故障品を探す。",
+        "hook": "廃棄寸前の魔導具を持ち主の手に戻す。",
+        "visual": {
+          "species_features": "肩甲部の中型羽毛翼、光輪なし",
+          "face_shape": "卵型",
+          "eye_shape": "やや垂れ目",
+          "hair_style": "ミディアム",
+          "hair_color": "淡金",
+          "eyes": "緑",
+          "build": "華奢",
+          "height": "162cm",
+          "clothes": "翼用開口のある白シャツと灰色ベスト",
+          "scene": "雨の日の窓口、直った魔導具をそっと差し出す。腰上。"
+        },
+        "flavor": "まだ使えます。もう一度だけ、試させてください。",
+        "relations": [
+          {
+            "id": "C033",
+            "note": "セラフィナに珍しい結晶の鑑定を依頼する。",
+            "status": "candidate"
+          }
+        ]
+      },
+      "performance_reference": {
+        "source_commit": "4af85d55355789c5b0b6b2e5c005cb6d1de7fd7c",
+        "attribute_candidate": "魔導",
+        "phase": "early",
+        "role": "hybrid",
+        "context": "魔力回路の復旧を魔力生産・小さな信頼を固定点に対応",
+        "review": "baseline_only; recheck after template selection"
+      },
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started"
+      }
+    },
+    {
+      "id": "C033",
+      "art_id": "A033",
+      "species": "吸血鬼",
+      "gender": "female",
+      "appearance_age": 41,
+      "original_card_name": "夜間結晶の鑑定士 セラフィナ",
+      "proposal": {
+        "card_name": "夜晶の鑑定士 セラフィナ",
+        "title": "夜晶の鑑定士",
+        "given_name": "セラフィナ",
+        "given_name_reading": "セラフィナ",
+        "occupation": "魔導結晶鑑定士",
+        "appeal_primary": "神秘",
+        "personality": "無愛想で皮肉屋。鑑定に関しては一切の曖昧さを許さない。",
+        "private_contrast": "小さな鉱石に愛称を付けて保管している。",
+        "hook": "夜間だけ現れる結晶の模様を読み解く。",
+        "visual": {
+          "species_features": "小さな牙、紅い瞳",
+          "face_shape": "すっきりした面長",
+          "eye_shape": "細い切れ長",
+          "hair_style": "ロング",
+          "hair_color": "黒",
+          "eyes": "紅",
+          "build": "長身細身",
+          "height": "172cm",
+          "clothes": "黒のニット、灰色コート、遮光眼鏡を手元に",
+          "scene": "夜の鑑定室、結晶を傾け目を細める。肩上。"
+        },
+        "flavor": "石は嘘をつかない。持ち主は、たまにつくけれど。",
+        "relations": [
+          {
+            "id": "C076",
+            "note": "ユリエの修理のため希少結晶を見分ける。",
+            "status": "candidate"
+          }
+        ]
+      },
+      "performance_reference": {
+        "source_commit": "4af85d55355789c5b0b6b2e5c005cb6d1de7fd7c",
+        "attribute_candidate": "魔導",
+        "phase": "mid",
+        "role": "producer",
+        "context": "希少魔導結晶の鑑定・再利用を秘宝生産に対応",
+        "review": "baseline_only; recheck after template selection"
+      },
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started"
+      }
+    },
+    {
+      "id": "C148",
+      "art_id": "A148",
+      "species": "悪魔",
+      "gender": "female",
+      "appearance_age": 47,
+      "original_card_name": "街の結界主任 イレーネ",
+      "proposal": {
+        "card_name": "環都の結界主任 イレーネ",
+        "title": "環都の結界主任",
+        "given_name": "イレーネ",
+        "given_name_reading": "イレーネ",
+        "occupation": "都市結界保守主任",
+        "appeal_primary": "威厳",
+        "personality": "厳格で決断が早い。部下の休息時間は自分以上に守る。",
+        "private_contrast": "休日は派手な舞台劇を好む。",
+        "hook": "何事も起きない一日を守る指揮者。",
+        "visual": {
+          "species_features": "小さな後向き角と細い尾",
+          "face_shape": "角のある卵型",
+          "eye_shape": "凛とした切れ長",
+          "hair_style": "結髪",
+          "hair_color": "紫黒",
+          "eyes": "紫",
+          "build": "引き締まった体格",
+          "height": "168cm",
+          "clothes": "紺の実用制服、紫の裏地のコート",
+          "scene": "夜明けの屋上、結界点検の記録を閉じる。環境寄り。"
+        },
+        "flavor": "異常なし。……それが一番いい報告よ。",
+        "relations": [
+          {
+            "id": "C060",
+            "note": "工房連盟に結界設備の保守を相談する。",
+            "status": "candidate"
+          }
+        ]
+      },
+      "performance_reference": {
+        "source_commit": "4af85d55355789c5b0b6b2e5c005cb6d1de7fd7c",
+        "attribute_candidate": "魔導",
+        "phase": "late",
+        "role": "count_character",
+        "context": "協働する専門家の人数が成果につながる倍率のフレーバー",
+        "review": "baseline_only; recheck after template selection"
+      },
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started"
+      }
+    },
+    {
+      "id": "C066",
+      "art_id": "A066",
+      "species": "悪魔",
+      "gender": "female",
+      "appearance_age": 25,
+      "original_card_name": "星を読む観測員 リシア",
+      "proposal": {
+        "card_name": "星待ちの観測員 リシア",
+        "title": "星待ちの観測員",
+        "given_name": "リシア",
+        "given_name_reading": "リシア",
+        "occupation": "天文観測員",
+        "appeal_primary": "神秘",
+        "personality": "夢見がちで粘り強い。星の話になると早口になる。",
+        "private_contrast": "星座の逸話を自作して、オルカに訂正される。",
+        "hook": "雲が晴れる一瞬を待って空の美しさを市民に伝える。",
+        "visual": {
+          "species_features": "細い直立角、翼なし",
+          "face_shape": "丸みのある卵型",
+          "eye_shape": "大きな丸い目",
+          "hair_style": "ミディアム",
+          "hair_color": "青黒",
+          "eyes": "淡紫",
+          "build": "標準",
+          "height": "159cm",
+          "clothes": "濃紺カーディガン、白ニット、星図ノート",
+          "scene": "秋の観測所、望遠鏡から顔を上げる。腰上。"
+        },
+        "flavor": "今夜は待とう。雲の向こうには、ちゃんと星があるから。",
+        "relations": [
+          {
+            "id": "C098",
+            "note": "観測記録をオルカに渡し解析を依頼する。",
+            "status": "candidate"
+          }
+        ]
+      },
+      "performance_reference": {
+        "source_commit": "4af85d55355789c5b0b6b2e5c005cb6d1de7fd7c",
+        "attribute_candidate": "学術",
+        "phase": "early",
+        "role": "producer",
+        "context": "公開観測と解説による名声",
+        "review": "baseline_only; recheck after template selection"
+      },
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started"
+      }
+    },
+    {
+      "id": "C014",
+      "art_id": "A014",
+      "species": "人間",
+      "gender": "female",
+      "appearance_age": 30,
+      "original_card_name": "遺跡の測量士 澪那",
+      "proposal": {
+        "card_name": "古層の測量士 澪那",
+        "title": "古層の測量士",
+        "given_name": "澪那",
+        "given_name_reading": "ミオナ",
+        "occupation": "考古遺跡測量士",
+        "appeal_primary": "専門性",
+        "personality": "大胆で負けず嫌い。測量記録だけは他人にも厳しい。",
+        "private_contrast": "方角は得意なのに旧市街の路地で迷う。",
+        "hook": "古い遺構の価値を正確な記録で残す。",
+        "visual": {
+          "species_features": "人間、種族装飾なし",
+          "face_shape": "すっきりした卵型",
+          "eye_shape": "快活な切れ長",
+          "hair_style": "結髪",
+          "hair_color": "焦茶",
+          "eyes": "茶",
+          "build": "引き締まった体格",
+          "height": "166cm",
+          "clothes": "カーキの調査服、測量ノート",
+          "scene": "春の遺構、しゃがんで測量印を示す。膝上。"
+        },
+        "flavor": "発見は逃げない。だから、先に測る。",
+        "relations": [
+          {
+            "id": "C138",
+            "note": "若葉と遺構の植物資料を調べる。",
+            "status": "candidate"
+          }
+        ]
+      },
+      "performance_reference": {
+        "source_commit": "4af85d55355789c5b0b6b2e5c005cb6d1de7fd7c",
+        "attribute_candidate": "学術",
+        "phase": "early",
+        "role": "producer",
+        "context": "調査・資材整理を物資生産として解釈",
+        "review": "baseline_only; recheck after template selection"
+      },
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started"
+      }
+    },
+    {
+      "id": "C098",
+      "art_id": "A098",
+      "species": "人間",
+      "gender": "female",
+      "appearance_age": 36,
+      "original_card_name": "天文台の研究員 オルカ",
+      "proposal": {
+        "card_name": "星図解析官 オルカ",
+        "title": "星図解析官",
+        "given_name": "オルカ",
+        "given_name_reading": "オルカ",
+        "occupation": "観測データ研究員",
+        "appeal_primary": "専門性",
+        "personality": "論理的で辛口。根拠のない自信には厳しいが失敗は笑わない。",
+        "private_contrast": "手書きの星図は驚くほど絵心がない。",
+        "hook": "観測結果を誰もが使える知識に変える。",
+        "visual": {
+          "species_features": "人間、種族装飾なし",
+          "face_shape": "やや面長",
+          "eye_shape": "穏やかな細い目",
+          "hair_style": "ボブ",
+          "hair_color": "藍",
+          "eyes": "灰",
+          "build": "長身細身",
+          "height": "171cm",
+          "clothes": "淡青シャツ、灰色カーディガン、細い眼鏡",
+          "scene": "夕方の解析室、眼鏡越しに資料を見て口元を緩める。肩上。"
+        },
+        "flavor": "面白い仮説ね。証拠があれば、もっと面白い。",
+        "relations": [
+          {
+            "id": "C066",
+            "note": "リシアの観測を検証し公開資料にまとめる。",
+            "status": "candidate"
+          }
+        ]
+      },
+      "performance_reference": {
+        "source_commit": "4af85d55355789c5b0b6b2e5c005cb6d1de7fd7c",
+        "attribute_candidate": "学術",
+        "phase": "mid",
+        "role": "hybrid",
+        "context": "観測解析による知識生産・研究実績の得点",
+        "review": "baseline_only; recheck after template selection"
+      },
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started"
+      }
+    },
+    {
+      "id": "C138",
+      "art_id": "A138",
+      "species": "人間",
+      "gender": "female",
+      "appearance_age": 52,
+      "original_card_name": "種子庫の植物学者 若葉",
+      "proposal": {
+        "card_name": "百年種子庫の学者 若葉",
+        "title": "百年種子庫の学者",
+        "given_name": "若葉",
+        "given_name_reading": "ワカバ",
+        "occupation": "植物保存研究者",
+        "appeal_primary": "伝説性",
+        "personality": "おおらかで頑固。短期の成果を求められても保存を優先する。",
+        "private_contrast": "新しい園芸用品には目がない。",
+        "hook": "自分が見届けられない未来の花を守る。",
+        "visual": {
+          "species_features": "人間、種族装飾なし",
+          "face_shape": "丸みのある成熟した輪郭",
+          "eye_shape": "柔和な目",
+          "hair_style": "編髪",
+          "hair_color": "白混じりの栗",
+          "eyes": "緑",
+          "build": "ふくよか",
+          "height": "157cm",
+          "clothes": "オリーブの上着、生成りブラウス",
+          "scene": "春の温室、種子ケースを開き穏やかに笑う。膝上。"
+        },
+        "flavor": "私が見られなくても、花は咲くでしょう？",
+        "relations": [
+          {
+            "id": "C014",
+            "note": "澪那の調査資料から古い植物の生育環境を推定する。",
+            "status": "candidate"
+          }
+        ]
+      },
+      "performance_reference": {
+        "source_commit": "4af85d55355789c5b0b6b2e5c005cb6d1de7fd7c",
+        "attribute_candidate": "学術",
+        "phase": "late",
+        "role": "fixed",
+        "context": "保存研究の長期的成果を固定得点として表現",
+        "review": "baseline_only; recheck after template selection"
+      },
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started"
+      }
+    },
+    {
+      "id": "C015",
+      "art_id": "A015",
+      "species": "吸血鬼",
+      "gender": "female",
+      "appearance_age": 43,
+      "original_card_name": "夜間融資の相談員 ベルナ",
+      "proposal": {
+        "card_name": "夜の融資相談員 ベルナ",
+        "title": "夜の融資相談員",
+        "given_name": "ベルナ",
+        "given_name_reading": "ベルナ",
+        "occupation": "地域金融相談員",
+        "appeal_primary": "意外性",
+        "personality": "数字に厳しい現実主義者。熱意のある相手には意外と弱い。",
+        "private_contrast": "商店街の小さな菓子店の新作を楽しみにしている。",
+        "hook": "夜に働く商店の事業計画を、現実的に支える。",
+        "visual": {
+          "species_features": "控えめな牙、赤茶の瞳",
+          "face_shape": "卵型",
+          "eye_shape": "落ち着いた切れ長",
+          "hair_style": "ロング",
+          "hair_color": "葡萄色",
+          "eyes": "赤茶",
+          "build": "曲線豊か",
+          "height": "164cm",
+          "clothes": "チャコールスーツ、淡桃シャツ、万年筆",
+          "scene": "夜の相談窓口、見積書を指しながら片眉を上げる。腰上。"
+        },
+        "flavor": "夢は大事。でも、仕入れ値はもっと大事よ。",
+        "relations": [
+          {
+            "id": "C144",
+            "note": "カトレアの宿の仕入れ相談を担当する。",
+            "status": "candidate"
+          }
+        ]
+      },
+      "performance_reference": {
+        "source_commit": "4af85d55355789c5b0b6b2e5c005cb6d1de7fd7c",
+        "attribute_candidate": "経済",
+        "phase": "early",
+        "role": "producer",
+        "context": "物資の仕入れ支援として生産を解釈",
+        "review": "baseline_only; recheck after template selection"
+      },
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started"
+      }
+    },
+    {
+      "id": "C035",
+      "art_id": "A035",
+      "species": "人工生命体",
+      "gender": "female",
+      "appearance_age": 34,
+      "original_card_name": "港の物流管制官 ノアリス",
+      "proposal": {
+        "card_name": "港湾管制官 ノアリス",
+        "title": "港湾管制官",
+        "given_name": "ノアリス",
+        "given_name_reading": "ノアリス",
+        "occupation": "港湾物流管制官",
+        "appeal_primary": "専門性",
+        "personality": "規則を守る合理主義者。例外が必要なら即座に代案を探す。",
+        "private_contrast": "休みの日には予定を立てず散歩する。",
+        "hook": "混雑した港でも、一隻ずつ安全に迎える。",
+        "visual": {
+          "species_features": "耳後部の通信端子と首元の細い接合線",
+          "face_shape": "整った卵型",
+          "eye_shape": "細めの青緑の目",
+          "hair_style": "ショート",
+          "hair_color": "灰青",
+          "eyes": "青緑",
+          "build": "長身細身",
+          "height": "174cm",
+          "clothes": "紺の業務制服、通信具",
+          "scene": "夏の管制室、窓の外を見ながら指示を出す。腰上。"
+        },
+        "flavor": "順番は守ります。代案なら、三つあります。",
+        "relations": [
+          {
+            "id": "C037",
+            "note": "ナミエと取引記録と入港情報を共有する。",
+            "status": "candidate"
+          }
+        ]
+      },
+      "performance_reference": {
+        "source_commit": "4af85d55355789c5b0b6b2e5c005cb6d1de7fd7c",
+        "attribute_candidate": "経済",
+        "phase": "mid",
+        "role": "hybrid",
+        "context": "港湾運営の信用と実績を名声・得点に対応",
+        "review": "baseline_only; recheck after template selection"
+      },
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started"
+      }
+    },
+    {
+      "id": "C037",
+      "art_id": "A037",
+      "species": "その他",
+      "gender": "female",
+      "appearance_age": 39,
+      "original_card_name": "潮路の会計士 ナミエ",
+      "proposal": {
+        "card_name": "潮路の会計士 ナミエ",
+        "title": "潮路の会計士",
+        "given_name": "ナミエ",
+        "given_name_reading": "ナミエ",
+        "occupation": "港湾会計士",
+        "appeal_primary": "意外性",
+        "personality": "現実的で毒舌気味の冗談好き。複雑な帳簿を解くことが趣味。",
+        "private_contrast": "港の食堂で食事の勘定だけは仲間に任せる。",
+        "hook": "異文化間の取引を誰にでも分かる数字に翻訳する。",
+        "visual": {
+          "species_features": "水棲系候補、鰭状耳と前腕の局所鱗",
+          "face_shape": "やや面長",
+          "eye_shape": "柔らかな切れ長",
+          "hair_style": "結髪",
+          "hair_color": "藍緑",
+          "eyes": "金茶",
+          "build": "標準",
+          "height": "161cm",
+          "clothes": "水色ブラウス、濃灰パンツ、貝殻の髪留め",
+          "scene": "港の事務室、帳簿を閉じていたずらっぽく笑う。腰上。"
+        },
+        "flavor": "数字は泳がせない。魚と違ってね。",
+        "relations": [
+          {
+            "id": "C035",
+            "note": "ノアリスと港の記録の照合を担当する。",
+            "status": "candidate"
+          }
+        ]
+      },
+      "performance_reference": {
+        "source_commit": "4af85d55355789c5b0b6b2e5c005cb6d1de7fd7c",
+        "attribute_candidate": "経済",
+        "phase": "mid",
+        "role": "hybrid",
+        "context": "取引の記録と整理を知識生産・固定点に対応",
+        "review": "baseline_only; recheck after template selection"
+      },
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started"
+      }
+    },
+    {
+      "id": "C144",
+      "art_id": "A144",
+      "species": "竜人",
+      "gender": "female",
+      "appearance_age": 58,
+      "original_card_name": "海辺の宿の女将 カトレア",
+      "proposal": {
+        "card_name": "潮風の宿の女将 カトレア",
+        "title": "潮風の宿の女将",
+        "given_name": "カトレア",
+        "given_name_reading": "カトレア",
+        "occupation": "旅館経営者",
+        "appeal_primary": "親近感",
+        "personality": "豪快で世話焼き。客の無理には遠慮なく小言を言う。",
+        "private_contrast": "常連と卓上遊戯をすると勝つまでやめない。",
+        "hook": "どんな旅人にも、帰る場所のような宿を作る。",
+        "visual": {
+          "species_features": "緩く曲がる角と尾",
+          "face_shape": "幅のある成熟した輪郭",
+          "eye_shape": "温かな垂れ目",
+          "hair_style": "結髪",
+          "hair_color": "黒に銀筋",
+          "eyes": "琥珀",
+          "build": "ふくよか",
+          "height": "163cm",
+          "clothes": "藍の仕事着、朱の前掛け、宿の鍵",
+          "scene": "冬の宿、茶を運び笑いかける。膝上。"
+        },
+        "flavor": "おかえり。まず食べなさい。話はそれから。",
+        "relations": [
+          {
+            "id": "C015",
+            "note": "ベルナに宿の設備更新を相談する。",
+            "status": "candidate"
+          }
+        ]
+      },
+      "performance_reference": {
+        "source_commit": "4af85d55355789c5b0b6b2e5c005cb6d1de7fd7c",
+        "attribute_candidate": "経済",
+        "phase": "late",
+        "role": "fixed",
+        "context": "地域の長期的な信用を固定得点として解釈",
+        "review": "baseline_only; recheck after template selection"
+      },
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started"
+      }
+    },
+    {
+      "id": "C021",
+      "art_id": "A021",
+      "species": "人間",
+      "gender": "female",
+      "appearance_age": 23,
+      "original_card_name": "朝の放送案内人 陽菜乃",
+      "proposal": {
+        "card_name": "朝風のラジオ娘 陽菜乃",
+        "title": "朝風のラジオ娘",
+        "given_name": "陽菜乃",
+        "given_name_reading": "ヒナノ",
+        "occupation": "地域ラジオ司会者",
+        "appeal_primary": "華やかさ",
+        "personality": "好奇心旺盛で負けず嫌い。放送では明るいが本番前は緊張する。",
+        "private_contrast": "録音した自分の声を聞くと照れてしまう。",
+        "hook": "市民の日常を明るくする若手の声。",
+        "visual": {
+          "species_features": "人間、種族装飾なし",
+          "face_shape": "丸顔",
+          "eye_shape": "明るい丸い目",
+          "hair_style": "ミディアム",
+          "hair_color": "桃茶",
+          "eyes": "茶",
+          "build": "華奢",
+          "height": "152cm",
+          "clothes": "黄色ニット、白ブラウス、ヘッドホン",
+          "scene": "春の朝、マイク前で手を振る。肩上。"
+        },
+        "flavor": "おはよう！　今日の街も、きっと面白いよ。",
+        "relations": [
+          {
+            "id": "C058",
+            "note": "エヴァンジュの番組を手伝い進行を学ぶ。",
+            "status": "candidate"
+          }
+        ]
+      },
+      "performance_reference": {
+        "source_commit": "4af85d55355789c5b0b6b2e5c005cb6d1de7fd7c",
+        "attribute_candidate": "社会",
+        "phase": "early",
+        "role": "hybrid",
+        "context": "生活情報を知識・小さな社会的評価を固定点に対応",
+        "review": "baseline_only; recheck after template selection"
+      },
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started"
+      }
+    },
+    {
+      "id": "C045",
+      "art_id": "A045",
+      "species": "天使",
+      "gender": "female",
+      "appearance_age": 35,
+      "original_card_name": "小さな園の先生 アメリア",
+      "proposal": {
+        "card_name": "翼の園の先生 アメリア",
+        "title": "翼の園の先生",
+        "given_name": "アメリア",
+        "given_name_reading": "アメリア",
+        "occupation": "保育士",
+        "appeal_primary": "親近感",
+        "personality": "穏やかだが遊びの発明には熱中する。困った子には根気強い。",
+        "private_contrast": "園芸の腕はまだ初心者で若葉に相談している。",
+        "hook": "種族の違いを遊びの工夫に変える保育士。",
+        "visual": {
+          "species_features": "小型羽毛翼、光輪なし",
+          "face_shape": "柔らかな卵型",
+          "eye_shape": "優しい垂れ目",
+          "hair_style": "編髪",
+          "hair_color": "淡茶",
+          "eyes": "青",
+          "build": "標準",
+          "height": "160cm",
+          "clothes": "翼用開口の前掛け、薄緑カーディガン",
+          "scene": "春の庭で遊具を整える成人本人。膝上。"
+        },
+        "flavor": "できることは、みんな少しずつ違っていいのよ。",
+        "relations": [
+          {
+            "id": "C138",
+            "note": "若葉から庭に植える植物の助言を受ける。",
+            "status": "candidate"
+          }
+        ]
+      },
+      "performance_reference": {
+        "source_commit": "4af85d55355789c5b0b6b2e5c005cb6d1de7fd7c",
+        "attribute_candidate": "社会",
+        "phase": "mid",
+        "role": "fixed",
+        "context": "地域福祉への貢献を固定得点に対応",
+        "review": "baseline_only; recheck after template selection"
+      },
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started"
+      }
+    },
+    {
+      "id": "C125",
+      "art_id": "A125",
+      "species": "獣人",
+      "gender": "female",
+      "appearance_age": 28,
+      "original_card_name": "旅する写真家 シエル",
+      "proposal": {
+        "card_name": "街角を追う写真家 シエル",
+        "title": "街角を追う写真家",
+        "given_name": "シエル",
+        "given_name_reading": "シエル",
+        "occupation": "地域記録写真家",
+        "appeal_primary": "華やかさ",
+        "personality": "自由奔放で行動が早い。気に入った景色には何時間でも粘る。",
+        "private_contrast": "記念撮影を頼まれると自分だけ写り損ねる。",
+        "hook": "普通の一日を忘れられない一枚にする。",
+        "visual": {
+          "species_features": "狐系の縦長耳とふさのある尾",
+          "face_shape": "すっきりした輪郭",
+          "eye_shape": "鋭さのある快活な目",
+          "hair_style": "ショート",
+          "hair_color": "青紫",
+          "eyes": "金",
+          "build": "引き締まった体格",
+          "height": "167cm",
+          "clothes": "カーキジャケット、尾用スリット、デニム、カメラ",
+          "scene": "秋の祭り準備、振り返りながらカメラを構える。膝上。"
+        },
+        "flavor": "今の顔、いいね。撮ってもいい？",
+        "relations": [
+          {
+            "id": "C021",
+            "note": "陽菜乃の街の取材に同行する。",
+            "status": "candidate"
+          }
+        ]
+      },
+      "performance_reference": {
+        "source_commit": "4af85d55355789c5b0b6b2e5c005cb6d1de7fd7c",
+        "attribute_candidate": "社会",
+        "phase": "mid",
+        "role": "hybrid",
+        "context": "魔導写真の技術的な活用を魔力生産、記録の価値を固定点に対応",
+        "review": "baseline_only; recheck after template selection"
+      },
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started"
+      }
+    },
+    {
+      "id": "C058",
+      "art_id": "A058",
+      "species": "人工生命体",
+      "gender": "female",
+      "appearance_age": 46,
+      "original_card_name": "街をつなぐ司会者 エヴァンジュ",
+      "proposal": {
+        "card_name": "対話の司会者 エヴァンジュ",
+        "title": "対話の司会者",
+        "given_name": "エヴァンジュ",
+        "given_name_reading": "エヴァンジュ",
+        "occupation": "公共放送番組司会者",
+        "appeal_primary": "威厳",
+        "personality": "余裕があり聞き上手。誘導的な発言には容赦なく切り返す。",
+        "private_contrast": "自分の趣味の話になると時間を忘れる。",
+        "hook": "互いに異なる意見を持つ人々の声を一つの場につなぐ。",
+        "visual": {
+          "species_features": "耳元の人工素材と指関節の控えめな意匠",
+          "face_shape": "整った成熟した卵型",
+          "eye_shape": "上品な切れ長",
+          "hair_style": "ロング",
+          "hair_color": "銀青",
+          "eyes": "紫",
+          "build": "長身細身",
+          "height": "173cm",
+          "clothes": "ワイン色のジャケット、白シャツ、小型マイク",
+          "scene": "夜の公開収録、相手をまっすぐ見て笑う。腰上。"
+        },
+        "flavor": "結論はまだ結構。あなたの話を聞かせて。",
+        "relations": [
+          {
+            "id": "C021",
+            "note": "陽菜乃の放送の師匠役を務める。",
+            "status": "candidate"
+          }
+        ]
+      },
+      "performance_reference": {
+        "source_commit": "4af85d55355789c5b0b6b2e5c005cb6d1de7fd7c",
+        "attribute_candidate": "社会",
+        "phase": "late",
+        "role": "fixed",
+        "context": "公共的な文化活動の実績を固定得点に対応",
+        "review": "baseline_only; recheck after template selection"
+      },
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started"
+      }
+    }
+  ]
+}
