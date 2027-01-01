@@ -21,3 +21,6 @@
 
 ## CP-CHAR-006（世界観・人物統合候補）
 世界観V0.4、代表20人の願い・成果・短期協力・台詞の比較案、C2性能照合と同期条件を追加。docs/CHARACTER_WORLD_V04.md、docs/CHARACTER_INTEGRATION_V04.md、docs/CHARACTER_SYNC_CP006.md、data/character-flavor-v04-proposal.json を参照。正式採用・表示変更・人物量産・画像生成なし。
+
+## CP-CHAR-007（文明史・伝承候補）
+文明史6区分、伝承4件、社会的摩擦5件を設計し、既存20人の現在の仕事へ関連付けた。docs/CHARACTER_HISTORY_V01.md、docs/CHARACTER_WORLD_TEXTURE_V01.md、data/world-lore-v01-proposal.json を参照。全て未承認。人物・性能台帳と画像は変更しない。次工程は代表人物の魅力比較と評価方法の整備。
