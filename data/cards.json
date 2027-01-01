@@ -1,1 +1,1299 @@
-[]
+[
+  {
+    "id": "C001",
+    "art_id": "A001",
+    "status": "prototype",
+    "gender": "female",
+    "name": "日向 リン",
+    "occupation": "建築士",
+    "species": "悪魔",
+    "phase": "early",
+    "role": "producer",
+    "cost": {
+      "MAT": 2,
+      "MANA": 1
+    },
+    "recycle": "MANA",
+    "production": {
+      "REN": 1
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C002",
+    "art_id": "A002",
+    "status": "prototype",
+    "gender": "female",
+    "name": "白峰 ミオ",
+    "occupation": "陶芸家",
+    "species": "悪魔",
+    "phase": "early",
+    "role": "producer",
+    "cost": {
+      "MANA": 1,
+      "KNOW": 1
+    },
+    "recycle": "MAT",
+    "production": {
+      "MANA": 1
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C003",
+    "art_id": "A003",
+    "status": "prototype",
+    "gender": "female",
+    "name": "日向 アンナ",
+    "occupation": "時計職人",
+    "species": "獣人",
+    "phase": "early",
+    "role": "producer",
+    "cost": {
+      "MAT": 1,
+      "KNOW": 1
+    },
+    "recycle": "MAT",
+    "production": {
+      "MAT": 1
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C004",
+    "art_id": "A004",
+    "status": "prototype",
+    "gender": "female",
+    "name": "緑野 サラ",
+    "occupation": "魔導灯職人",
+    "species": "竜人",
+    "phase": "early",
+    "role": "producer",
+    "cost": {
+      "MAT": 1,
+      "KNOW": 1
+    },
+    "recycle": "REN",
+    "production": {
+      "REL": 1
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C005",
+    "art_id": "A005",
+    "status": "prototype",
+    "gender": "female",
+    "name": "朝凪 リト",
+    "occupation": "使い魔訓練士",
+    "species": "その他",
+    "phase": "early",
+    "role": "producer",
+    "cost": {
+      "MANA": 1,
+      "KNOW": 2
+    },
+    "recycle": "REN",
+    "production": {
+      "MAT": 2
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C006",
+    "art_id": "A006",
+    "status": "prototype",
+    "gender": "female",
+    "name": "黒羽 ユズキ",
+    "occupation": "貿易商",
+    "species": "エルフ",
+    "phase": "early",
+    "role": "producer",
+    "cost": {
+      "MAT": 1,
+      "MANA": 1
+    },
+    "recycle": "MANA",
+    "production": {
+      "MANA": 1
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C007",
+    "art_id": "A007",
+    "status": "prototype",
+    "gender": "female",
+    "name": "星川 ユズキ",
+    "occupation": "織物職人",
+    "species": "人間",
+    "phase": "early",
+    "role": "producer",
+    "cost": {
+      "MAT": 2,
+      "KNOW": 1,
+      "MANA": 1
+    },
+    "recycle": "MAT",
+    "production": {
+      "KNOW": 2
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C008",
+    "art_id": "A008",
+    "status": "prototype",
+    "gender": "female",
+    "name": "雨宮 リン",
+    "occupation": "司書",
+    "species": "エルフ",
+    "phase": "early",
+    "role": "producer",
+    "cost": {
+      "MANA": 1,
+      "MAT": 1,
+      "KNOW": 1
+    },
+    "recycle": "MAT",
+    "production": {
+      "MANA": 2
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C009",
+    "art_id": "A009",
+    "status": "prototype",
+    "gender": "female",
+    "name": "花守 ノエル",
+    "occupation": "考古学者",
+    "species": "悪魔",
+    "phase": "early",
+    "role": "producer",
+    "cost": {
+      "KNOW": 1,
+      "MAT": 2
+    },
+    "recycle": "KNOW",
+    "production": {
+      "MAT": 2
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C010",
+    "art_id": "A010",
+    "status": "prototype",
+    "gender": "female",
+    "name": "朝凪 アンナ",
+    "occupation": "飛行術講師",
+    "species": "人間",
+    "phase": "early",
+    "role": "producer",
+    "cost": {
+      "MAT": 2,
+      "MANA": 1
+    },
+    "recycle": "KNOW",
+    "production": {
+      "REN": 1
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C011",
+    "art_id": "A011",
+    "status": "prototype",
+    "gender": "female",
+    "name": "遠山 アカリ",
+    "occupation": "生花店主",
+    "species": "人間",
+    "phase": "early",
+    "role": "producer",
+    "cost": {
+      "MANA": 2
+    },
+    "recycle": "MAT",
+    "production": {
+      "MANA": 1
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C012",
+    "art_id": "A012",
+    "status": "prototype",
+    "gender": "female",
+    "name": "雪城 アンナ",
+    "occupation": "写真家",
+    "species": "獣人",
+    "phase": "early",
+    "role": "producer",
+    "cost": {
+      "MAT": 2
+    },
+    "recycle": "MAT",
+    "production": {
+      "KNOW": 1
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C013",
+    "art_id": "A013",
+    "status": "prototype",
+    "gender": "female",
+    "name": "緑野 アンナ",
+    "occupation": "保育士",
+    "species": "悪魔",
+    "phase": "early",
+    "role": "producer",
+    "cost": {
+      "MAT": 1,
+      "MANA": 1
+    },
+    "recycle": "MANA",
+    "production": {
+      "MAT": 1
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C014",
+    "art_id": "A014",
+    "status": "prototype",
+    "gender": "female",
+    "name": "春原 ユズキ",
+    "occupation": "考古学者",
+    "species": "人間",
+    "phase": "early",
+    "role": "producer",
+    "cost": {
+      "MAT": 1,
+      "KNOW": 1
+    },
+    "recycle": "REN",
+    "production": {
+      "MAT": 1
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C015",
+    "art_id": "A015",
+    "status": "prototype",
+    "gender": "female",
+    "name": "藤波 サラ",
+    "occupation": "財団総裁",
+    "species": "吸血鬼",
+    "phase": "early",
+    "role": "producer",
+    "cost": {
+      "MANA": 1,
+      "KNOW": 1
+    },
+    "recycle": "KNOW",
+    "production": {
+      "MAT": 1
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C016",
+    "art_id": "A016",
+    "status": "prototype",
+    "gender": "female",
+    "name": "緑野 カナデ",
+    "occupation": "貿易商",
+    "species": "竜人",
+    "phase": "early",
+    "role": "producer",
+    "cost": {
+      "KNOW": 1,
+      "MAT": 1
+    },
+    "recycle": "MANA",
+    "production": {
+      "REN": 1
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C017",
+    "art_id": "A017",
+    "status": "prototype",
+    "gender": "female",
+    "name": "月島 カナデ",
+    "occupation": "銀行員",
+    "species": "人間",
+    "phase": "early",
+    "role": "producer",
+    "cost": {
+      "KNOW": 1,
+      "MAT": 1
+    },
+    "recycle": "MANA",
+    "production": {
+      "KNOW": 1
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C018",
+    "art_id": "A018",
+    "status": "prototype",
+    "gender": "female",
+    "name": "夏目 アンナ",
+    "occupation": "看護師",
+    "species": "獣人",
+    "phase": "early",
+    "role": "producer",
+    "cost": {
+      "KNOW": 1,
+      "MAT": 1,
+      "MANA": 2
+    },
+    "recycle": "KNOW",
+    "production": {
+      "REL": 2
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C019",
+    "art_id": "A019",
+    "status": "prototype",
+    "gender": "female",
+    "name": "夏目 ノエル",
+    "occupation": "数学講師",
+    "species": "獣人",
+    "phase": "early",
+    "role": "producer",
+    "cost": {
+      "MAT": 1,
+      "KNOW": 1,
+      "MANA": 1
+    },
+    "recycle": "REN",
+    "production": {
+      "REN": 1
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C020",
+    "art_id": "A020",
+    "status": "prototype",
+    "gender": "female",
+    "name": "雨宮 サラ",
+    "occupation": "時計職人",
+    "species": "エルフ",
+    "phase": "early",
+    "role": "producer",
+    "cost": {
+      "MAT": 2
+    },
+    "recycle": "KNOW",
+    "production": {
+      "MANA": 1
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C021",
+    "art_id": "A021",
+    "status": "prototype",
+    "gender": "female",
+    "name": "森崎 カナデ",
+    "occupation": "放送司会者",
+    "species": "人間",
+    "phase": "early",
+    "role": "hybrid",
+    "cost": {
+      "MAT": 1,
+      "KNOW": 1
+    },
+    "recycle": "MAT",
+    "production": {
+      "KNOW": 1
+    },
+    "fixed_vp": 1,
+    "count_character": 0
+  },
+  {
+    "id": "C022",
+    "art_id": "A022",
+    "status": "prototype",
+    "gender": "female",
+    "name": "森崎 シオン",
+    "occupation": "飛行術講師",
+    "species": "人間",
+    "phase": "early",
+    "role": "hybrid",
+    "cost": {
+      "KNOW": 2,
+      "MANA": 1,
+      "MAT": 1
+    },
+    "recycle": "KNOW",
+    "production": {
+      "REN": 2
+    },
+    "fixed_vp": 2,
+    "count_character": 0
+  },
+  {
+    "id": "C023",
+    "art_id": "A023",
+    "status": "prototype",
+    "gender": "female",
+    "name": "遠山 ノエル",
+    "occupation": "看護師",
+    "species": "竜人",
+    "phase": "early",
+    "role": "hybrid",
+    "cost": {
+      "MANA": 1,
+      "KNOW": 1
+    },
+    "recycle": "MANA",
+    "production": {
+      "MAT": 1
+    },
+    "fixed_vp": 1,
+    "count_character": 0
+  },
+  {
+    "id": "C024",
+    "art_id": "A024",
+    "status": "prototype",
+    "gender": "female",
+    "name": "夏目 サラ",
+    "occupation": "舞台俳優",
+    "species": "人間",
+    "phase": "early",
+    "role": "hybrid",
+    "cost": {
+      "MAT": 2,
+      "KNOW": 1
+    },
+    "recycle": "KNOW",
+    "production": {
+      "KNOW": 1
+    },
+    "fixed_vp": 1,
+    "count_character": 0
+  },
+  {
+    "id": "C025",
+    "art_id": "A025",
+    "status": "prototype",
+    "gender": "female",
+    "name": "白峰 サラ",
+    "occupation": "生花店主",
+    "species": "獣人",
+    "phase": "mid",
+    "role": "producer",
+    "cost": {
+      "MAT": 2,
+      "MANA": 1,
+      "REN": 2,
+      "REL": 1
+    },
+    "recycle": "MANA",
+    "production": {
+      "MAT": 3
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C026",
+    "art_id": "A026",
+    "status": "prototype",
+    "gender": "female",
+    "name": "雪城 ユズキ",
+    "occupation": "陶芸家",
+    "species": "人間",
+    "phase": "mid",
+    "role": "producer",
+    "cost": {
+      "REN": 1,
+      "MAT": 2,
+      "MANA": 1,
+      "KNOW": 3
+    },
+    "recycle": "MANA",
+    "production": {
+      "MANA": 3
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C027",
+    "art_id": "A027",
+    "status": "prototype",
+    "gender": "female",
+    "name": "秋庭 リン",
+    "occupation": "数学講師",
+    "species": "その他",
+    "phase": "mid",
+    "role": "producer",
+    "cost": {
+      "MAT": 2,
+      "MANA": 2,
+      "REN": 1,
+      "REL": 1
+    },
+    "recycle": "MANA",
+    "production": {
+      "MAT": 3
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C028",
+    "art_id": "A028",
+    "status": "prototype",
+    "gender": "female",
+    "name": "深海 ミオ",
+    "occupation": "数学講師",
+    "species": "天使",
+    "phase": "mid",
+    "role": "producer",
+    "cost": {
+      "MAT": 4,
+      "KNOW": 1
+    },
+    "recycle": "REN",
+    "production": {
+      "REL": 2
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C029",
+    "art_id": "A029",
+    "status": "prototype",
+    "gender": "female",
+    "name": "水瀬 サラ",
+    "occupation": "飛行術講師",
+    "species": "竜人",
+    "phase": "mid",
+    "role": "producer",
+    "cost": {
+      "REN": 1,
+      "MANA": 1,
+      "MAT": 2,
+      "KNOW": 1,
+      "REL": 1
+    },
+    "recycle": "KNOW",
+    "production": {
+      "MAT": 3
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C030",
+    "art_id": "A030",
+    "status": "prototype",
+    "gender": "female",
+    "name": "星川 リト",
+    "occupation": "財団総裁",
+    "species": "獣人",
+    "phase": "mid",
+    "role": "producer",
+    "cost": {
+      "REN": 1,
+      "MAT": 2,
+      "MANA": 2,
+      "REL": 2
+    },
+    "recycle": "REL",
+    "production": {
+      "MANA": 3
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C031",
+    "art_id": "A031",
+    "status": "prototype",
+    "gender": "female",
+    "name": "白峰 リト",
+    "occupation": "使い魔訓練士",
+    "species": "エルフ",
+    "phase": "mid",
+    "role": "producer",
+    "cost": {
+      "REN": 2,
+      "MAT": 2,
+      "KNOW": 1,
+      "MANA": 1
+    },
+    "recycle": "REL",
+    "production": {
+      "MAT": 3
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C032",
+    "art_id": "A032",
+    "status": "prototype",
+    "gender": "female",
+    "name": "朝凪 リン",
+    "occupation": "司書",
+    "species": "エルフ",
+    "phase": "mid",
+    "role": "producer",
+    "cost": {
+      "MANA": 2,
+      "REN": 1,
+      "REL": 2
+    },
+    "recycle": "MANA",
+    "production": {
+      "MANA": 2
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C033",
+    "art_id": "A033",
+    "status": "prototype",
+    "gender": "female",
+    "name": "遠山 ミオ",
+    "occupation": "魔導灯職人",
+    "species": "吸血鬼",
+    "phase": "mid",
+    "role": "producer",
+    "cost": {
+      "REL": 1,
+      "MAT": 3,
+      "KNOW": 1
+    },
+    "recycle": "REL",
+    "production": {
+      "REL": 2
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C034",
+    "art_id": "A034",
+    "status": "prototype",
+    "gender": "female",
+    "name": "雪城 ミオ",
+    "occupation": "魔導灯職人",
+    "species": "人間",
+    "phase": "mid",
+    "role": "producer",
+    "cost": {
+      "REN": 1,
+      "REL": 3,
+      "KNOW": 2
+    },
+    "recycle": "REL",
+    "production": {
+      "MANA": 3
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C035",
+    "art_id": "A035",
+    "status": "prototype",
+    "gender": "female",
+    "name": "春原 リン",
+    "occupation": "港湾管理者",
+    "species": "人工生命体",
+    "phase": "mid",
+    "role": "hybrid",
+    "cost": {
+      "KNOW": 2,
+      "MAT": 1,
+      "REN": 1,
+      "MANA": 1
+    },
+    "recycle": "REN",
+    "production": {
+      "REN": 2
+    },
+    "fixed_vp": 2,
+    "count_character": 0
+  },
+  {
+    "id": "C036",
+    "art_id": "A036",
+    "status": "prototype",
+    "gender": "female",
+    "name": "風間 リト",
+    "occupation": "船舶機関士",
+    "species": "エルフ",
+    "phase": "mid",
+    "role": "hybrid",
+    "cost": {
+      "KNOW": 1,
+      "MANA": 2,
+      "REN": 2
+    },
+    "recycle": "MAT",
+    "production": {
+      "MANA": 2
+    },
+    "fixed_vp": 2,
+    "count_character": 0
+  },
+  {
+    "id": "C037",
+    "art_id": "A037",
+    "status": "prototype",
+    "gender": "female",
+    "name": "夏目 ミオ",
+    "occupation": "会計士",
+    "species": "その他",
+    "phase": "mid",
+    "role": "hybrid",
+    "cost": {
+      "MANA": 2,
+      "REL": 3,
+      "KNOW": 2
+    },
+    "recycle": "MANA",
+    "production": {
+      "KNOW": 3
+    },
+    "fixed_vp": 4,
+    "count_character": 0
+  },
+  {
+    "id": "C038",
+    "art_id": "A038",
+    "status": "prototype",
+    "gender": "female",
+    "name": "夏目 シオン",
+    "occupation": "数学講師",
+    "species": "エルフ",
+    "phase": "mid",
+    "role": "hybrid",
+    "cost": {
+      "MANA": 2,
+      "MAT": 2,
+      "KNOW": 3
+    },
+    "recycle": "MAT",
+    "production": {
+      "MANA": 3
+    },
+    "fixed_vp": 4,
+    "count_character": 0
+  },
+  {
+    "id": "C039",
+    "art_id": "A039",
+    "status": "prototype",
+    "gender": "female",
+    "name": "橘 リト",
+    "occupation": "船舶機関士",
+    "species": "天使",
+    "phase": "mid",
+    "role": "hybrid",
+    "cost": {
+      "KNOW": 4,
+      "MAT": 2
+    },
+    "recycle": "KNOW",
+    "production": {
+      "KNOW": 2
+    },
+    "fixed_vp": 3,
+    "count_character": 0
+  },
+  {
+    "id": "C040",
+    "art_id": "A040",
+    "status": "prototype",
+    "gender": "female",
+    "name": "深海 アカリ",
+    "occupation": "交通案内員",
+    "species": "人間",
+    "phase": "mid",
+    "role": "hybrid",
+    "cost": {
+      "MAT": 2,
+      "MANA": 1,
+      "REN": 1,
+      "REL": 1,
+      "KNOW": 2
+    },
+    "recycle": "REN",
+    "production": {
+      "MAT": 3
+    },
+    "fixed_vp": 4,
+    "count_character": 0
+  },
+  {
+    "id": "C041",
+    "art_id": "A041",
+    "status": "prototype",
+    "gender": "female",
+    "name": "春原 カナデ",
+    "occupation": "時計職人",
+    "species": "人間",
+    "phase": "mid",
+    "role": "hybrid",
+    "cost": {
+      "MANA": 4,
+      "MAT": 2,
+      "KNOW": 1
+    },
+    "recycle": "REL",
+    "production": {
+      "REN": 3
+    },
+    "fixed_vp": 4,
+    "count_character": 0
+  },
+  {
+    "id": "C042",
+    "art_id": "A042",
+    "status": "prototype",
+    "gender": "female",
+    "name": "花守 サラ",
+    "occupation": "鉄道整備士",
+    "species": "人間",
+    "phase": "mid",
+    "role": "hybrid",
+    "cost": {
+      "MANA": 3,
+      "REN": 1,
+      "MAT": 1,
+      "KNOW": 1
+    },
+    "recycle": "MAT",
+    "production": {
+      "KNOW": 2
+    },
+    "fixed_vp": 3,
+    "count_character": 0
+  },
+  {
+    "id": "C043",
+    "art_id": "A043",
+    "status": "prototype",
+    "gender": "female",
+    "name": "風間 アカリ",
+    "occupation": "魔導灯職人",
+    "species": "人間",
+    "phase": "mid",
+    "role": "fixed",
+    "cost": {
+      "MANA": 2,
+      "REN": 1,
+      "MAT": 1,
+      "KNOW": 1,
+      "REL": 1
+    },
+    "recycle": "REN",
+    "production": {},
+    "fixed_vp": 5,
+    "count_character": 0
+  },
+  {
+    "id": "C044",
+    "art_id": "A044",
+    "status": "prototype",
+    "gender": "female",
+    "name": "森崎 ノエル",
+    "occupation": "司書",
+    "species": "人工生命体",
+    "phase": "mid",
+    "role": "fixed",
+    "cost": {
+      "MANA": 2,
+      "KNOW": 1,
+      "REN": 1,
+      "MAT": 1
+    },
+    "recycle": "REL",
+    "production": {},
+    "fixed_vp": 4,
+    "count_character": 0
+  },
+  {
+    "id": "C045",
+    "art_id": "A045",
+    "status": "prototype",
+    "gender": "female",
+    "name": "藤波 ノエル",
+    "occupation": "保育士",
+    "species": "天使",
+    "phase": "mid",
+    "role": "fixed",
+    "cost": {
+      "MANA": 1,
+      "REN": 1,
+      "MAT": 3,
+      "REL": 1
+    },
+    "recycle": "REL",
+    "production": {},
+    "fixed_vp": 5,
+    "count_character": 0
+  },
+  {
+    "id": "C046",
+    "art_id": "A046",
+    "status": "prototype",
+    "gender": "female",
+    "name": "橘 アカリ",
+    "occupation": "写真家",
+    "species": "人間",
+    "phase": "mid",
+    "role": "fixed",
+    "cost": {
+      "REN": 1,
+      "MAT": 3,
+      "KNOW": 1,
+      "MANA": 1
+    },
+    "recycle": "KNOW",
+    "production": {},
+    "fixed_vp": 5,
+    "count_character": 0
+  },
+  {
+    "id": "C047",
+    "art_id": "A047",
+    "status": "prototype",
+    "gender": "female",
+    "name": "遠山 サラ",
+    "occupation": "精霊通訳士",
+    "species": "人工生命体",
+    "phase": "late",
+    "role": "hybrid",
+    "cost": {
+      "REN": 1,
+      "MAT": 1,
+      "MANA": 3,
+      "REL": 1,
+      "KNOW": 2
+    },
+    "recycle": "KNOW",
+    "production": {
+      "KNOW": 1
+    },
+    "fixed_vp": 6,
+    "count_character": 0
+  },
+  {
+    "id": "C048",
+    "art_id": "A048",
+    "status": "prototype",
+    "gender": "female",
+    "name": "春原 アカリ",
+    "occupation": "司書",
+    "species": "獣人",
+    "phase": "late",
+    "role": "hybrid",
+    "cost": {
+      "MANA": 2,
+      "REN": 2,
+      "KNOW": 1,
+      "MAT": 3,
+      "REL": 1
+    },
+    "recycle": "MAT",
+    "production": {
+      "REL": 1
+    },
+    "fixed_vp": 7,
+    "count_character": 0
+  },
+  {
+    "id": "C049",
+    "art_id": "A049",
+    "status": "prototype",
+    "gender": "female",
+    "name": "星川 ノエル",
+    "occupation": "市場仲買人",
+    "species": "人間",
+    "phase": "late",
+    "role": "fixed",
+    "cost": {
+      "MAT": 3,
+      "REN": 3,
+      "KNOW": 1,
+      "REL": 1
+    },
+    "recycle": "MAT",
+    "production": {},
+    "fixed_vp": 10,
+    "count_character": 0
+  },
+  {
+    "id": "C050",
+    "art_id": "A050",
+    "status": "prototype",
+    "gender": "female",
+    "name": "秋庭 カナデ",
+    "occupation": "舞台俳優",
+    "species": "獣人",
+    "phase": "late",
+    "role": "fixed",
+    "cost": {
+      "REN": 3,
+      "REL": 4,
+      "MAT": 2
+    },
+    "recycle": "MANA",
+    "production": {},
+    "fixed_vp": 11,
+    "count_character": 0
+  },
+  {
+    "id": "C051",
+    "art_id": "A051",
+    "status": "prototype",
+    "gender": "female",
+    "name": "雨宮 ユズキ",
+    "occupation": "魔導灯職人",
+    "species": "吸血鬼",
+    "phase": "late",
+    "role": "fixed",
+    "cost": {
+      "MAT": 1,
+      "KNOW": 4,
+      "REN": 3,
+      "MANA": 1
+    },
+    "recycle": "MAT",
+    "production": {},
+    "fixed_vp": 11,
+    "count_character": 0
+  },
+  {
+    "id": "C052",
+    "art_id": "A052",
+    "status": "prototype",
+    "gender": "female",
+    "name": "橘 アンナ",
+    "occupation": "司書",
+    "species": "竜人",
+    "phase": "late",
+    "role": "fixed",
+    "cost": {
+      "KNOW": 1,
+      "MAT": 2,
+      "MANA": 2,
+      "REL": 3,
+      "REN": 1
+    },
+    "recycle": "REN",
+    "production": {},
+    "fixed_vp": 11,
+    "count_character": 0
+  },
+  {
+    "id": "C053",
+    "art_id": "A053",
+    "status": "prototype",
+    "gender": "female",
+    "name": "藤波 リン",
+    "occupation": "船舶機関士",
+    "species": "吸血鬼",
+    "phase": "late",
+    "role": "fixed",
+    "cost": {
+      "MAT": 3,
+      "MANA": 5,
+      "REL": 1,
+      "KNOW": 1
+    },
+    "recycle": "MANA",
+    "production": {},
+    "fixed_vp": 12,
+    "count_character": 0
+  },
+  {
+    "id": "C054",
+    "art_id": "A054",
+    "status": "prototype",
+    "gender": "female",
+    "name": "秋庭 アカリ",
+    "occupation": "使い魔訓練士",
+    "species": "人間",
+    "phase": "late",
+    "role": "fixed",
+    "cost": {
+      "REN": 3,
+      "MANA": 3,
+      "MAT": 2,
+      "REL": 1
+    },
+    "recycle": "MAT",
+    "production": {},
+    "fixed_vp": 11,
+    "count_character": 0
+  },
+  {
+    "id": "C055",
+    "art_id": "A055",
+    "status": "prototype",
+    "gender": "female",
+    "name": "雪城 ノエル",
+    "occupation": "貿易商",
+    "species": "その他",
+    "phase": "late",
+    "role": "fixed",
+    "cost": {
+      "REL": 2,
+      "MAT": 2,
+      "KNOW": 2,
+      "REN": 3
+    },
+    "recycle": "MAT",
+    "production": {},
+    "fixed_vp": 11,
+    "count_character": 0
+  },
+  {
+    "id": "C056",
+    "art_id": "A056",
+    "status": "prototype",
+    "gender": "female",
+    "name": "橘 ユズキ",
+    "occupation": "生花店主",
+    "species": "悪魔",
+    "phase": "late",
+    "role": "fixed",
+    "cost": {
+      "MANA": 3,
+      "MAT": 1,
+      "REL": 2,
+      "REN": 2,
+      "KNOW": 1
+    },
+    "recycle": "REN",
+    "production": {},
+    "fixed_vp": 11,
+    "count_character": 0
+  },
+  {
+    "id": "C057",
+    "art_id": "A057",
+    "status": "prototype",
+    "gender": "female",
+    "name": "橘 カナデ",
+    "occupation": "看護師",
+    "species": "天使",
+    "phase": "late",
+    "role": "fixed",
+    "cost": {
+      "REN": 2,
+      "MAT": 2,
+      "MANA": 1,
+      "KNOW": 3
+    },
+    "recycle": "MANA",
+    "production": {},
+    "fixed_vp": 10,
+    "count_character": 0
+  },
+  {
+    "id": "C058",
+    "art_id": "A058",
+    "status": "prototype",
+    "gender": "female",
+    "name": "黒羽 カナデ",
+    "occupation": "放送司会者",
+    "species": "人工生命体",
+    "phase": "late",
+    "role": "fixed",
+    "cost": {
+      "REL": 2,
+      "MANA": 4,
+      "MAT": 1,
+      "KNOW": 1
+    },
+    "recycle": "MAT",
+    "production": {},
+    "fixed_vp": 10,
+    "count_character": 0
+  },
+  {
+    "id": "C059",
+    "art_id": "A059",
+    "status": "prototype",
+    "gender": "female",
+    "name": "朝凪 アカリ",
+    "occupation": "植物学者",
+    "species": "人間",
+    "phase": "late",
+    "role": "count_character",
+    "cost": {
+      "MAT": 2,
+      "MANA": 3,
+      "KNOW": 2,
+      "REN": 2
+    },
+    "recycle": "REL",
+    "production": {},
+    "fixed_vp": 0,
+    "count_character": 1
+  },
+  {
+    "id": "C060",
+    "art_id": "A060",
+    "status": "prototype",
+    "gender": "female",
+    "name": "藤波 シオン",
+    "occupation": "陶芸家",
+    "species": "エルフ",
+    "phase": "late",
+    "role": "count_character",
+    "cost": {
+      "KNOW": 4,
+      "MANA": 3,
+      "REN": 2,
+      "MAT": 1
+    },
+    "recycle": "KNOW",
+    "production": {},
+    "fixed_vp": 0,
+    "count_character": 1
+  }
+]

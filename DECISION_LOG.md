@@ -27,3 +27,5 @@
 - D021 ユーザー指定の添付1を描画基準に採用し添付2を除外。日常表現と描画品質を両立するため ART_GUIDELINES.md と assets/everyday の共通文・除外文を更新。旧文を隔離。3人の試作と縮小検査を記録。進捗・タスク更新。個別絵と量産は未承認。
 
 - D022 ゲーム性監査。配札と連鎖・得点の条件を GAMEPLAY_AUDIT.md、tests/gameplay_audit.py に記録。進捗・タスク更新。配札計算と枠照合のみ実施。ルール・性能の変更なし。
+
+- D023 ユーザー指示で200枚全体設計を先行、60枚で動作確認。150枚は中間比較。README、ROADMAP、DESIGN_MASTER、CARD_DESIGN、data、tools/build_pool.py、tests/check_pool.py、進捗・タスクを更新。配分・仮性能は未承認。静的検査済み。基本ルール・アート変更なし。
