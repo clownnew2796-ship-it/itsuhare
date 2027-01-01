@@ -1,0 +1,1470 @@
+{
+  "profile": "R0",
+  "status": "experiment",
+  "templates": {
+    "PT001": {
+      "cost": {
+        "MAT": 1,
+        "KNOW": 1
+      },
+      "production": {
+        "MAT": 1
+      },
+      "recycle": "MAT",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT002": {
+      "cost": {
+        "MAT": 1,
+        "KNOW": 1
+      },
+      "production": {
+        "REL": 1
+      },
+      "recycle": "REN",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT003": {
+      "cost": {
+        "MAT": 1,
+        "MANA": 1
+      },
+      "production": {
+        "MANA": 1
+      },
+      "recycle": "MANA",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT004": {
+      "cost": {
+        "MAT": 2,
+        "KNOW": 1,
+        "MANA": 1
+      },
+      "production": {
+        "KNOW": 2
+      },
+      "recycle": "MAT",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT005": {
+      "cost": {
+        "MANA": 1,
+        "MAT": 1,
+        "KNOW": 1
+      },
+      "production": {
+        "MANA": 2
+      },
+      "recycle": "MAT",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT006": {
+      "cost": {
+        "MAT": 1,
+        "KNOW": 1
+      },
+      "production": {
+        "MAT": 1
+      },
+      "recycle": "REN",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT007": {
+      "cost": {
+        "MANA": 1,
+        "KNOW": 1
+      },
+      "production": {
+        "MAT": 1
+      },
+      "recycle": "KNOW",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT008": {
+      "cost": {
+        "KNOW": 1,
+        "MAT": 1,
+        "MANA": 2
+      },
+      "production": {
+        "REL": 2
+      },
+      "recycle": "KNOW",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT009": {
+      "cost": {
+        "MAT": 1,
+        "KNOW": 1
+      },
+      "production": {
+        "KNOW": 1
+      },
+      "recycle": "MAT",
+      "fixed_vp": 1,
+      "count_character": 0
+    },
+    "PT010": {
+      "cost": {
+        "MAT": 2,
+        "KNOW": 1
+      },
+      "production": {
+        "KNOW": 1
+      },
+      "recycle": "KNOW",
+      "fixed_vp": 1,
+      "count_character": 0
+    },
+    "PT011": {
+      "cost": {
+        "MAT": 2,
+        "MANA": 1,
+        "REN": 2,
+        "REL": 1
+      },
+      "production": {
+        "MAT": 3
+      },
+      "recycle": "MANA",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT012": {
+      "cost": {
+        "REN": 1,
+        "MANA": 1,
+        "MAT": 2,
+        "KNOW": 1,
+        "REL": 1
+      },
+      "production": {
+        "MAT": 3
+      },
+      "recycle": "KNOW",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT013": {
+      "cost": {
+        "REN": 1,
+        "MAT": 2,
+        "MANA": 2,
+        "REL": 2
+      },
+      "production": {
+        "MANA": 3
+      },
+      "recycle": "REL",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT014": {
+      "cost": {
+        "REL": 1,
+        "MAT": 3,
+        "KNOW": 1
+      },
+      "production": {
+        "REL": 2
+      },
+      "recycle": "REL",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT015": {
+      "cost": {
+        "KNOW": 2,
+        "MAT": 1,
+        "REN": 1,
+        "MANA": 1
+      },
+      "production": {
+        "REN": 2
+      },
+      "recycle": "REN",
+      "fixed_vp": 2,
+      "count_character": 0
+    },
+    "PT016": {
+      "cost": {
+        "KNOW": 1,
+        "MANA": 2,
+        "REN": 2
+      },
+      "production": {
+        "MANA": 2
+      },
+      "recycle": "MAT",
+      "fixed_vp": 2,
+      "count_character": 0
+    },
+    "PT017": {
+      "cost": {
+        "MANA": 2,
+        "REL": 3,
+        "KNOW": 2
+      },
+      "production": {
+        "KNOW": 3
+      },
+      "recycle": "MANA",
+      "fixed_vp": 4,
+      "count_character": 0
+    },
+    "PT018": {
+      "cost": {
+        "MAT": 2,
+        "MANA": 1,
+        "REN": 1,
+        "REL": 1,
+        "KNOW": 2
+      },
+      "production": {
+        "MAT": 3
+      },
+      "recycle": "REN",
+      "fixed_vp": 4,
+      "count_character": 0
+    },
+    "PT019": {
+      "cost": {
+        "MANA": 3,
+        "REN": 1,
+        "MAT": 1,
+        "KNOW": 1
+      },
+      "production": {
+        "KNOW": 2
+      },
+      "recycle": "MAT",
+      "fixed_vp": 3,
+      "count_character": 0
+    },
+    "PT020": {
+      "cost": {
+        "MANA": 2,
+        "REN": 1,
+        "MAT": 1,
+        "KNOW": 1,
+        "REL": 1
+      },
+      "production": {},
+      "recycle": "REN",
+      "fixed_vp": 5,
+      "count_character": 0
+    },
+    "PT021": {
+      "cost": {
+        "MANA": 2,
+        "KNOW": 1,
+        "REN": 1,
+        "MAT": 1
+      },
+      "production": {},
+      "recycle": "REL",
+      "fixed_vp": 4,
+      "count_character": 0
+    },
+    "PT022": {
+      "cost": {
+        "MANA": 1,
+        "REN": 1,
+        "MAT": 3,
+        "REL": 1
+      },
+      "production": {},
+      "recycle": "REL",
+      "fixed_vp": 5,
+      "count_character": 0
+    },
+    "PT023": {
+      "cost": {
+        "REN": 1,
+        "MAT": 3,
+        "KNOW": 1,
+        "MANA": 1
+      },
+      "production": {},
+      "recycle": "KNOW",
+      "fixed_vp": 5,
+      "count_character": 0
+    },
+    "PT024": {
+      "cost": {
+        "REN": 1,
+        "MAT": 1,
+        "MANA": 3,
+        "REL": 1,
+        "KNOW": 2
+      },
+      "production": {
+        "KNOW": 1
+      },
+      "recycle": "KNOW",
+      "fixed_vp": 6,
+      "count_character": 0
+    },
+    "PT025": {
+      "cost": {
+        "MAT": 3,
+        "REN": 3,
+        "KNOW": 1,
+        "REL": 1
+      },
+      "production": {},
+      "recycle": "MAT",
+      "fixed_vp": 10,
+      "count_character": 0
+    },
+    "PT026": {
+      "cost": {
+        "MAT": 1,
+        "KNOW": 4,
+        "REN": 3,
+        "MANA": 1
+      },
+      "production": {},
+      "recycle": "MAT",
+      "fixed_vp": 11,
+      "count_character": 0
+    },
+    "PT027": {
+      "cost": {
+        "KNOW": 1,
+        "MAT": 2,
+        "MANA": 2,
+        "REL": 3,
+        "REN": 1
+      },
+      "production": {},
+      "recycle": "REN",
+      "fixed_vp": 11,
+      "count_character": 0
+    },
+    "PT028": {
+      "cost": {
+        "REN": 3,
+        "MANA": 3,
+        "MAT": 2,
+        "REL": 1
+      },
+      "production": {},
+      "recycle": "MAT",
+      "fixed_vp": 11,
+      "count_character": 0
+    },
+    "PT029": {
+      "cost": {
+        "REL": 2,
+        "MAT": 2,
+        "KNOW": 2,
+        "REN": 3
+      },
+      "production": {},
+      "recycle": "MAT",
+      "fixed_vp": 11,
+      "count_character": 0
+    },
+    "PT030": {
+      "cost": {
+        "MANA": 3,
+        "MAT": 1,
+        "REL": 2,
+        "REN": 2,
+        "KNOW": 1
+      },
+      "production": {},
+      "recycle": "REN",
+      "fixed_vp": 11,
+      "count_character": 0
+    },
+    "PT031": {
+      "cost": {
+        "REN": 2,
+        "MAT": 2,
+        "MANA": 1,
+        "KNOW": 3
+      },
+      "production": {},
+      "recycle": "MANA",
+      "fixed_vp": 10,
+      "count_character": 0
+    },
+    "PT032": {
+      "cost": {
+        "REL": 2,
+        "MANA": 4,
+        "MAT": 1,
+        "KNOW": 1
+      },
+      "production": {},
+      "recycle": "MAT",
+      "fixed_vp": 10,
+      "count_character": 0
+    },
+    "PT033": {
+      "cost": {
+        "MAT": 2,
+        "MANA": 3,
+        "KNOW": 2,
+        "REN": 2
+      },
+      "production": {},
+      "recycle": "REL",
+      "fixed_vp": 0,
+      "count_character": 1
+    },
+    "PT034": {
+      "cost": {
+        "KNOW": 4,
+        "MANA": 3,
+        "REN": 2,
+        "MAT": 1
+      },
+      "production": {},
+      "recycle": "KNOW",
+      "fixed_vp": 0,
+      "count_character": 1
+    },
+    "PT035": {
+      "cost": {
+        "MAT": 1,
+        "MANA": 1
+      },
+      "production": {
+        "KNOW": 1
+      },
+      "recycle": "MANA",
+      "fixed_vp": 1,
+      "count_character": 0
+    },
+    "PT036": {
+      "cost": {
+        "KNOW": 2
+      },
+      "production": {
+        "REN": 1
+      },
+      "recycle": "MANA",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT037": {
+      "cost": {
+        "MANA": 2,
+        "MAT": 1
+      },
+      "production": {
+        "MANA": 2
+      },
+      "recycle": "MANA",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT038": {
+      "cost": {
+        "MANA": 2,
+        "MAT": 1,
+        "KNOW": 1
+      },
+      "production": {
+        "MANA": 2
+      },
+      "recycle": "MAT",
+      "fixed_vp": 2,
+      "count_character": 0
+    },
+    "PT039": {
+      "cost": {
+        "KNOW": 1,
+        "MANA": 1,
+        "MAT": 1
+      },
+      "production": {
+        "KNOW": 2
+      },
+      "recycle": "MANA",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT040": {
+      "cost": {
+        "KNOW": 1,
+        "MAT": 1
+      },
+      "production": {
+        "REN": 1
+      },
+      "recycle": "REL",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT041": {
+      "cost": {
+        "MANA": 2
+      },
+      "production": {
+        "MAT": 1
+      },
+      "recycle": "REN",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT042": {
+      "cost": {
+        "KNOW": 1,
+        "MANA": 1
+      },
+      "production": {
+        "REL": 1
+      },
+      "recycle": "MAT",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT043": {
+      "cost": {
+        "MAT": 2,
+        "KNOW": 1
+      },
+      "production": {
+        "REN": 1
+      },
+      "recycle": "MAT",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT044": {
+      "cost": {
+        "KNOW": 2
+      },
+      "production": {
+        "MANA": 1
+      },
+      "recycle": "MANA",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT045": {
+      "cost": {
+        "MAT": 1,
+        "KNOW": 2,
+        "MANA": 1
+      },
+      "production": {
+        "MAT": 2
+      },
+      "recycle": "MAT",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT046": {
+      "cost": {
+        "MANA": 1,
+        "KNOW": 1,
+        "MAT": 1
+      },
+      "production": {
+        "KNOW": 2
+      },
+      "recycle": "REN",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT047": {
+      "cost": {
+        "REN": 2,
+        "MAT": 4,
+        "KNOW": 1
+      },
+      "production": {
+        "KNOW": 3
+      },
+      "recycle": "REL",
+      "fixed_vp": 4,
+      "count_character": 0
+    },
+    "PT048": {
+      "cost": {
+        "MAT": 1,
+        "KNOW": 3,
+        "REN": 1
+      },
+      "production": {
+        "KNOW": 2
+      },
+      "recycle": "MANA",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT049": {
+      "cost": {
+        "REL": 1,
+        "MAT": 1,
+        "KNOW": 1,
+        "MANA": 2
+      },
+      "production": {
+        "REN": 2
+      },
+      "recycle": "KNOW",
+      "fixed_vp": 2,
+      "count_character": 0
+    },
+    "PT050": {
+      "cost": {
+        "KNOW": 2,
+        "MANA": 1,
+        "MAT": 3,
+        "REN": 1
+      },
+      "production": {},
+      "recycle": "MANA",
+      "fixed_vp": 6,
+      "count_character": 0
+    },
+    "PT051": {
+      "cost": {
+        "MAT": 2,
+        "KNOW": 4,
+        "MANA": 1
+      },
+      "production": {
+        "MAT": 3
+      },
+      "recycle": "KNOW",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT052": {
+      "cost": {
+        "MAT": 3,
+        "REN": 1,
+        "MANA": 1,
+        "KNOW": 2
+      },
+      "production": {},
+      "recycle": "MAT",
+      "fixed_vp": 6,
+      "count_character": 0
+    },
+    "PT053": {
+      "cost": {
+        "MAT": 3,
+        "KNOW": 2,
+        "REL": 1
+      },
+      "production": {},
+      "recycle": "REN",
+      "fixed_vp": 5,
+      "count_character": 0
+    },
+    "PT054": {
+      "cost": {
+        "MAT": 3,
+        "MANA": 2,
+        "REL": 2
+      },
+      "production": {},
+      "recycle": "MAT",
+      "fixed_vp": 6,
+      "count_character": 0
+    },
+    "PT055": {
+      "cost": {
+        "KNOW": 2,
+        "MAT": 1,
+        "MANA": 2,
+        "REL": 2
+      },
+      "production": {
+        "MANA": 3
+      },
+      "recycle": "REN",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT056": {
+      "cost": {
+        "REN": 3,
+        "REL": 1,
+        "MAT": 1
+      },
+      "production": {
+        "MANA": 2
+      },
+      "recycle": "KNOW",
+      "fixed_vp": 2,
+      "count_character": 0
+    },
+    "PT057": {
+      "cost": {
+        "MAT": 3,
+        "MANA": 3
+      },
+      "production": {
+        "MANA": 2
+      },
+      "recycle": "MANA",
+      "fixed_vp": 3,
+      "count_character": 0
+    },
+    "PT058": {
+      "cost": {
+        "REL": 2,
+        "MANA": 1,
+        "KNOW": 1,
+        "MAT": 1
+      },
+      "production": {
+        "MANA": 2
+      },
+      "recycle": "REL",
+      "fixed_vp": 2,
+      "count_character": 0
+    },
+    "PT059": {
+      "cost": {
+        "MANA": 1,
+        "MAT": 3,
+        "KNOW": 1,
+        "REL": 1
+      },
+      "production": {},
+      "recycle": "MAT",
+      "fixed_vp": 5,
+      "count_character": 0
+    },
+    "PT060": {
+      "cost": {
+        "KNOW": 1,
+        "REN": 3,
+        "MAT": 1,
+        "MANA": 2
+      },
+      "production": {
+        "REN": 3
+      },
+      "recycle": "KNOW",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT061": {
+      "cost": {
+        "REL": 2,
+        "REN": 1,
+        "KNOW": 1,
+        "MAT": 1,
+        "MANA": 1
+      },
+      "production": {},
+      "recycle": "REL",
+      "fixed_vp": 5,
+      "count_character": 0
+    },
+    "PT062": {
+      "cost": {
+        "KNOW": 1,
+        "MANA": 3,
+        "REN": 1,
+        "REL": 1,
+        "MAT": 1
+      },
+      "production": {
+        "REL": 3
+      },
+      "recycle": "MANA",
+      "fixed_vp": 4,
+      "count_character": 0
+    },
+    "PT063": {
+      "cost": {
+        "MANA": 2,
+        "MAT": 3,
+        "REN": 2,
+        "REL": 2,
+        "KNOW": 1
+      },
+      "production": {},
+      "recycle": "KNOW",
+      "fixed_vp": 0,
+      "count_character": 1
+    },
+    "PT064": {
+      "cost": {
+        "MAT": 3,
+        "REL": 1,
+        "KNOW": 1,
+        "MANA": 3,
+        "REN": 2
+      },
+      "production": {
+        "MAT": 2
+      },
+      "recycle": "KNOW",
+      "fixed_vp": 8,
+      "count_character": 0
+    },
+    "PT065": {
+      "cost": {
+        "REL": 6,
+        "MAT": 2,
+        "REN": 2
+      },
+      "production": {},
+      "recycle": "KNOW",
+      "fixed_vp": 12,
+      "count_character": 0
+    },
+    "PT066": {
+      "cost": {
+        "MANA": 3,
+        "REL": 3,
+        "MAT": 2
+      },
+      "production": {},
+      "recycle": "REN",
+      "fixed_vp": 10,
+      "count_character": 0
+    },
+    "PT067": {
+      "cost": {
+        "MAT": 2,
+        "MANA": 1,
+        "REL": 3,
+        "REN": 1,
+        "KNOW": 3
+      },
+      "production": {},
+      "recycle": "MAT",
+      "fixed_vp": 12,
+      "count_character": 0
+    },
+    "PT068": {
+      "cost": {
+        "MANA": 4,
+        "KNOW": 2,
+        "MAT": 3,
+        "REL": 1
+      },
+      "production": {},
+      "recycle": "MANA",
+      "fixed_vp": 12,
+      "count_character": 0
+    },
+    "PT069": {
+      "cost": {
+        "MANA": 1,
+        "KNOW": 1,
+        "MAT": 7,
+        "REL": 1
+      },
+      "production": {},
+      "recycle": "REL",
+      "fixed_vp": 12,
+      "count_character": 0
+    },
+    "PT070": {
+      "cost": {
+        "REN": 1,
+        "MANA": 2,
+        "KNOW": 3,
+        "REL": 1,
+        "MAT": 2
+      },
+      "production": {},
+      "recycle": "MAT",
+      "fixed_vp": 11,
+      "count_character": 0
+    },
+    "PT071": {
+      "cost": {
+        "MAT": 2,
+        "REN": 3,
+        "MANA": 3,
+        "KNOW": 1
+      },
+      "production": {
+        "KNOW": 1
+      },
+      "recycle": "MAT",
+      "fixed_vp": 7,
+      "count_character": 0
+    },
+    "PT072": {
+      "cost": {
+        "KNOW": 1,
+        "MANA": 4,
+        "REL": 1,
+        "MAT": 2
+      },
+      "production": {},
+      "recycle": "REL",
+      "fixed_vp": 10,
+      "count_character": 0
+    },
+    "PT073": {
+      "cost": {
+        "MANA": 4,
+        "MAT": 1,
+        "REN": 1,
+        "REL": 2
+      },
+      "production": {},
+      "recycle": "MAT",
+      "fixed_vp": 10,
+      "count_character": 0
+    },
+    "PT074": {
+      "cost": {
+        "MAT": 5,
+        "MANA": 3,
+        "REN": 1
+      },
+      "production": {},
+      "recycle": "REN",
+      "fixed_vp": 11,
+      "count_character": 0
+    },
+    "PT075": {
+      "cost": {
+        "REN": 3,
+        "MANA": 2,
+        "KNOW": 2,
+        "MAT": 2,
+        "REL": 1
+      },
+      "production": {},
+      "recycle": "MAT",
+      "fixed_vp": 0,
+      "count_character": 1
+    },
+    "PT076": {
+      "cost": {
+        "MAT": 2,
+        "REL": 1,
+        "MANA": 5
+      },
+      "production": {},
+      "recycle": "MAT",
+      "fixed_vp": 10,
+      "count_character": 0
+    },
+    "PT077": {
+      "cost": {
+        "MAT": 2,
+        "KNOW": 4,
+        "MANA": 1,
+        "REL": 2
+      },
+      "production": {},
+      "recycle": "KNOW",
+      "fixed_vp": 11,
+      "count_character": 0
+    },
+    "PT078": {
+      "cost": {
+        "MAT": 3,
+        "KNOW": 1,
+        "MANA": 1,
+        "REL": 1,
+        "REN": 2
+      },
+      "production": {},
+      "recycle": "MAT",
+      "fixed_vp": 10,
+      "count_character": 0
+    },
+    "PT079": {
+      "cost": {
+        "REN": 4,
+        "MANA": 1,
+        "MAT": 5
+      },
+      "production": {},
+      "recycle": "REN",
+      "fixed_vp": 12,
+      "count_character": 0
+    },
+    "PT080": {
+      "cost": {
+        "REN": 2,
+        "MANA": 2,
+        "KNOW": 3,
+        "REL": 1,
+        "MAT": 2
+      },
+      "production": {},
+      "recycle": "MANA",
+      "fixed_vp": 0,
+      "count_character": 1
+    },
+    "PT081": {
+      "cost": {
+        "KNOW": 1,
+        "MAT": 2,
+        "MANA": 4,
+        "REN": 1,
+        "REL": 1
+      },
+      "production": {},
+      "recycle": "REN",
+      "fixed_vp": 11,
+      "count_character": 0
+    },
+    "PT082": {
+      "cost": {
+        "MAT": 3,
+        "KNOW": 3,
+        "REN": 1,
+        "MANA": 1
+      },
+      "production": {},
+      "recycle": "MAT",
+      "fixed_vp": 10,
+      "count_character": 0
+    },
+    "PT083": {
+      "cost": {
+        "MAT": 1,
+        "MANA": 1,
+        "KNOW": 2
+      },
+      "production": {
+        "REL": 2
+      },
+      "recycle": "MANA",
+      "fixed_vp": 2,
+      "count_character": 0
+    },
+    "PT084": {
+      "cost": {
+        "KNOW": 1,
+        "MAT": 3,
+        "MANA": 2
+      },
+      "production": {
+        "MAT": 3
+      },
+      "recycle": "KNOW",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT085": {
+      "cost": {
+        "REL": 2,
+        "MAT": 1,
+        "MANA": 3,
+        "KNOW": 1
+      },
+      "production": {},
+      "recycle": "KNOW",
+      "fixed_vp": 6,
+      "count_character": 0
+    },
+    "PT086": {
+      "cost": {
+        "MANA": 1,
+        "KNOW": 1,
+        "REN": 1,
+        "REL": 1,
+        "MAT": 1
+      },
+      "production": {
+        "KNOW": 2
+      },
+      "recycle": "MAT",
+      "fixed_vp": 0,
+      "count_character": 0
+    },
+    "PT087": {
+      "cost": {
+        "REL": 2,
+        "KNOW": 4,
+        "MANA": 1
+      },
+      "production": {
+        "REN": 3
+      },
+      "recycle": "MANA",
+      "fixed_vp": 4,
+      "count_character": 0
+    },
+    "PT088": {
+      "cost": {
+        "MAT": 4,
+        "REN": 1,
+        "REL": 1
+      },
+      "production": {
+        "MANA": 2
+      },
+      "recycle": "REL",
+      "fixed_vp": 3,
+      "count_character": 0
+    },
+    "PT089": {
+      "cost": {
+        "KNOW": 2,
+        "MAT": 4,
+        "MANA": 1,
+        "REN": 2
+      },
+      "production": {},
+      "recycle": "MAT",
+      "fixed_vp": 11,
+      "count_character": 0
+    },
+    "PT090": {
+      "cost": {
+        "MAT": 3,
+        "REN": 1,
+        "KNOW": 3,
+        "MANA": 1
+      },
+      "production": {},
+      "recycle": "REL",
+      "fixed_vp": 10,
+      "count_character": 0
+    },
+    "PT091": {
+      "cost": {
+        "MANA": 2,
+        "REN": 3,
+        "MAT": 2,
+        "KNOW": 2,
+        "REL": 1
+      },
+      "production": {},
+      "recycle": "REL",
+      "fixed_vp": 12,
+      "count_character": 0
+    },
+    "PT092": {
+      "cost": {
+        "MANA": 2,
+        "REN": 2,
+        "MAT": 5,
+        "KNOW": 1
+      },
+      "production": {},
+      "recycle": "MANA",
+      "fixed_vp": 0,
+      "count_character": 1
+    },
+    "PT093": {
+      "cost": {
+        "MAT": 2,
+        "REL": 2,
+        "MANA": 3,
+        "KNOW": 2,
+        "REN": 1
+      },
+      "production": {},
+      "recycle": "REN",
+      "fixed_vp": 12,
+      "count_character": 0
+    },
+    "PT094": {
+      "cost": {
+        "MAT": 1,
+        "REN": 3,
+        "MANA": 2,
+        "KNOW": 1,
+        "REL": 1
+      },
+      "production": {},
+      "recycle": "MAT",
+      "fixed_vp": 10,
+      "count_character": 0
+    },
+    "PT095": {
+      "cost": {
+        "KNOW": 2,
+        "MAT": 5,
+        "REL": 1
+      },
+      "production": {},
+      "recycle": "REN",
+      "fixed_vp": 10,
+      "count_character": 0
+    },
+    "PT096": {
+      "cost": {
+        "KNOW": 4,
+        "MANA": 1,
+        "MAT": 2,
+        "REL": 1
+      },
+      "production": {},
+      "recycle": "MAT",
+      "fixed_vp": 0,
+      "count_character": 1
+    },
+    "PT097": {
+      "cost": {
+        "REL": 2,
+        "MAT": 1,
+        "KNOW": 2,
+        "MANA": 2,
+        "REN": 2
+      },
+      "production": {},
+      "recycle": "MANA",
+      "fixed_vp": 11,
+      "count_character": 0
+    },
+    "PT098": {
+      "cost": {
+        "REL": 3,
+        "MANA": 2,
+        "MAT": 3,
+        "KNOW": 2
+      },
+      "production": {},
+      "recycle": "KNOW",
+      "fixed_vp": 12,
+      "count_character": 0
+    },
+    "PT099": {
+      "cost": {
+        "KNOW": 2,
+        "MAT": 5,
+        "REN": 1,
+        "MANA": 1
+      },
+      "production": {
+        "REN": 1
+      },
+      "recycle": "MAT",
+      "fixed_vp": 7,
+      "count_character": 0
+    },
+    "PT100": {
+      "cost": {
+        "KNOW": 2,
+        "MAT": 3,
+        "REN": 2,
+        "MANA": 1
+      },
+      "production": {
+        "MAT": 1
+      },
+      "recycle": "MANA",
+      "fixed_vp": 6,
+      "count_character": 0
+    }
+  },
+  "assignment": {
+    "C001": "PT043",
+    "C002": "PT042",
+    "C003": "PT001",
+    "C004": "PT002",
+    "C005": "PT045",
+    "C006": "PT003",
+    "C007": "PT004",
+    "C008": "PT005",
+    "C009": "PT007",
+    "C010": "PT040",
+    "C011": "PT037",
+    "C012": "PT001",
+    "C013": "PT039",
+    "C014": "PT006",
+    "C015": "PT007",
+    "C016": "PT040",
+    "C017": "PT039",
+    "C018": "PT008",
+    "C019": "PT040",
+    "C020": "PT003",
+    "C021": "PT009",
+    "C022": "PT083",
+    "C023": "PT035",
+    "C024": "PT010",
+    "C025": "PT011",
+    "C026": "PT055",
+    "C027": "PT012",
+    "C028": "PT014",
+    "C029": "PT012",
+    "C030": "PT013",
+    "C031": "PT012",
+    "C032": "PT055",
+    "C033": "PT014",
+    "C034": "PT055",
+    "C035": "PT015",
+    "C036": "PT016",
+    "C037": "PT017",
+    "C038": "PT057",
+    "C039": "PT047",
+    "C040": "PT018",
+    "C041": "PT087",
+    "C042": "PT019",
+    "C043": "PT020",
+    "C044": "PT021",
+    "C045": "PT022",
+    "C046": "PT023",
+    "C047": "PT024",
+    "C048": "PT064",
+    "C049": "PT025",
+    "C050": "PT081",
+    "C051": "PT026",
+    "C052": "PT027",
+    "C053": "PT028",
+    "C054": "PT028",
+    "C055": "PT029",
+    "C056": "PT030",
+    "C057": "PT031",
+    "C058": "PT032",
+    "C059": "PT033",
+    "C060": "PT034",
+    "C061": "PT046",
+    "C062": "PT010",
+    "C063": "PT001",
+    "C064": "PT009",
+    "C065": "PT002",
+    "C066": "PT036",
+    "C067": "PT039",
+    "C068": "PT003",
+    "C069": "PT002",
+    "C070": "PT044",
+    "C071": "PT010",
+    "C072": "PT037",
+    "C073": "PT002",
+    "C074": "PT041",
+    "C075": "PT037",
+    "C076": "PT038",
+    "C077": "PT002",
+    "C078": "PT039",
+    "C079": "PT040",
+    "C080": "PT003",
+    "C081": "PT037",
+    "C082": "PT003",
+    "C083": "PT039",
+    "C084": "PT009",
+    "C085": "PT002",
+    "C086": "PT003",
+    "C087": "PT010",
+    "C088": "PT037",
+    "C089": "PT040",
+    "C090": "PT039",
+    "C091": "PT037",
+    "C092": "PT040",
+    "C093": "PT045",
+    "C094": "PT040",
+    "C095": "PT045",
+    "C096": "PT045",
+    "C097": "PT055",
+    "C098": "PT047",
+    "C099": "PT048",
+    "C100": "PT086",
+    "C101": "PT049",
+    "C102": "PT060",
+    "C103": "PT050",
+    "C104": "PT056",
+    "C105": "PT088",
+    "C106": "PT060",
+    "C107": "PT051",
+    "C108": "PT049",
+    "C109": "PT052",
+    "C110": "PT062",
+    "C111": "PT053",
+    "C112": "PT060",
+    "C113": "PT054",
+    "C114": "PT012",
+    "C115": "PT084",
+    "C116": "PT057",
+    "C117": "PT012",
+    "C118": "PT087",
+    "C119": "PT055",
+    "C120": "PT056",
+    "C121": "PT018",
+    "C122": "PT055",
+    "C123": "PT084",
+    "C124": "PT012",
+    "C125": "PT058",
+    "C126": "PT059",
+    "C127": "PT060",
+    "C128": "PT061",
+    "C129": "PT062",
+    "C130": "PT063",
+    "C131": "PT064",
+    "C132": "PT071",
+    "C133": "PT065",
+    "C134": "PT066",
+    "C135": "PT067",
+    "C136": "PT068",
+    "C137": "PT069",
+    "C138": "PT070",
+    "C139": "PT071",
+    "C140": "PT072",
+    "C141": "PT073",
+    "C142": "PT074",
+    "C143": "PT075",
+    "C144": "PT076",
+    "C145": "PT077",
+    "C146": "PT078",
+    "C147": "PT079",
+    "C148": "PT080",
+    "C149": "PT091",
+    "C150": "PT082",
+    "C151": "PT001",
+    "C152": "PT037",
+    "C153": "PT001",
+    "C154": "PT002",
+    "C155": "PT083",
+    "C156": "PT040",
+    "C157": "PT037",
+    "C158": "PT040",
+    "C159": "PT002",
+    "C160": "PT045",
+    "C161": "PT037",
+    "C162": "PT039",
+    "C163": "PT045",
+    "C164": "PT045",
+    "C165": "PT010",
+    "C166": "PT002",
+    "C167": "PT045",
+    "C168": "PT045",
+    "C169": "PT083",
+    "C170": "PT003",
+    "C171": "PT055",
+    "C172": "PT084",
+    "C173": "PT012",
+    "C174": "PT084",
+    "C175": "PT085",
+    "C176": "PT016",
+    "C177": "PT084",
+    "C178": "PT088",
+    "C179": "PT086",
+    "C180": "PT015",
+    "C181": "PT086",
+    "C182": "PT062",
+    "C183": "PT017",
+    "C184": "PT019",
+    "C185": "PT054",
+    "C186": "PT059",
+    "C187": "PT060",
+    "C188": "PT058",
+    "C189": "PT089",
+    "C190": "PT090",
+    "C191": "PT091",
+    "C192": "PT092",
+    "C193": "PT093",
+    "C194": "PT094",
+    "C195": "PT095",
+    "C196": "PT096",
+    "C197": "PT097",
+    "C198": "PT098",
+    "C199": "PT099",
+    "C200": "PT100"
+  }
+}
