@@ -1,0 +1,1161 @@
+{
+  "status": "provisional_reconstruction_not_actual_cards",
+  "profile": "A",
+  "source": "CARD_DESIGN.md V0.2; reconstructed, not a copy of the older CSV",
+  "production_targets": {
+    "MAT": 12,
+    "MANA": 11,
+    "KNOW": 9,
+    "REN": 7,
+    "REL": 5
+  },
+  "recycle_targets": {
+    "MAT": 16,
+    "MANA": 14,
+    "KNOW": 12,
+    "REN": 10,
+    "REL": 8
+  },
+  "slots": [
+    {
+      "id": "C001",
+      "art_id": "A001",
+      "stage": "early",
+      "role": "production",
+      "cost_total_range": [
+        2,
+        4
+      ],
+      "production_range": [
+        1,
+        2
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C002",
+      "art_id": "A002",
+      "stage": "early",
+      "role": "production",
+      "cost_total_range": [
+        2,
+        4
+      ],
+      "production_range": [
+        1,
+        2
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C003",
+      "art_id": "A003",
+      "stage": "early",
+      "role": "production",
+      "cost_total_range": [
+        2,
+        4
+      ],
+      "production_range": [
+        1,
+        2
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C004",
+      "art_id": "A004",
+      "stage": "early",
+      "role": "production",
+      "cost_total_range": [
+        2,
+        4
+      ],
+      "production_range": [
+        1,
+        2
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C005",
+      "art_id": "A005",
+      "stage": "early",
+      "role": "production",
+      "cost_total_range": [
+        2,
+        4
+      ],
+      "production_range": [
+        1,
+        2
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C006",
+      "art_id": "A006",
+      "stage": "early",
+      "role": "production",
+      "cost_total_range": [
+        2,
+        4
+      ],
+      "production_range": [
+        1,
+        2
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C007",
+      "art_id": "A007",
+      "stage": "early",
+      "role": "production",
+      "cost_total_range": [
+        2,
+        4
+      ],
+      "production_range": [
+        1,
+        2
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C008",
+      "art_id": "A008",
+      "stage": "early",
+      "role": "production",
+      "cost_total_range": [
+        2,
+        4
+      ],
+      "production_range": [
+        1,
+        2
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C009",
+      "art_id": "A009",
+      "stage": "early",
+      "role": "production",
+      "cost_total_range": [
+        2,
+        4
+      ],
+      "production_range": [
+        1,
+        2
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C010",
+      "art_id": "A010",
+      "stage": "early",
+      "role": "production",
+      "cost_total_range": [
+        2,
+        4
+      ],
+      "production_range": [
+        1,
+        2
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C011",
+      "art_id": "A011",
+      "stage": "early",
+      "role": "production",
+      "cost_total_range": [
+        2,
+        4
+      ],
+      "production_range": [
+        1,
+        2
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C012",
+      "art_id": "A012",
+      "stage": "early",
+      "role": "production",
+      "cost_total_range": [
+        2,
+        4
+      ],
+      "production_range": [
+        1,
+        2
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C013",
+      "art_id": "A013",
+      "stage": "early",
+      "role": "production",
+      "cost_total_range": [
+        2,
+        4
+      ],
+      "production_range": [
+        1,
+        2
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C014",
+      "art_id": "A014",
+      "stage": "early",
+      "role": "production",
+      "cost_total_range": [
+        2,
+        4
+      ],
+      "production_range": [
+        1,
+        2
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C015",
+      "art_id": "A015",
+      "stage": "early",
+      "role": "production",
+      "cost_total_range": [
+        2,
+        4
+      ],
+      "production_range": [
+        1,
+        2
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C016",
+      "art_id": "A016",
+      "stage": "early",
+      "role": "production",
+      "cost_total_range": [
+        2,
+        4
+      ],
+      "production_range": [
+        1,
+        2
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C017",
+      "art_id": "A017",
+      "stage": "early",
+      "role": "production",
+      "cost_total_range": [
+        2,
+        4
+      ],
+      "production_range": [
+        1,
+        2
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C018",
+      "art_id": "A018",
+      "stage": "early",
+      "role": "production",
+      "cost_total_range": [
+        2,
+        4
+      ],
+      "production_range": [
+        1,
+        2
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C019",
+      "art_id": "A019",
+      "stage": "early",
+      "role": "production",
+      "cost_total_range": [
+        2,
+        4
+      ],
+      "production_range": [
+        1,
+        2
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C020",
+      "art_id": "A020",
+      "stage": "early",
+      "role": "production",
+      "cost_total_range": [
+        2,
+        4
+      ],
+      "production_range": [
+        1,
+        2
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C021",
+      "art_id": "A021",
+      "stage": "early",
+      "role": "hybrid",
+      "cost_total_range": [
+        2,
+        4
+      ],
+      "production_range": [
+        1,
+        2
+      ],
+      "fixed_score_range": [
+        1,
+        2
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C022",
+      "art_id": "A022",
+      "stage": "early",
+      "role": "hybrid",
+      "cost_total_range": [
+        2,
+        4
+      ],
+      "production_range": [
+        1,
+        2
+      ],
+      "fixed_score_range": [
+        1,
+        2
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C023",
+      "art_id": "A023",
+      "stage": "early",
+      "role": "hybrid",
+      "cost_total_range": [
+        2,
+        4
+      ],
+      "production_range": [
+        1,
+        2
+      ],
+      "fixed_score_range": [
+        1,
+        2
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C024",
+      "art_id": "A024",
+      "stage": "early",
+      "role": "hybrid",
+      "cost_total_range": [
+        2,
+        4
+      ],
+      "production_range": [
+        1,
+        2
+      ],
+      "fixed_score_range": [
+        1,
+        2
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C025",
+      "art_id": "A025",
+      "stage": "middle",
+      "role": "production",
+      "cost_total_range": [
+        5,
+        7
+      ],
+      "production_range": [
+        2,
+        3
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C026",
+      "art_id": "A026",
+      "stage": "middle",
+      "role": "production",
+      "cost_total_range": [
+        5,
+        7
+      ],
+      "production_range": [
+        2,
+        3
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C027",
+      "art_id": "A027",
+      "stage": "middle",
+      "role": "production",
+      "cost_total_range": [
+        5,
+        7
+      ],
+      "production_range": [
+        2,
+        3
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C028",
+      "art_id": "A028",
+      "stage": "middle",
+      "role": "production",
+      "cost_total_range": [
+        5,
+        7
+      ],
+      "production_range": [
+        2,
+        3
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C029",
+      "art_id": "A029",
+      "stage": "middle",
+      "role": "production",
+      "cost_total_range": [
+        5,
+        7
+      ],
+      "production_range": [
+        2,
+        3
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C030",
+      "art_id": "A030",
+      "stage": "middle",
+      "role": "production",
+      "cost_total_range": [
+        5,
+        7
+      ],
+      "production_range": [
+        2,
+        3
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C031",
+      "art_id": "A031",
+      "stage": "middle",
+      "role": "production",
+      "cost_total_range": [
+        5,
+        7
+      ],
+      "production_range": [
+        2,
+        3
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C032",
+      "art_id": "A032",
+      "stage": "middle",
+      "role": "production",
+      "cost_total_range": [
+        5,
+        7
+      ],
+      "production_range": [
+        2,
+        3
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C033",
+      "art_id": "A033",
+      "stage": "middle",
+      "role": "production",
+      "cost_total_range": [
+        5,
+        7
+      ],
+      "production_range": [
+        2,
+        3
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C034",
+      "art_id": "A034",
+      "stage": "middle",
+      "role": "production",
+      "cost_total_range": [
+        5,
+        7
+      ],
+      "production_range": [
+        2,
+        3
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C035",
+      "art_id": "A035",
+      "stage": "middle",
+      "role": "hybrid",
+      "cost_total_range": [
+        5,
+        7
+      ],
+      "production_range": [
+        2,
+        3
+      ],
+      "fixed_score_range": [
+        1,
+        6
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C036",
+      "art_id": "A036",
+      "stage": "middle",
+      "role": "hybrid",
+      "cost_total_range": [
+        5,
+        7
+      ],
+      "production_range": [
+        2,
+        3
+      ],
+      "fixed_score_range": [
+        1,
+        6
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C037",
+      "art_id": "A037",
+      "stage": "middle",
+      "role": "hybrid",
+      "cost_total_range": [
+        5,
+        7
+      ],
+      "production_range": [
+        2,
+        3
+      ],
+      "fixed_score_range": [
+        1,
+        6
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C038",
+      "art_id": "A038",
+      "stage": "middle",
+      "role": "hybrid",
+      "cost_total_range": [
+        5,
+        7
+      ],
+      "production_range": [
+        2,
+        3
+      ],
+      "fixed_score_range": [
+        1,
+        6
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C039",
+      "art_id": "A039",
+      "stage": "middle",
+      "role": "hybrid",
+      "cost_total_range": [
+        5,
+        7
+      ],
+      "production_range": [
+        2,
+        3
+      ],
+      "fixed_score_range": [
+        1,
+        6
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C040",
+      "art_id": "A040",
+      "stage": "middle",
+      "role": "hybrid",
+      "cost_total_range": [
+        5,
+        7
+      ],
+      "production_range": [
+        2,
+        3
+      ],
+      "fixed_score_range": [
+        1,
+        6
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C041",
+      "art_id": "A041",
+      "stage": "middle",
+      "role": "hybrid",
+      "cost_total_range": [
+        5,
+        7
+      ],
+      "production_range": [
+        2,
+        3
+      ],
+      "fixed_score_range": [
+        1,
+        6
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C042",
+      "art_id": "A042",
+      "stage": "middle",
+      "role": "hybrid",
+      "cost_total_range": [
+        5,
+        7
+      ],
+      "production_range": [
+        2,
+        3
+      ],
+      "fixed_score_range": [
+        1,
+        6
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C043",
+      "art_id": "A043",
+      "stage": "middle",
+      "role": "fixed_score",
+      "cost_total_range": [
+        5,
+        7
+      ],
+      "production_range": [
+        0,
+        0
+      ],
+      "fixed_score_range": [
+        1,
+        6
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C044",
+      "art_id": "A044",
+      "stage": "middle",
+      "role": "fixed_score",
+      "cost_total_range": [
+        5,
+        7
+      ],
+      "production_range": [
+        0,
+        0
+      ],
+      "fixed_score_range": [
+        1,
+        6
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C045",
+      "art_id": "A045",
+      "stage": "middle",
+      "role": "fixed_score",
+      "cost_total_range": [
+        5,
+        7
+      ],
+      "production_range": [
+        0,
+        0
+      ],
+      "fixed_score_range": [
+        1,
+        6
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C046",
+      "art_id": "A046",
+      "stage": "middle",
+      "role": "fixed_score",
+      "cost_total_range": [
+        5,
+        7
+      ],
+      "production_range": [
+        0,
+        0
+      ],
+      "fixed_score_range": [
+        1,
+        6
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C047",
+      "art_id": "A047",
+      "stage": "late",
+      "role": "hybrid",
+      "cost_total_range": [
+        8,
+        10
+      ],
+      "production_range": [
+        1,
+        2
+      ],
+      "fixed_score_range": [
+        1,
+        12
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C048",
+      "art_id": "A048",
+      "stage": "late",
+      "role": "hybrid",
+      "cost_total_range": [
+        8,
+        10
+      ],
+      "production_range": [
+        1,
+        2
+      ],
+      "fixed_score_range": [
+        1,
+        12
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C049",
+      "art_id": "A049",
+      "stage": "late",
+      "role": "fixed_score",
+      "cost_total_range": [
+        8,
+        10
+      ],
+      "production_range": [
+        0,
+        0
+      ],
+      "fixed_score_range": [
+        1,
+        12
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C050",
+      "art_id": "A050",
+      "stage": "late",
+      "role": "fixed_score",
+      "cost_total_range": [
+        8,
+        10
+      ],
+      "production_range": [
+        0,
+        0
+      ],
+      "fixed_score_range": [
+        1,
+        12
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C051",
+      "art_id": "A051",
+      "stage": "late",
+      "role": "fixed_score",
+      "cost_total_range": [
+        8,
+        10
+      ],
+      "production_range": [
+        0,
+        0
+      ],
+      "fixed_score_range": [
+        1,
+        12
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C052",
+      "art_id": "A052",
+      "stage": "late",
+      "role": "fixed_score",
+      "cost_total_range": [
+        8,
+        10
+      ],
+      "production_range": [
+        0,
+        0
+      ],
+      "fixed_score_range": [
+        1,
+        12
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C053",
+      "art_id": "A053",
+      "stage": "late",
+      "role": "fixed_score",
+      "cost_total_range": [
+        8,
+        10
+      ],
+      "production_range": [
+        0,
+        0
+      ],
+      "fixed_score_range": [
+        1,
+        12
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C054",
+      "art_id": "A054",
+      "stage": "late",
+      "role": "fixed_score",
+      "cost_total_range": [
+        8,
+        10
+      ],
+      "production_range": [
+        0,
+        0
+      ],
+      "fixed_score_range": [
+        1,
+        12
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C055",
+      "art_id": "A055",
+      "stage": "late",
+      "role": "fixed_score",
+      "cost_total_range": [
+        8,
+        10
+      ],
+      "production_range": [
+        0,
+        0
+      ],
+      "fixed_score_range": [
+        1,
+        12
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C056",
+      "art_id": "A056",
+      "stage": "late",
+      "role": "fixed_score",
+      "cost_total_range": [
+        8,
+        10
+      ],
+      "production_range": [
+        0,
+        0
+      ],
+      "fixed_score_range": [
+        1,
+        12
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C057",
+      "art_id": "A057",
+      "stage": "late",
+      "role": "fixed_score",
+      "cost_total_range": [
+        8,
+        10
+      ],
+      "production_range": [
+        0,
+        0
+      ],
+      "fixed_score_range": [
+        1,
+        12
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C058",
+      "art_id": "A058",
+      "stage": "late",
+      "role": "fixed_score",
+      "cost_total_range": [
+        8,
+        10
+      ],
+      "production_range": [
+        0,
+        0
+      ],
+      "fixed_score_range": [
+        1,
+        12
+      ],
+      "count_score_coefficient": 0
+    },
+    {
+      "id": "C059",
+      "art_id": "A059",
+      "stage": "late",
+      "role": "count_score",
+      "cost_total_range": [
+        8,
+        10
+      ],
+      "production_range": [
+        0,
+        0
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 1
+    },
+    {
+      "id": "C060",
+      "art_id": "A060",
+      "stage": "late",
+      "role": "count_score",
+      "cost_total_range": [
+        8,
+        10
+      ],
+      "production_range": [
+        0,
+        0
+      ],
+      "fixed_score_range": [
+        0,
+        0
+      ],
+      "count_score_coefficient": 1
+    }
+  ]
+}

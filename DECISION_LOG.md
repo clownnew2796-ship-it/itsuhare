@@ -17,3 +17,7 @@
 - D016 候補: 種族参照は少数得点カードで試験する案。種族固有ルールは原則不採用。
 - D017 運用: Codexへ開発重心を移し、GitHubを正式原本、ChatGPTを企画・研究・監査に使用。Codex環境接続は未確認。
 変更ごとに前後・理由・影響ファイル・テスト・承認状況を記録。
+
+- D020 研究提案（別作業のD018/D019を変更しない）: 基準Aの初期手札・資源化・倍率枠の配札確率を算出。完成時期・資源順・連鎖・倍率依存の検証項目を追加。docs/BALANCE_RESEARCH_01.md、scripts/balance-static.mjs。警告ラインは暫定提案。基本ルール・性能・世界観の承認変更なし。
+
+- D021 ユーザー方針更新: 最初から200種類を基本版の設計母集団とする。旧60枠は回帰試験用として保持（運用提案）。A200配分・倍率7枠・人数別パス方法は暫定案。影響: PROJECT_CHARTER、README、DESIGN_MASTER、GAME_RULES、CARD_DESIGN、TASK_QUEUE、DEVELOPMENT_STATUS、BASE_POOL_200、200枠JSON。枠の合計とID重複を検査済み。個別性能・実対戦は未検証。
