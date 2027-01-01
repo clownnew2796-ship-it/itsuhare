@@ -1,0 +1,1050 @@
+[
+  {
+    "id": "C001",
+    "art_id": "A001",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "early",
+    "role": "producer",
+    "cost": null,
+    "recycle": "MANA",
+    "production": {
+      "REN": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C002",
+    "art_id": "A002",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "early",
+    "role": "producer",
+    "cost": null,
+    "recycle": "MAT",
+    "production": {
+      "MANA": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C003",
+    "art_id": "A003",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "early",
+    "role": "producer",
+    "cost": null,
+    "recycle": "MAT",
+    "production": {
+      "MAT": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C004",
+    "art_id": "A004",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "early",
+    "role": "producer",
+    "cost": null,
+    "recycle": "REN",
+    "production": {
+      "REL": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C005",
+    "art_id": "A005",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "early",
+    "role": "producer",
+    "cost": null,
+    "recycle": "REN",
+    "production": {
+      "MAT": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C006",
+    "art_id": "A006",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "early",
+    "role": "producer",
+    "cost": null,
+    "recycle": "MANA",
+    "production": {
+      "MANA": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C007",
+    "art_id": "A007",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "early",
+    "role": "producer",
+    "cost": null,
+    "recycle": "MAT",
+    "production": {
+      "KNOW": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C008",
+    "art_id": "A008",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "early",
+    "role": "producer",
+    "cost": null,
+    "recycle": "MAT",
+    "production": {
+      "MANA": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C009",
+    "art_id": "A009",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "early",
+    "role": "producer",
+    "cost": null,
+    "recycle": "KNOW",
+    "production": {
+      "MAT": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C010",
+    "art_id": "A010",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "early",
+    "role": "producer",
+    "cost": null,
+    "recycle": "KNOW",
+    "production": {
+      "REN": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C011",
+    "art_id": "A011",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "early",
+    "role": "producer",
+    "cost": null,
+    "recycle": "MAT",
+    "production": {
+      "MANA": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C012",
+    "art_id": "A012",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "early",
+    "role": "producer",
+    "cost": null,
+    "recycle": "MAT",
+    "production": {
+      "KNOW": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C013",
+    "art_id": "A013",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "early",
+    "role": "producer",
+    "cost": null,
+    "recycle": "MANA",
+    "production": {
+      "MAT": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C014",
+    "art_id": "A014",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "early",
+    "role": "producer",
+    "cost": null,
+    "recycle": "REN",
+    "production": {
+      "MAT": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C015",
+    "art_id": "A015",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "early",
+    "role": "producer",
+    "cost": null,
+    "recycle": "KNOW",
+    "production": {
+      "MAT": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C016",
+    "art_id": "A016",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "early",
+    "role": "producer",
+    "cost": null,
+    "recycle": "MANA",
+    "production": {
+      "REN": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C017",
+    "art_id": "A017",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "early",
+    "role": "producer",
+    "cost": null,
+    "recycle": "MANA",
+    "production": {
+      "KNOW": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C018",
+    "art_id": "A018",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "early",
+    "role": "producer",
+    "cost": null,
+    "recycle": "KNOW",
+    "production": {
+      "REL": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C019",
+    "art_id": "A019",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "early",
+    "role": "producer",
+    "cost": null,
+    "recycle": "REN",
+    "production": {
+      "REN": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C020",
+    "art_id": "A020",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "early",
+    "role": "producer",
+    "cost": null,
+    "recycle": "KNOW",
+    "production": {
+      "MANA": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C021",
+    "art_id": "A021",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "early",
+    "role": "hybrid",
+    "cost": null,
+    "recycle": "MAT",
+    "production": {
+      "KNOW": null
+    },
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C022",
+    "art_id": "A022",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "early",
+    "role": "hybrid",
+    "cost": null,
+    "recycle": "KNOW",
+    "production": {
+      "REN": null
+    },
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C023",
+    "art_id": "A023",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "early",
+    "role": "hybrid",
+    "cost": null,
+    "recycle": "MANA",
+    "production": {
+      "MAT": null
+    },
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C024",
+    "art_id": "A024",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "early",
+    "role": "hybrid",
+    "cost": null,
+    "recycle": "KNOW",
+    "production": {
+      "KNOW": null
+    },
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C025",
+    "art_id": "A025",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "mid",
+    "role": "producer",
+    "cost": null,
+    "recycle": "MANA",
+    "production": {
+      "MAT": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C026",
+    "art_id": "A026",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "mid",
+    "role": "producer",
+    "cost": null,
+    "recycle": "MANA",
+    "production": {
+      "MANA": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C027",
+    "art_id": "A027",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "mid",
+    "role": "producer",
+    "cost": null,
+    "recycle": "MANA",
+    "production": {
+      "MAT": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C028",
+    "art_id": "A028",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "mid",
+    "role": "producer",
+    "cost": null,
+    "recycle": "REN",
+    "production": {
+      "REL": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C029",
+    "art_id": "A029",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "mid",
+    "role": "producer",
+    "cost": null,
+    "recycle": "KNOW",
+    "production": {
+      "MAT": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C030",
+    "art_id": "A030",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "mid",
+    "role": "producer",
+    "cost": null,
+    "recycle": "REL",
+    "production": {
+      "MANA": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C031",
+    "art_id": "A031",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "mid",
+    "role": "producer",
+    "cost": null,
+    "recycle": "REL",
+    "production": {
+      "MAT": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C032",
+    "art_id": "A032",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "mid",
+    "role": "producer",
+    "cost": null,
+    "recycle": "MANA",
+    "production": {
+      "MANA": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C033",
+    "art_id": "A033",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "mid",
+    "role": "producer",
+    "cost": null,
+    "recycle": "REL",
+    "production": {
+      "REL": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C034",
+    "art_id": "A034",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "mid",
+    "role": "producer",
+    "cost": null,
+    "recycle": "REL",
+    "production": {
+      "MANA": null
+    },
+    "fixed_vp": 0,
+    "count_character": 0
+  },
+  {
+    "id": "C035",
+    "art_id": "A035",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "mid",
+    "role": "hybrid",
+    "cost": null,
+    "recycle": "REN",
+    "production": {
+      "REN": null
+    },
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C036",
+    "art_id": "A036",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "mid",
+    "role": "hybrid",
+    "cost": null,
+    "recycle": "MAT",
+    "production": {
+      "MANA": null
+    },
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C037",
+    "art_id": "A037",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "mid",
+    "role": "hybrid",
+    "cost": null,
+    "recycle": "MANA",
+    "production": {
+      "KNOW": null
+    },
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C038",
+    "art_id": "A038",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "mid",
+    "role": "hybrid",
+    "cost": null,
+    "recycle": "MAT",
+    "production": {
+      "MANA": null
+    },
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C039",
+    "art_id": "A039",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "mid",
+    "role": "hybrid",
+    "cost": null,
+    "recycle": "KNOW",
+    "production": {
+      "KNOW": null
+    },
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C040",
+    "art_id": "A040",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "mid",
+    "role": "hybrid",
+    "cost": null,
+    "recycle": "REN",
+    "production": {
+      "MAT": null
+    },
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C041",
+    "art_id": "A041",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "mid",
+    "role": "hybrid",
+    "cost": null,
+    "recycle": "REL",
+    "production": {
+      "REN": null
+    },
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C042",
+    "art_id": "A042",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "mid",
+    "role": "hybrid",
+    "cost": null,
+    "recycle": "MAT",
+    "production": {
+      "KNOW": null
+    },
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C043",
+    "art_id": "A043",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "mid",
+    "role": "fixed",
+    "cost": null,
+    "recycle": "REN",
+    "production": {},
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C044",
+    "art_id": "A044",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "mid",
+    "role": "fixed",
+    "cost": null,
+    "recycle": "REL",
+    "production": {},
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C045",
+    "art_id": "A045",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "mid",
+    "role": "fixed",
+    "cost": null,
+    "recycle": "REL",
+    "production": {},
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C046",
+    "art_id": "A046",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "mid",
+    "role": "fixed",
+    "cost": null,
+    "recycle": "KNOW",
+    "production": {},
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C047",
+    "art_id": "A047",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "late",
+    "role": "hybrid",
+    "cost": null,
+    "recycle": "KNOW",
+    "production": {
+      "KNOW": null
+    },
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C048",
+    "art_id": "A048",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "late",
+    "role": "hybrid",
+    "cost": null,
+    "recycle": "MAT",
+    "production": {
+      "REL": null
+    },
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C049",
+    "art_id": "A049",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "late",
+    "role": "fixed",
+    "cost": null,
+    "recycle": "MAT",
+    "production": {},
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C050",
+    "art_id": "A050",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "late",
+    "role": "fixed",
+    "cost": null,
+    "recycle": "MANA",
+    "production": {},
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C051",
+    "art_id": "A051",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "late",
+    "role": "fixed",
+    "cost": null,
+    "recycle": "MAT",
+    "production": {},
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C052",
+    "art_id": "A052",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "late",
+    "role": "fixed",
+    "cost": null,
+    "recycle": "REN",
+    "production": {},
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C053",
+    "art_id": "A053",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "late",
+    "role": "fixed",
+    "cost": null,
+    "recycle": "MANA",
+    "production": {},
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C054",
+    "art_id": "A054",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "late",
+    "role": "fixed",
+    "cost": null,
+    "recycle": "MAT",
+    "production": {},
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C055",
+    "art_id": "A055",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "late",
+    "role": "fixed",
+    "cost": null,
+    "recycle": "MAT",
+    "production": {},
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C056",
+    "art_id": "A056",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "late",
+    "role": "fixed",
+    "cost": null,
+    "recycle": "REN",
+    "production": {},
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C057",
+    "art_id": "A057",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "late",
+    "role": "fixed",
+    "cost": null,
+    "recycle": "MANA",
+    "production": {},
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C058",
+    "art_id": "A058",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "late",
+    "role": "fixed",
+    "cost": null,
+    "recycle": "MAT",
+    "production": {},
+    "fixed_vp": null,
+    "count_character": 0
+  },
+  {
+    "id": "C059",
+    "art_id": "A059",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "late",
+    "role": "count_character",
+    "cost": null,
+    "recycle": "REL",
+    "production": {},
+    "fixed_vp": 0,
+    "count_character": 1
+  },
+  {
+    "id": "C060",
+    "art_id": "A060",
+    "status": "slot",
+    "gender": "female",
+    "name": null,
+    "occupation": null,
+    "species": null,
+    "phase": "late",
+    "role": "count_character",
+    "cost": null,
+    "recycle": "KNOW",
+    "production": {},
+    "fixed_vp": 0,
+    "count_character": 1
+  }
+]
