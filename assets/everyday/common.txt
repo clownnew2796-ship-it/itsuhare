@@ -1,1 +1,1 @@
-High-quality Japanese bishoujo visual novel event CG, polished light novel color illustration, charming adult female character, expressive luminous eyes, delicate eyelashes, refined facial features, detailed layered hair, soft gradient anime shading, clean delicate linework, natural skin tones, subtle blush, rich harmonious colors, convincing fabric folds, natural everyday clothing, relaxed expressive pose, atmospheric environmental background, gentle natural lighting, character-focused composition.
+../../prompts/style_base.txt
