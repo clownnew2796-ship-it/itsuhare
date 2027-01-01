@@ -9,8 +9,8 @@ from src.simulate import Bot
 class Templates(unittest.TestCase):
     def test_profiles(self):
         proposal = json.loads((DATA/'character-performance-template-proposal.json').read_text())
-        for spec in proposal['comparison_profiles']:
-            key = spec['id']
+        for key in ('A','B','C','D','B2','C2'):
+            spec = next(s for s in proposal['comparison_profiles'] if s['id']==key[0])
             cards = profile(key)
             group = {}
             for base,c in zip(POOL,cards):
@@ -27,12 +27,26 @@ class Templates(unittest.TestCase):
             for r in RES:
                 for pred in (lambda c:c['recycle']==r, lambda c:r in c['production']):
                     self.assertEqual(sum(map(pred,cards)),sum(map(pred,POOL)))
-            if key=='C':
+            if key[0]=='C':
                 for g in proposal['profile_c_phase_role_allocations']:
                     sizes = Counter(c['template'] for c in cards
                                     if c['phase']==g['phase'] and c['role']==g['role'])
                     for k in (1,3,4):
                         self.assertEqual(list(sizes.values()).count(k),g[f'copies{k}'])
+
+    def test_candidate_performance(self):
+        from src.retest import Timing
+        from src.engine import Board
+        protected = {c['id'] for c in json.loads((DATA/'characters.json').read_text())['characters']}
+        for key in ('B2','C2'):
+            for c,base in zip(profile(key),POOL):
+                if base['id'] in protected:
+                    self.assertEqual(c,dict(base,template=c['template']))
+        for turn in range(1,5):
+            expected = Bot('growth' if turn < 3 else 'fixed')
+            bot = Timing(3)
+            for card in POOL:
+                self.assertEqual(bot.value(Board(),turn,card),expected.value(Board(),turn,card))
 
     def test_pass_and_conservation(self):
         for n in range(2,6):

@@ -40,7 +40,7 @@ class Observer(Planner):
         return super().pick(b,turn,hand,own,opp)
 
 
-def trial(params):
+def trial(params, keys='ABCD'):
     size,seed = params
     order = list(range(200))
     random.Random(seed).shuffle(order)
@@ -48,7 +48,7 @@ def trial(params):
     if (seed//3)%2:
         styles.reverse()
     rows = []
-    for key in 'ABCD':
+    for key in keys:
         pool = profile(key)
         deck = [pool[i] for i in order]
         for shift in range(size):

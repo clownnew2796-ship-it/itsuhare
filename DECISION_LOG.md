@@ -40,3 +40,5 @@
 - D029 PR #10 242e08eの企画資料と独立台帳を無変更で受領。src/characters.pyとdocs/CHARACTER_HANDOFF.mdで個別承認に対応。src/engine.py、src/experiment.py、tests/test_cp006.py、docs/CP006.mdと対戦CSV、進捗・タスクを更新。27件通過。正式採用なし、性能変更なし。
 
 - D030 PR #10 fbdd6b6の比較提案を受領。data/profiles、tools/build_templates.py、srcのドラフト拡張と比較処理、tests/test_templates.py、docsの集計・対戦記録を追加。29件通過。100種類を試遊候補に推奨、未承認。原本・人物・ルールの変更なし。
+
+- D031 B2/C2の独立割当、src/retest系・比較処理・生成ツール・検査とdocs/RETEST.md、対戦CSV、集計を追加。候補20件の元性能維持とR2/R3切替を再試験。30件通過。C2は試遊候補のみ。
