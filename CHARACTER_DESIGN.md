@@ -6,3 +6,6 @@
 
 ## 性能共有の比較候補
 200人の独自人物は維持し、基本生産を中心に同一性能を複数人物で共有する案をCodexへ提案する。詳細は docs/CHARACTER_PERFORMANCE_TEMPLATES.md、機械可読の枠配分は data/character-performance-template-proposal.json。人物台帳に固定性能テンプレートIDは付与しない。現行性能・人物の変更なし、正式採用未決定。
+
+## 魅力設計V0.2（候補）
+日常職に限定せず、親近感・専門性・華やかさ・威厳・神秘・意外性・伝説性の7主分類を企画用に比較する。ゲーム属性ではない。docs/CHARACTER_APPEAL_DESIGN.md を参照。7人の短いサンプルはID未割当、既存20人を変更しない。ユーザー採否前の正式採用・量産なし。
