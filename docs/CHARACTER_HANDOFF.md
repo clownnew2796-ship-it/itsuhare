@@ -5,19 +5,18 @@ PR #8 の200枚（196807d）と #9 の制作基準（4af85d5）を照合。C001�
 ## 分担と更新手順
 
 1. 企画室が CHARACTER_DESIGN、CHARACTER_WORLD、CHARACTER_NAMING、CHARACTER_DISTRIBUTION、CHARACTER_AUDIT、CHARACTER_DECISION_LOG（各.md）、prompts/characters/、人物データを管理する。人物、関係、フレーバー、個別プロンプトの変更は企画側でレビュー。Codexはゲーム、性能、バランス、自動検証、レイアウト、UI、画像制作・実装と結合検査を担当。
-2. 企画室は data/characters.json に一部の人物から配列で提出できる。未受領の人物ファイルは作らない。CSVは同じ承認版の照合用。承認済み行の改訂中は前版を維持し、改訂案を別ブランチで審議する。承認日時・対象・変更点を決定履歴に記録し、承認後にJSONとCSVを同時更新する。
+2. 企画室は data/characters.json に一部の人物から配列で提出できる。PR #10 のオブジェクト形式を利用する。CSVは同じ承認版の照合用。承認済み行の改訂中は前版を維持し、改訂案を別ブランチで審議する。承認日時・対象・変更点を決定履歴に記録し、承認後にJSONとCSVを同時更新する。
 3. Codexが python3 -m src.characters と python3 -m unittest discover -s tests を実行。承認根拠は人が履歴と照合する。エラー時は公開更新を止め旧版を維持。画像制作はV1.1に従い、画風承認前の量産なし。
 4. 既存候補属性は別ファイル。表示上の種族変更や属性提案は得点・生産に反映しない。将来参照効果を試す場合はID別差分・分布と同一山順での得点影響を先に確認し、別の仕様変更として判断する。
 
-## 提案する共通列
+## PR #10 実データとの接続
 
-UTF-8。JSONの各行とCSVのヘッダーに次の文字列7項目を含める。CSVは任意で、存在時は順不同で7列を照合する。
+242e08e の独立台帳を無変更で取り込み。JSONは最上位の characters 配列、CSVは閲覧用抜粋。id を性能IDに結合し art_id を照合する。CSVは行順を問わず全掲載列を照合し related_id は先頭の関係先を扱う。全関係先IDは性能原本の範囲を確認。performance_reference の phase・role・attribute_candidate が一致しない場合は同期を停止する。性能自体は常に pool200.json を読む。
 
-```csv
-card_id,art_id,status,approval_ref,name,occupation,species
-```
+初回20件は全員未承認。20個の固有名は一意で関係先も20件内。全員の種族が仮設定と一致。職業候補40種のうち仮性能側に実在するものは39種。職業や名称の一致は要件にしない。
 
-- card_id と art_id は性能原本の組を維持。重複・範囲外・不一致はエラー。
-- status は draft / pending / approved / rejected。approved は全列必須。approval_ref はユーザー承認を記録した決定項目への参照。プログラムは参照の実在・正当性まで判定しない。
-- name はカード表示名。追加列の固有名、年齢感、性格、関係性などは企画室管理。追加列は現在表示・照合対象外。受領形式が異なる場合は入力変換を調整する。
-- src.characters.display_rows() は承認済みの3表示項目だけを優先し、未受領・未承認行は仮設定を返す。性能変更や人物情報の逆書き込みは行わない。ゲームは pool200.json を直接参照する。人物設定から性能を推定しない。
+### 次回受領時の提案（承認操作は企画室側）
+
+- 今回の draft_20_not_approved または draft は公開不可。部分承認時は最上位 status を mixed にし、各行の approval.name と approval.character を個別管理する。全体の approved だけでは切り替えない。
+- 各状態は draft / pending / rejected / approved。名称承認は approval.name_ref、人物承認は approval.character_ref にユーザー決定の記録先を添える。承認と台帳状態が矛盾する場合や根拠が空の場合は検査エラー。記録先の内容は人が確認する。
+- 名称承認で card_name、人物承認で occupation と species の表示だけを切り替える。未承認部分は仮表示。approval.art は別判定で、この処理からは画像を公開しない。種族・属性の変更案は事前に性能への影響をレビューする。旧7列案は互換用のみ。

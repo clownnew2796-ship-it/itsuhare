@@ -1,0 +1,5 @@
+# キャラクター企画室 CP-CHAR-001/002（候補・未承認）
+担当: 世界観、人物、名称、外見、関係性、フレーバー、人物別プロンプト。Codexは性能、ルール、検証、UI・画像制作。基点はPR #9（PR #8を含む）。ゲームID・数値・候補属性を変更しない。data/characters.jsonは独立台帳、data/characters.csvは閲覧用抜粋。承認済み名前・設定だけを表示に採用し、未承認は仮設定へフォールバック。再生成ツールの対象外とし、同期時にカードID・art_idの1対1照合を行う。種族や属性の変更が性能試験に関わる場合はCodexへ提案し、承認まで元データを維持。
+参照: CHARACTER_WORLD.md、CHARACTER_NAMING.md、CHARACTER_DISTRIBUTION.md、CHARACTER_AUDIT.md、CHARACTER_DECISION_LOG.md。
+工程: 基礎方針→代表20人の候補→ユーザー評価→方針修正→全200人の配置→20人単位の詳細・承認→監査→Codex連携。現在は代表20案の評価待ち。全200人一括生成・画像生成なし。
+台帳: id, art_id, card_name, given_name, title, occupation, species, gender, appearance_age, actual_age（未確定null）、face_type, hair, eyes, build, height, clothes, colors, accessory, place, season_time, gesture, composition, personality, hook, bio, flavor, relations（相手ID・状態・説明）、performance_reference（元コミット・候補属性・phase・role・関係説明）、approval（名称・人物・画像を独立）、prompt（未作成null）、revision。将来読み仮名、居住地ID、所属ID、髪型/髪色分離、顔パーツ、身長数値、人物別プロンプト版を追加しスキーマを確定する。現時点は設計案、承認済み台帳ではない。
