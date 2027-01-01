@@ -18,3 +18,6 @@
 
 ## CP-CHAR-005（代表20人の改訂案・未承認）
 比較用の data/character-revision-proposal-20.json と docs/CHARACTER_REVIEW_CP005.md を追加。既存の20人を維持し、名称、読み、性格と意外性、魅力分類、種族特徴、顔・髪・衣装、場面、関係性を具体化。元台帳の代替ではなく、実行時に読み込まない。名称と人物設定を個別に評価し、ユーザー承認後に正本JSON/CSVへの反映を検討する。
+
+## CP-CHAR-006（世界観・人物統合候補）
+世界観V0.4、代表20人の願い・成果・短期協力・台詞の比較案、C2性能照合と同期条件を追加。docs/CHARACTER_WORLD_V04.md、docs/CHARACTER_INTEGRATION_V04.md、docs/CHARACTER_SYNC_CP006.md、data/character-flavor-v04-proposal.json を参照。正式採用・表示変更・人物量産・画像生成なし。
