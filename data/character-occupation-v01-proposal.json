@@ -1,0 +1,770 @@
+{
+  "status": "draft_independent_occupation_naming_overlay",
+  "source_commit": "a7302a8954285d7c0a5eb6496d00d4e8d83821cf",
+  "source_pool_blob": "f596011a497b11dc4eda61fae0cd0fea69191469",
+  "r2_blob": "39870be6fa2618923169b3604a5c4fa3e1a239e7",
+  "r3_blob": "d6bbf1a82392b996e2202021b736a2c48f822c96",
+  "character_scope": "通常200人のうち34人、代表20人とは別。原本変更なし。",
+  "checks": {
+    "baseline_unique_full_names": 200,
+    "baseline_distinct_given_names": 10,
+    "baseline_distinct_occupations": 39,
+    "overlay_job_counts": {
+      "メイド": 6,
+      "消防士": 4,
+      "看護師": 5
+    },
+    "proposed_display_names_unique_including_10_leaders": 210,
+    "proposed_given_names_unique_among_64_new_candidates": 64
+  },
+  "records": [
+    {
+      "id": "C005",
+      "art_id": "A005",
+      "before": {
+        "name": "朝凪 リト",
+        "occupation": "使い魔訓練士",
+        "species": "その他"
+      },
+      "proposal": {
+        "given_name": "こよみ",
+        "card_name": "備品係のメイド こよみ",
+        "occupation": "メイド",
+        "title": "備品係のメイド",
+        "species": "その他",
+        "adult": true
+      },
+      "attribute_candidate": "産業",
+      "r2_template": "PT045",
+      "r3_group": null,
+      "reason": "物資の棚卸し・修繕・再利用で物資1。",
+      "approval": "draft"
+    },
+    {
+      "id": "C093",
+      "art_id": "A093",
+      "before": {
+        "name": "遠山 アンナ",
+        "occupation": "舞台俳優",
+        "species": "エルフ"
+      },
+      "proposal": {
+        "given_name": "ローネ",
+        "card_name": "衣装室のメイド ローネ",
+        "occupation": "メイド",
+        "title": "衣装室のメイド",
+        "species": "エルフ",
+        "adult": true
+      },
+      "attribute_candidate": "産業",
+      "r2_template": "PT045",
+      "r3_group": null,
+      "reason": "衣装を仕立て直し備品を補充。知識への資源化は手入れの技術。",
+      "approval": "draft"
+    },
+    {
+      "id": "C163",
+      "art_id": "A163",
+      "before": {
+        "name": "花守 リン",
+        "occupation": "交通案内員",
+        "species": "人間"
+      },
+      "proposal": {
+        "given_name": "日和",
+        "card_name": "共同館のメイド 日和",
+        "occupation": "メイド",
+        "title": "共同館のメイド",
+        "species": "人間",
+        "adult": true
+      },
+      "attribute_candidate": "産業",
+      "r2_template": "PT045",
+      "r3_group": null,
+      "reason": "共同拠点の消耗品を整える。",
+      "approval": "draft"
+    },
+    {
+      "id": "C168",
+      "art_id": "A168",
+      "before": {
+        "name": "雨宮 シオン",
+        "occupation": "財団総裁",
+        "species": "吸血鬼"
+      },
+      "proposal": {
+        "given_name": "ノクタ",
+        "card_name": "夜勤のメイド ノクタ",
+        "occupation": "メイド",
+        "title": "夜勤のメイド",
+        "species": "吸血鬼",
+        "adult": true
+      },
+      "attribute_candidate": "産業",
+      "r2_template": "PT045",
+      "r3_group": null,
+      "reason": "夜間の備品補修と翌朝の準備。",
+      "approval": "draft"
+    },
+    {
+      "id": "C075",
+      "art_id": "A075",
+      "before": {
+        "name": "橘 ミオ",
+        "occupation": "交通案内員",
+        "species": "人間"
+      },
+      "proposal": {
+        "given_name": "鈴乃",
+        "card_name": "魔導屋敷のメイド 鈴乃",
+        "occupation": "メイド",
+        "title": "魔導屋敷のメイド",
+        "species": "人間",
+        "adult": true
+      },
+      "attribute_candidate": "産業",
+      "r2_template": "PT037",
+      "r3_group": null,
+      "reason": "魔導機器を整備し稼働可能な魔力を確保。",
+      "approval": "draft"
+    },
+    {
+      "id": "C196",
+      "art_id": "A196",
+      "before": {
+        "name": "日向 ノエル",
+        "occupation": "魔法薬師",
+        "species": "エルフ"
+      },
+      "proposal": {
+        "given_name": "エレナ",
+        "card_name": "学術院のメイド長 エレナ",
+        "occupation": "メイド",
+        "title": "学術院のメイド長",
+        "species": "エルフ",
+        "adult": true
+      },
+      "attribute_candidate": "学術",
+      "r2_template": "PT096",
+      "r3_group": null,
+      "reason": "研究施設の運営支援を所属全体へ広げる。学術属性は所属機関に由来。",
+      "approval": "draft"
+    },
+    {
+      "id": "C088",
+      "art_id": "A088",
+      "before": {
+        "name": "星川 ミオ",
+        "occupation": "数学講師",
+        "species": "獣人"
+      },
+      "proposal": {
+        "given_name": "梢",
+        "card_name": "魔導消防隊の機関員 梢",
+        "occupation": "消防士",
+        "title": "魔導消防隊の機関員",
+        "species": "獣人",
+        "adult": true
+      },
+      "attribute_candidate": "産業",
+      "r2_template": "PT037",
+      "r3_group": null,
+      "reason": "物資で消防車・魔導ポンプを整備し魔力を供給。C130の職業移動先。",
+      "approval": "draft"
+    },
+    {
+      "id": "C070",
+      "art_id": "A070",
+      "before": {
+        "name": "雪城 サラ",
+        "occupation": "消防士",
+        "species": "エルフ"
+      },
+      "proposal": {
+        "given_name": "セリス",
+        "card_name": "防災設備の消防士 セリス",
+        "occupation": "消防士",
+        "title": "防災設備の消防士",
+        "species": "エルフ",
+        "adult": true
+      },
+      "attribute_candidate": "産業",
+      "r2_template": "PT044",
+      "r3_group": null,
+      "reason": "知識を防災設備の運用技術に変換。",
+      "approval": "draft"
+    },
+    {
+      "id": "C157",
+      "art_id": "A157",
+      "before": {
+        "name": "黒羽 アンナ",
+        "occupation": "消防士",
+        "species": "悪魔"
+      },
+      "proposal": {
+        "given_name": "燈子",
+        "card_name": "魔導ポンプの消防士 燈子",
+        "occupation": "消防士",
+        "title": "魔導ポンプの消防士",
+        "species": "悪魔",
+        "adult": true
+      },
+      "attribute_candidate": "産業",
+      "r2_template": "PT037",
+      "r3_group": null,
+      "reason": "救助用魔導機器を整備して魔力を供給。",
+      "approval": "draft"
+    },
+    {
+      "id": "C184",
+      "art_id": "A184",
+      "before": {
+        "name": "雨宮 アカリ",
+        "occupation": "消防士",
+        "species": "エルフ"
+      },
+      "proposal": {
+        "given_name": "イリナ",
+        "card_name": "火災調査の消防士 イリナ",
+        "occupation": "消防士",
+        "title": "火災調査の消防士",
+        "species": "エルフ",
+        "adult": true
+      },
+      "attribute_candidate": "学術",
+      "r2_template": "PT019",
+      "r3_group": null,
+      "reason": "調査と再発防止の知識を生産、報告の成果3点。",
+      "approval": "draft"
+    },
+    {
+      "id": "C018",
+      "art_id": "A018",
+      "before": {
+        "name": "夏目 アンナ",
+        "occupation": "看護師",
+        "species": "獣人"
+      },
+      "proposal": {
+        "given_name": "ミーナ",
+        "card_name": "魔導救急のナース ミーナ",
+        "occupation": "看護師",
+        "title": "魔導救急のナース",
+        "species": "獣人",
+        "adult": true
+      },
+      "attribute_candidate": "魔導",
+      "r2_template": "PT008",
+      "r3_group": null,
+      "reason": "救急医療と希少治癒結晶の回収・精製を兼務。秘宝2生産の世界観根拠は要検証。",
+      "approval": "draft"
+    },
+    {
+      "id": "C023",
+      "art_id": "A023",
+      "before": {
+        "name": "遠山 ノエル",
+        "occupation": "看護師",
+        "species": "竜人"
+      },
+      "proposal": {
+        "given_name": "紗良",
+        "card_name": "診療所のナース 紗良",
+        "occupation": "看護師",
+        "title": "診療所のナース",
+        "species": "竜人",
+        "adult": true
+      },
+      "attribute_candidate": "社会",
+      "r2_template": "PT035",
+      "r3_group": null,
+      "reason": "症例記録と看護研修で知識1、医療成果1点。",
+      "approval": "draft"
+    },
+    {
+      "id": "C057",
+      "art_id": "A057",
+      "before": {
+        "name": "橘 カナデ",
+        "occupation": "看護師",
+        "species": "天使"
+      },
+      "proposal": {
+        "given_name": "フェリカ",
+        "card_name": "地域医療の総看護師長 フェリカ",
+        "occupation": "看護師",
+        "title": "地域医療の総看護師長",
+        "species": "天使",
+        "adult": true
+      },
+      "attribute_candidate": "経済",
+      "r2_template": "PT031",
+      "r3_group": null,
+      "reason": "複数施設の医療体制を整え公共事業成果10点。",
+      "approval": "draft"
+    },
+    {
+      "id": "C150",
+      "art_id": "A150",
+      "before": {
+        "name": "緑野 リト",
+        "occupation": "看護師",
+        "species": "人間"
+      },
+      "proposal": {
+        "given_name": "美澄",
+        "card_name": "臨床研究の看護師 美澄",
+        "occupation": "看護師",
+        "title": "臨床研究の看護師",
+        "species": "人間",
+        "adult": true
+      },
+      "attribute_candidate": "学術",
+      "r2_template": "PT082",
+      "r3_group": null,
+      "reason": "研究と実地医療を結ぶ大規模な臨床成果10点。",
+      "approval": "draft"
+    },
+    {
+      "id": "C186",
+      "art_id": "A186",
+      "before": {
+        "name": "黒羽 サラ",
+        "occupation": "看護師",
+        "species": "エルフ"
+      },
+      "proposal": {
+        "given_name": "エリサ",
+        "card_name": "訪問看護の責任者 エリサ",
+        "occupation": "看護師",
+        "title": "訪問看護の責任者",
+        "species": "エルフ",
+        "adult": true
+      },
+      "attribute_candidate": "経済",
+      "r2_template": "PT059",
+      "r3_group": null,
+      "reason": "資材と人員調整による訪問看護網の成果5点。",
+      "approval": "draft"
+    },
+    {
+      "id": "C025",
+      "art_id": "A025",
+      "before": {
+        "name": "白峰 サラ",
+        "occupation": "生花店主",
+        "species": "獣人"
+      },
+      "proposal": {
+        "given_name": "ブリナ",
+        "card_name": "循環資材工場の主任 ブリナ",
+        "occupation": "資材工場長",
+        "title": "循環資材工場の主任",
+        "species": "獣人",
+        "adult": true
+      },
+      "attribute_candidate": "産業",
+      "r2_template": "PT011",
+      "r3_group": "fixed_power",
+      "reason": "大規模再生工程で物資3（R2）または4（R3A）。生花店主から変更。",
+      "approval": "draft"
+    },
+    {
+      "id": "C030",
+      "art_id": "A030",
+      "before": {
+        "name": "星川 リト",
+        "occupation": "財団総裁",
+        "species": "獣人"
+      },
+      "proposal": {
+        "given_name": "ラウネ",
+        "card_name": "大魔導炉の開発主任 ラウネ",
+        "occupation": "魔導炉開発者",
+        "title": "大魔導炉の開発主任",
+        "species": "獣人",
+        "adult": true
+      },
+      "attribute_candidate": "魔導",
+      "r2_template": "PT013",
+      "r3_group": "fixed_power",
+      "reason": "高出力炉の建設・運転で魔力3/4。財団総裁から変更。",
+      "approval": "draft"
+    },
+    {
+      "id": "C099",
+      "art_id": "A099",
+      "before": {
+        "name": "風間 カナデ",
+        "occupation": "交通案内員",
+        "species": "獣人"
+      },
+      "proposal": {
+        "given_name": "理緒",
+        "card_name": "共鳴研究の主任 理緒",
+        "occupation": "共鳴研究者",
+        "title": "共鳴研究の主任",
+        "species": "獣人",
+        "adult": true
+      },
+      "attribute_candidate": "学術",
+      "r2_template": "PT048",
+      "r3_group": "attribute_production",
+      "reason": "研究者の共同成果を知識生産へ転換。R2固定2、R3B学術参照。",
+      "approval": "draft"
+    },
+    {
+      "id": "C107",
+      "art_id": "A107",
+      "before": {
+        "name": "秋庭 アンナ",
+        "occupation": "財団総裁",
+        "species": "人間"
+      },
+      "proposal": {
+        "given_name": "アニカ",
+        "card_name": "工房網の設計者 アニカ",
+        "occupation": "生産網設計者",
+        "title": "工房網の設計者",
+        "species": "人間",
+        "adult": true
+      },
+      "attribute_candidate": "産業",
+      "r2_template": "PT051",
+      "r3_group": "attribute_production",
+      "reason": "工房を結び資材の再配分を効率化。R2固定3、R3B産業参照。",
+      "approval": "draft"
+    },
+    {
+      "id": "C059",
+      "art_id": "A059",
+      "before": {
+        "name": "朝凪 アカリ",
+        "occupation": "植物学者",
+        "species": "人間"
+      },
+      "proposal": {
+        "given_name": "琴葉",
+        "card_name": "環都研究会の議長 琴葉",
+        "occupation": "研究統括者",
+        "title": "環都研究会の議長",
+        "species": "人間",
+        "adult": true
+      },
+      "attribute_candidate": "学術",
+      "r2_template": "PT033",
+      "r3_group": "attribute_scoring",
+      "reason": "研究発表を取りまとめる成果。R2全員参照、R3C学術参照。",
+      "approval": "draft"
+    },
+    {
+      "id": "C143",
+      "art_id": "A143",
+      "before": {
+        "name": "雨宮 カナデ",
+        "occupation": "植物学者",
+        "species": "人間"
+      },
+      "proposal": {
+        "given_name": "レナータ",
+        "card_name": "都市事業の総監 レナータ",
+        "occupation": "事業統括者",
+        "title": "都市事業の総監",
+        "species": "人間",
+        "adult": true
+      },
+      "attribute_candidate": "経済",
+      "r2_template": "PT075",
+      "r3_group": "attribute_scoring",
+      "reason": "経済活動を統合し成果を拡大。",
+      "approval": "draft"
+    },
+    {
+      "id": "C130",
+      "art_id": "A130",
+      "before": {
+        "name": "花守 シオン",
+        "occupation": "消防士",
+        "species": "竜人"
+      },
+      "proposal": {
+        "given_name": "ヴァリス",
+        "card_name": "古層文化の継承者 ヴァリス",
+        "occupation": "文化遺産継承者",
+        "title": "古層文化の継承者",
+        "species": "竜人",
+        "adult": true
+      },
+      "attribute_candidate": "社会",
+      "r2_template": "PT063",
+      "r3_group": "attribute_scoring",
+      "reason": "秘宝と知識を展示・継承へ結び付ける。R3C社会参照。消防士から変更。",
+      "approval": "draft"
+    },
+    {
+      "id": "C192",
+      "art_id": "A192",
+      "before": {
+        "name": "風間 アンナ",
+        "occupation": "銀行員",
+        "species": "エルフ"
+      },
+      "proposal": {
+        "given_name": "クラリス",
+        "card_name": "工房支援の財務総監 クラリス",
+        "occupation": "産業金融家",
+        "title": "工房支援の財務総監",
+        "species": "エルフ",
+        "adult": true
+      },
+      "attribute_candidate": "経済",
+      "r2_template": "PT092",
+      "r3_group": "attribute_scoring",
+      "reason": "工房を資金・事業面で支え産業人数に応じる得点。",
+      "approval": "draft"
+    },
+    {
+      "id": "C011",
+      "art_id": "A011",
+      "before": {
+        "name": "遠山 アカリ",
+        "occupation": "生花店主",
+        "species": "人間"
+      },
+      "proposal": {
+        "given_name": "風音",
+        "card_name": "風車の魔導技師 風音",
+        "occupation": "風力魔導技師",
+        "title": "風車の魔導技師",
+        "species": "人間",
+        "adult": true
+      },
+      "attribute_candidate": "産業",
+      "r2_template": "PT037",
+      "r3_group": null,
+      "reason": "物資で風力魔導器を稼働し魔力1。",
+      "approval": "draft"
+    },
+    {
+      "id": "C081",
+      "art_id": "A081",
+      "before": {
+        "name": "白峰 ユズキ",
+        "occupation": "鉄道整備士",
+        "species": "人間"
+      },
+      "proposal": {
+        "given_name": "茉帆",
+        "card_name": "魔導鉄道の整備士 茉帆",
+        "occupation": "鉄道整備士",
+        "title": "魔導鉄道の整備士",
+        "species": "人間",
+        "adult": true
+      },
+      "attribute_candidate": "産業",
+      "r2_template": "PT037",
+      "r3_group": null,
+      "reason": "部品で動力装置を整え魔力1。",
+      "approval": "draft"
+    },
+    {
+      "id": "C032",
+      "art_id": "A032",
+      "before": {
+        "name": "朝凪 リン",
+        "occupation": "司書",
+        "species": "エルフ"
+      },
+      "proposal": {
+        "given_name": "ネリア",
+        "card_name": "晶炉の研究技師 ネリア",
+        "occupation": "結晶研究者",
+        "title": "晶炉の研究技師",
+        "species": "エルフ",
+        "adult": true
+      },
+      "attribute_candidate": "魔導",
+      "r2_template": "PT055",
+      "r3_group": null,
+      "reason": "結晶炉を運転し魔力2と秘宝1。",
+      "approval": "draft"
+    },
+    {
+      "id": "C119",
+      "art_id": "A119",
+      "before": {
+        "name": "遠山 カナデ",
+        "occupation": "飛行術講師",
+        "species": "人間"
+      },
+      "proposal": {
+        "given_name": "ルフナ",
+        "card_name": "空路の魔導探査士 ルフナ",
+        "occupation": "飛行探査士",
+        "title": "空路の魔導探査士",
+        "species": "人間",
+        "adult": true
+      },
+      "attribute_candidate": "魔導",
+      "r2_template": "PT055",
+      "r3_group": null,
+      "reason": "探査機関の動力維持と希少結晶の回収。",
+      "approval": "draft"
+    },
+    {
+      "id": "C123",
+      "art_id": "A123",
+      "before": {
+        "name": "橘 サラ",
+        "occupation": "地質調査員",
+        "species": "竜人"
+      },
+      "proposal": {
+        "given_name": "ドリア",
+        "card_name": "鉱脈調査の主任 ドリア",
+        "occupation": "地質調査員",
+        "title": "鉱脈調査の主任",
+        "species": "竜人",
+        "adult": true
+      },
+      "attribute_candidate": "産業",
+      "r2_template": "PT084",
+      "r3_group": null,
+      "reason": "採掘資材と希少鉱石を供給。",
+      "approval": "draft"
+    },
+    {
+      "id": "C179",
+      "art_id": "A179",
+      "before": {
+        "name": "朝凪 カナデ",
+        "occupation": "橋梁技師",
+        "species": "人間"
+      },
+      "proposal": {
+        "given_name": "由良",
+        "card_name": "遺構調査の橋梁技師 由良",
+        "occupation": "遺構調査技師",
+        "title": "遺構調査の橋梁技師",
+        "species": "人間",
+        "adult": true
+      },
+      "attribute_candidate": "魔導",
+      "r2_template": "PT086",
+      "r3_group": null,
+      "reason": "構造調査から知識と遺構の秘宝を供給。",
+      "approval": "draft"
+    },
+    {
+      "id": "C193",
+      "art_id": "A193",
+      "before": {
+        "name": "雨宮 ミオ",
+        "occupation": "幻術演出家",
+        "species": "獣人"
+      },
+      "proposal": {
+        "given_name": "ミレイア",
+        "card_name": "星晶博覧会の総監 ミレイア",
+        "occupation": "遺産展示総監",
+        "title": "星晶博覧会の総監",
+        "species": "獣人",
+        "adult": true
+      },
+      "attribute_candidate": "社会",
+      "r2_template": "PT093",
+      "r3_group": null,
+      "reason": "秘宝8を大規模展示へ投入して14点。",
+      "approval": "draft"
+    },
+    {
+      "id": "C198",
+      "art_id": "A198",
+      "before": {
+        "name": "秋庭 サラ",
+        "occupation": "会計士",
+        "species": "人間"
+      },
+      "proposal": {
+        "given_name": "珠紀",
+        "card_name": "古代遺産の鑑定総監 珠紀",
+        "occupation": "古代遺産鑑定士",
+        "title": "古代遺産の鑑定総監",
+        "species": "人間",
+        "adult": true
+      },
+      "attribute_candidate": "社会",
+      "r2_template": "PT098",
+      "r3_group": null,
+      "reason": "希少遺物8を鑑定・保全・公開して14点。",
+      "approval": "draft"
+    },
+    {
+      "id": "C049",
+      "art_id": "A049",
+      "before": {
+        "name": "星川 ノエル",
+        "occupation": "市場仲買人",
+        "species": "人間"
+      },
+      "proposal": {
+        "given_name": "穂乃",
+        "card_name": "小さな遺物館の案内人 穂乃",
+        "occupation": "遺物展示員",
+        "title": "小さな遺物館の案内人",
+        "species": "人間",
+        "adult": true
+      },
+      "attribute_candidate": "社会",
+      "r2_template": "PT025",
+      "r3_group": null,
+      "reason": "秘宝4を公開展示して6点。",
+      "approval": "draft"
+    },
+    {
+      "id": "C052",
+      "art_id": "A052",
+      "before": {
+        "name": "橘 アンナ",
+        "occupation": "司書",
+        "species": "竜人"
+      },
+      "proposal": {
+        "given_name": "ヴェリナ",
+        "card_name": "古層文庫の司書 ヴェリナ",
+        "occupation": "古文書司書",
+        "title": "古層文庫の司書",
+        "species": "竜人",
+        "adult": true
+      },
+      "attribute_candidate": "社会",
+      "r2_template": "PT027",
+      "r3_group": null,
+      "reason": "秘宝5を古文書保存と公開へ投入し8点。",
+      "approval": "draft"
+    },
+    {
+      "id": "C133",
+      "art_id": "A133",
+      "before": {
+        "name": "星川 アカリ",
+        "occupation": "旅館経営者",
+        "species": "その他"
+      },
+      "proposal": {
+        "given_name": "リュカ",
+        "card_name": "遺跡宿の女主人 リュカ",
+        "occupation": "遺産宿経営者",
+        "title": "遺跡宿の女主人",
+        "species": "その他",
+        "adult": true
+      },
+      "attribute_candidate": "社会",
+      "r2_template": "PT065",
+      "r3_group": null,
+      "reason": "秘宝4を遺跡保存型宿の整備に活かし6点。",
+      "approval": "draft"
+    }
+  ]
+}
