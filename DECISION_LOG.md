@@ -34,3 +34,5 @@
 
 - D026 PR #6（87caff2）のD018/019をD024/025として取り込み、既存D018〜023を保持。ART_GUIDELINES、AGENTS、prompts、assets/references、docs/ART_STYLE_TRIALを統合。assets/everydayの旧文は試験履歴に隔離し共通パスを正本にリンク。assets/trial11で3点の生成・縮小・合成を確認。進捗・タスク更新。今回の顔評価・採否未確定。
 - D027 T02の作画への懸念を試験記録と試験手順に反映。箇所と採否は未指定。差分確認のみ。
+
+- D028 企画室との分担を反映。docs/CHARACTER_HANDOFF.md と src/characters.py に承認優先の表示案を用意。CP-005の2人用処理と自動対戦を src/、tests/、tools/summarize_matches.py、docs/CP005.md、docs/matches.csv に追加。AGENTS、README、DESIGN_MASTER、進捗・タスクを更新。21件通過。人物未受領。試験方策・連携形式は暫定。ゲーム仕様・性能・画像は変更なし。
