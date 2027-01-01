@@ -24,3 +24,6 @@
 
 ## CP-CHAR-007（文明史・伝承候補）
 文明史6区分、伝承4件、社会的摩擦5件を設計し、既存20人の現在の仕事へ関連付けた。docs/CHARACTER_HISTORY_V01.md、docs/CHARACTER_WORLD_TEXTURE_V01.md、data/world-lore-v01-proposal.json を参照。全て未承認。人物・性能台帳と画像は変更しない。次工程は代表人物の魅力比較と評価方法の整備。
+
+## CP-CHAR-008（人物魅力・嗜好比較候補）
+既存7魅力系統に独立した9第一印象方向を提案。代表20人の仮タグ、既存7サンプル、6比較（文章3・画像候補3）と未評価記録を追加。docs/CHARACTER_PREFERENCE_V01.md、data/character-preference-v01-proposal.json 参照。嗜好・個別人物・画風の正式承認や200人配分変更なし。次工程は主要組織の理念。
