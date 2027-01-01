@@ -44,3 +44,5 @@
 - D031 B2/C2の独立割当、src/retest系・比較処理・生成ツール・検査とdocs/RETEST.md、対戦CSV、集計を追加。候補20件の元性能維持とR2/R3切替を再試験。30件通過。C2は試遊候補のみ。
 
 - D032 C2の資源利用を追跡。src/c2_audit.py、tools/c2_summary.py、docs/C2_FLOW.md、CSVを追加。src/engine.pyの試験盤面とステップ通知を拡張。src/table.pyにローカル試遊、tests/test_c2.pyと説明・進捗・タスクを更新。33件通過。比較条件は未承認で原本不変。
+
+- D033 カード4案をT01で比較。得点と生産を区別しやすいBを試遊画面だけに仮適用。src/cards_ui.py、src/table.py・css・js、tools/proof_cards.py、tools/check_table.py、assets/layout、docs/CARD_STUDIES.mdと案内を更新。性能・人物原本・ルール変更なし。
