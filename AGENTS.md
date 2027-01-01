@@ -12,3 +12,5 @@ PROJECT_CHARTER.md とユーザー承認済み追補（DECISION_LOG.md）、DESI
 
 ## アート関連作業
 画像生成・画像組み込み・画風変更時は ART_GUIDELINES.md、prompts/style_base.txt、prompts/style_avoid.txt、CARD_LAYOUT.md を確認する。ユーザー提示の左画像を画風の目標、右を不採用方向とする。参考画像の実体がない場合は取得済みとみなさない。画風承認前の一括生成は禁止。カード性能や世界観の確定状態を無断変更しない。
+
+V1.1以降は顔の魅力・非写実的なアニメ顔・瞳・表情を最優先。線と塗りの適度な幅を許容し、全員を同じ顔にしない。assets/references/README.md の評価記録と docs/ART_STYLE_TRIAL.md の試作・判定手順を参照。未評価を採用扱いせず、第三者作品の利用条件を確認する。
