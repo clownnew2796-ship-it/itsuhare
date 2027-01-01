@@ -50,3 +50,5 @@
 - D034 B案で3人の構図差を検査。src/cards_ui.py、src/table.py、tools/proof_portraits.py、assets/layout/portraits.*、docs/CARD_STUDIES.mdを更新。試験画面限定。採用・性能変更なし。
 
 - D035 CP-003.6 仮説検証。AUDIT_CP003_5、CARD_DESIGN、docs/CP0036.md、評価・集計CSV、data/evaluation.schema.json、data/profiles/cp0036.json、src/balance36.py、tests/test_balance36.pyと進捗・タスクを更新。初動と戦略差を分離。37件通過、4800戦。原本と承認状態を維持。
+
+- D036 CP-M01 統括案。docs/CP-M01.md、DEVELOPMENT_STATUS.md、TASK_QUEUE.md、本履歴を更新。主系列と草稿の重複を分離し、試遊C2・対照B2、意匠Bは暫定。37件通過。AI比較は計画のみ。仕様採否・人物・実装・main変更なし。
