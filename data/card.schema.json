@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id","art_id","status","gender","name","occupation","species","phase","role","cost","recycle","production","fixed_vp","count_character"],
+  "properties": {
+    "id": {"type":"string","pattern":"^C[0-9]{3}$"},
+    "art_id": {"type":"string","pattern":"^A[0-9]{3}$"},
+    "status": {"const":"prototype"},
+    "gender": {"const":"female"},
+    "name": {"type":"string","minLength":1},
+    "occupation": {"type":"string","minLength":1},
+    "species": {"type":"string","minLength":1},
+    "phase": {"enum":["early","mid","late"]},
+    "role": {"enum":["producer","hybrid","fixed","count_character"]},
+    "cost": {"$ref":"#/$defs/map","minProperties":1},
+    "recycle": {"$ref":"#/$defs/resource"},
+    "production": {"$ref":"#/$defs/map","maxProperties":1},
+    "fixed_vp": {"type":"integer","minimum":0,"maximum":12},
+    "count_character": {"enum":[0,1]}
+  },
+  "$defs": {
+    "resource": {"enum":["MAT","MANA","KNOW","REN","REL"]},
+    "map": {"type":"object","propertyNames":{"$ref":"#/$defs/resource"},
+            "additionalProperties":{"type":"integer","minimum":1,"maximum":10}}
+  }
+}
