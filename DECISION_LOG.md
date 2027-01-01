@@ -38,3 +38,5 @@
 - D028 企画室との分担を反映。docs/CHARACTER_HANDOFF.md と src/characters.py に承認優先の表示案を用意。CP-005の2人用処理と自動対戦を src/、tests/、tools/summarize_matches.py、docs/CP005.md、docs/matches.csv に追加。AGENTS、README、DESIGN_MASTER、進捗・タスクを更新。21件通過。人物未受領。試験方策・連携形式は暫定。ゲーム仕様・性能・画像は変更なし。
 
 - D029 PR #10 242e08eの企画資料と独立台帳を無変更で受領。src/characters.pyとdocs/CHARACTER_HANDOFF.mdで個別承認に対応。src/engine.py、src/experiment.py、tests/test_cp006.py、docs/CP006.mdと対戦CSV、進捗・タスクを更新。27件通過。正式採用なし、性能変更なし。
+
+- D030 PR #10 fbdd6b6の比較提案を受領。data/profiles、tools/build_templates.py、srcのドラフト拡張と比較処理、tests/test_templates.py、docsの集計・対戦記録を追加。29件通過。100種類を試遊候補に推奨、未承認。原本・人物・ルールの変更なし。

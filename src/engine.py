@@ -1,4 +1,4 @@
-"""Two-seat V0.2. Strategies choose picks, plan IDs and allocation targets."""
+"""V0.2 with experimental clockwise multiplayer draft. Strategies choose picks, plan IDs and allocation targets."""
 import json
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -82,18 +82,19 @@ class Board:
 
 
 def draft(cards, pickers):
-    if len(cards) != HAND*2 or len({c['id'] for c in cards}) != len(cards):
+    seats = len(pickers)
+    if not 2 <= seats <= 5 or len(cards) != HAND*seats or len({c['id'] for c in cards}) != len(cards):
         raise ValueError('Invalid deal')
-    hands = [list(cards[:HAND]), list(cards[HAND:])]
-    picks = [[], []]
+    hands = [list(cards[j:j+HAND]) for j in range(0,len(cards),HAND)]
+    picks = [[] for _ in hands]
     for _ in range(HAND):
-        indices = [pickers[i](tuple(hands[i]), tuple(picks[i]), tuple(picks[1-i]))
-                   for i in range(2)]
+        indices = [pickers[i](tuple(hands[i]), tuple(picks[i]), tuple(c for j,h in enumerate(picks) if j!=i for c in h))
+                   for i in range(seats)]
         if any(type(j) is not int or not 0 <= j < len(hands[0]) for j in indices):
             raise ValueError('Invalid pick')
         for i, j in enumerate(indices):
             picks[i].append(hands[i].pop(j))
-        hands.reverse()
+        hands = hands[-1:] + hands[:-1]
     return picks
 
 
@@ -113,22 +114,24 @@ def winners(boards):
 
 
 def play(deck, bots):
-    if len(bots) != 2 or len(deck) not in (60,150,200) or len({c['id'] for c in deck}) != len(deck):
-        raise ValueError('Expected two seats and a unique supported deck')
-    boards = [Board(), Board()]
+    seats = len(bots)
+    if (not 2 <= seats <= 5 or len(deck) not in (60,150,200)
+            or len(deck) < seats*HAND*ROUNDS or len({c['id'] for c in deck}) != len(deck)):
+        raise ValueError('Expected 2-5 seats and a unique supported deck')
+    boards = [Board() for _ in bots]
     history = []
     for turn in range(1, ROUNDS+1):
-        end = turn*2*HAND
-        picks = draft(deck[end-2*HAND:end], [
+        end = turn*seats*HAND
+        picks = draft(deck[end-seats*HAND:end], [
             lambda hand, own, opp, i=i: bots[i].pick(boards[i], turn, hand, own, opp)
-            for i in range(2)])
+            for i in range(seats)])
         payments = [b.plan(hand, bot.keep(b, turn, hand))
                     for b, hand, bot in zip(boards, picks, bots)]
         for b, tokens, bot in zip(boards, payments, bots):
             b.allocate(tokens, bot.target)
         initial = [[b.output(r) for b in boards] for r in RES]
         steps = produce(boards, [bot.target for bot in bots])
-        if sorted(boards[0].ids()+boards[1].ids()) != sorted(c['id'] for c in deck[:end]):
+        if sorted(cid for b in boards for cid in b.ids()) != sorted(c['id'] for c in deck[:end]):
             raise RuntimeError('Lost or duplicated card')
         history.append([dict(joined=len(b.joined), pending=len(b.pending), score=b.score(),
                              surplus=b.wasted, chain=sum(s[i]-a[i] for s,a in zip(steps,initial)),
