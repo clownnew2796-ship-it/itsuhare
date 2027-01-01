@@ -1,0 +1,12 @@
+{
+  "status": "experiment",
+  "weights": {"MAT":1.0,"MANA":1.2,"KNOW":1.4,"REN":1.7,"REL":2.0},
+  "seed_start": 36000,
+  "seeds": 100,
+  "styles": ["growth","fixed","count","switch"],
+  "profiles": {
+    "base": {"cards":"cards.json","rules":"rules_v0.2.json","abilities":[]},
+    "mix": {"parent":"base","hybrid_to_producer":["C021","C022"]},
+    "advanced": {"parent":"base","enabled":false,"candidate":"completion_reward","target":"C021","resource":"MAT","amount":1}
+  }
+}
