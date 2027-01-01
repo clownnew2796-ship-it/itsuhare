@@ -89,3 +89,44 @@ def study():
     <div class="panels">{panels}</div>{legend()}
     <p>下段は下端10 mmの露出を3枚分再現。A4横・倍率100%で印刷。人物・数値は比較専用。</p>
     <div class="ruler">50 mm</div></main></html>"""
+
+
+def portraits():
+    # Standalone fixtures, deliberately unrelated to C and A identifiers.
+    samples = [
+        ('T01','リゼ','王立図書館の司書',dict(MAT=2,MANA=1,KNOW=2),dict(KNOW=2),'REL',3,0),
+        ('T02','ナギ','海辺の陶器店主',dict(MAT=2),dict(MANA=1,REN=1),'MAT',0,0),
+        ('T03','ヴェラ','経営者',dict(MAT=2,MANA=2,KNOW=2,REN=2,REL=2),{},'KNOW',0,1),
+    ]
+    images = ''
+    tiles = ''
+    for tid,name,job,cost,out,recycle,vp,mult in samples:
+        data = b64encode((ROOT/f'assets/trial11/{tid}.webp').read_bytes()).decode()
+        images += f".{tid} img{{content:url(data:image/webp;base64,{data})}}"
+        fixture = dict(id=tid,cost=cost,production=out,recycle=recycle,
+                       fixed_vp=vp,count_character=mult)
+        tile = card(fixture,'B','data:,',dict(name=name,occupation=job))
+        tiles += f'<article class="{tid}">{tile}</article>'
+    return f"""<!doctype html><html lang="ja"><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>イツハレ｜人物比較</title><style>{CSS}{images}
+    main{{max-width:1080px}}.trio{{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}}
+    .mini,.stack{{width:min(100%,500px)}}.strip{{display:flex;gap:28px;align-items:center}}
+    .strip>section{{flex:1;min-width:0}}.stack{{margin:0;max-width:300px}}
+    .trio .scene{{object-position:center top}}
+    h2{{font-size:17px}}
+    @media screen and (max-width:750px){{
+      .strip{{display:block}}.large{{grid-template-columns:1fr}}.mini{{gap:5px}}
+    }}
+    @media print{{
+      @page{{size:A4 portrait;margin:0}}
+      main{{padding:10mm 6mm}}.large{{grid-template-columns:repeat(3,63mm);gap:4mm}}
+      .strip{{display:block}}.stack{{width:63mm}}
+    }}
+    </style><main><header><strong>イツハレ　/　夜の書庫</strong> B　 ·　人物比較　 /　 T01 – T03</header>
+    <p>左列　加入コスト　　右上　資源化　　下端　得点・生産・試験ID</p>
+    <div class="trio large">{tiles}</div>{legend()}
+    <div class="strip"><section><h2>ドラフト縮小</h2><div class="trio mini">{tiles}</div></section>
+    <section><h2>所属後　/　下端10 mm</h2><div class="stack">{tiles}</div></section></div>
+    <p>人物・数値は比較専用。T02は作画再確認中。A4縦・倍率100%で印刷。</p>
+    <div class="ruler">50 mm</div></main></html>"""

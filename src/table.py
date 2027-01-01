@@ -3,7 +3,7 @@ from html import escape
 from http.server import BaseHTTPRequestHandler, HTTPServer
 import random
 from urllib.parse import parse_qs
-from .cards_ui import CSS, LABELS, ROOT, card, icon, legend, study
+from .cards_ui import CSS, LABELS, ROOT, card, icon, legend, portraits, study
 from .engine import Board, HAND, RES, ROUNDS, RULES, draft, produce
 from .experiment import Planner
 from .template_trial import profile
@@ -71,7 +71,7 @@ class Table:
         return f"""<!doctype html><html lang="ja"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>イツハレ｜C2 試遊</title>
 <style>{CSS}</style><main><header><strong>イツハレ　/　C2 試遊</strong>
-<span>第 {self.turn} / 4 ラウンド　山順 {self.seed}</span><a href="/design" target="_blank">カード4案</a><a href="/">新しい対戦</a></header>
+<span>第 {self.turn} / 4 ラウンド　山順 {self.seed}</span><a href="/design" target="_blank">カード4案</a><a href="/portraits" target="_blank">人物比較</a><a href="/">新しい対戦</a></header>
 <section class="scores">{scores}</section>{legend()}
 <small>左列は加入コスト、右上は資源化、下段は得点・生産・ID。中央のPT番号は仮性能の種類です。</small>
 {body}{details}
@@ -183,6 +183,8 @@ def render(seed,actions):
 
 class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
+        if self.path.partition("?")[0]=="/portraits":
+            return self.send_content(portraits().encode())
         if self.path.partition('?')[0]=='/design':
             return self.send_content(study().encode())
         self.respond(parse_qs(self.path.partition('?')[2]),False)
