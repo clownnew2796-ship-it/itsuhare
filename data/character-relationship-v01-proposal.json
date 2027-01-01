@@ -1,0 +1,247 @@
+{
+  "status": "relationship_overlay_draft_not_for_runtime",
+  "policy": "adult_harem_non_explicit_romance",
+  "policy_selection": "user_approved_direction_2027-01-02",
+  "source_commit": "e9d735f11dd6fe2c6e5752e91342ceaa280d9146",
+  "source_blob": "ccd736b25a31d1b8b67e58158a55747f40e2265b",
+  "allocation_proposal": [
+    {
+      "id": "R01",
+      "label": "献身・忠誠",
+      "count": 30
+    },
+    {
+      "id": "R02",
+      "label": "積極的恋愛",
+      "count": 30
+    },
+    {
+      "id": "R03",
+      "label": "清楚・純愛",
+      "count": 30
+    },
+    {
+      "id": "R04",
+      "label": "高嶺の花",
+      "count": 25
+    },
+    {
+      "id": "R05",
+      "label": "包容・年上",
+      "count": 30
+    },
+    {
+      "id": "R06",
+      "label": "小悪魔・競争",
+      "count": 25
+    },
+    {
+      "id": "R07",
+      "label": "自由・相棒",
+      "count": 30
+    }
+  ],
+  "characters": [
+    {
+      "id": "C003",
+      "source_name": "思い出の時計職人 ミレナ",
+      "relationship_tendency": "R05",
+      "approach": "穏やかな日常を共有する",
+      "private_scene_candidate": "閉店後、直した時計を眺めながらお茶を飲む。",
+      "flavor_candidate": "今日はもう仕事の話はおしまい。あなたの話を聞かせて。",
+      "relationship_status": "possible_mutual_affection_not_automatic",
+      "approval": "draft"
+    },
+    {
+      "id": "C007",
+      "source_name": "異種族の仕立師 紬希",
+      "relationship_tendency": "R06",
+      "approach": "勝ち気な親愛",
+      "private_scene_candidate": "新しい服の試着で意見を求め、褒められると照れ隠しをする。",
+      "flavor_candidate": "似合ってる？　……もう少しちゃんと見てよ。",
+      "relationship_status": "possible_mutual_affection_not_automatic",
+      "approval": "draft"
+    },
+    {
+      "id": "C036",
+      "source_name": "始発の機関技師 エルネ",
+      "relationship_tendency": "R07",
+      "approach": "無言でも通じる相棒",
+      "private_scene_candidate": "休日の終点までの市電旅に誘う。",
+      "flavor_candidate": "次の休み、終点まで付き合ってくれないか。",
+      "relationship_status": "possible_mutual_affection_not_automatic",
+      "approval": "draft"
+    },
+    {
+      "id": "C060",
+      "source_name": "工房連盟の代表 マルヴァ",
+      "relationship_tendency": "R01",
+      "approach": "対等な信頼と長期の絆",
+      "private_scene_candidate": "会議後に二人で菓子を選ぶ時間を楽しみにする。",
+      "flavor_candidate": "仕事はここまでだ。今日は私がご馳走しよう。",
+      "relationship_status": "possible_mutual_affection_not_automatic",
+      "approval": "draft"
+    },
+    {
+      "id": "C004",
+      "source_name": "灯りの魔導職人 フィーネ",
+      "relationship_tendency": "R02",
+      "approach": "率直な好意",
+      "private_scene_candidate": "仕事帰りに灯りのともる通りを一緒に歩きたがる。",
+      "flavor_candidate": "帰り道、一緒に歩こうよ。まだ話したいことがあるんだ。",
+      "relationship_status": "possible_mutual_affection_not_automatic",
+      "approval": "draft"
+    },
+    {
+      "id": "C076",
+      "source_name": "翼ある修理士 ユリエ",
+      "relationship_tendency": "R03",
+      "approach": "静かに深まる親愛",
+      "private_scene_candidate": "中古市で見つけた品を二人で修理する約束。",
+      "flavor_candidate": "次のお休み、ご一緒してもいいでしょうか。",
+      "relationship_status": "possible_mutual_affection_not_automatic",
+      "approval": "draft"
+    },
+    {
+      "id": "C033",
+      "source_name": "夜晶の鑑定士 セラフィナ",
+      "relationship_tendency": "R04",
+      "approach": "皮肉の奥の関心",
+      "private_scene_candidate": "夜の工房で珍しい鉱石の話をする。",
+      "flavor_candidate": "あなたには見せてもいいわ。私のとっておきなの。",
+      "relationship_status": "possible_mutual_affection_not_automatic",
+      "approval": "draft"
+    },
+    {
+      "id": "C148",
+      "source_name": "環都の結界主任 イレーネ",
+      "relationship_tendency": "R01",
+      "approach": "責任と信頼に基づく親愛",
+      "private_scene_candidate": "休日の舞台劇へ誘い、仕事とは違う表情を見せる。",
+      "flavor_candidate": "休暇だ。今夜くらい、私に付き合ってもらえないか。",
+      "relationship_status": "possible_mutual_affection_not_automatic",
+      "approval": "draft"
+    },
+    {
+      "id": "C066",
+      "source_name": "星待ちの観測員 リシア",
+      "relationship_tendency": "R03",
+      "approach": "共通の夢から生まれる好意",
+      "private_scene_candidate": "晴れた夜に観測所で星座の逸話を語る。",
+      "flavor_candidate": "今度は二人で、あの星を見つけたいな。",
+      "relationship_status": "possible_mutual_affection_not_automatic",
+      "approval": "draft"
+    },
+    {
+      "id": "C014",
+      "source_name": "古層の測量士 澪那",
+      "relationship_tendency": "R06",
+      "approach": "気兼ねない競争と親愛",
+      "private_scene_candidate": "休日の街歩きで道案内を競い合う。",
+      "flavor_candidate": "先に広場へ着いた方が勝ち。負けたらお茶ね。",
+      "relationship_status": "possible_mutual_affection_not_automatic",
+      "approval": "draft"
+    },
+    {
+      "id": "C098",
+      "source_name": "星図解析官 オルカ",
+      "relationship_tendency": "R07",
+      "approach": "知的な相棒",
+      "private_scene_candidate": "共同研究のあと互いの不得意な趣味を笑い合う。",
+      "flavor_candidate": "あなたとなら、研究以外の話も悪くない。",
+      "relationship_status": "possible_mutual_affection_not_automatic",
+      "approval": "draft"
+    },
+    {
+      "id": "C138",
+      "source_name": "百年種子庫の学者 若葉",
+      "relationship_tendency": "R05",
+      "approach": "長い時間を見据えた親愛",
+      "private_scene_candidate": "種子庫の庭で未来に咲く花を想像する。",
+      "flavor_candidate": "この花が咲いたら、一緒に見ましょうね。",
+      "relationship_status": "possible_mutual_affection_not_automatic",
+      "approval": "draft"
+    },
+    {
+      "id": "C015",
+      "source_name": "夜の融資相談員 ベルナ",
+      "relationship_tendency": "R04",
+      "approach": "余裕と慎重な好意",
+      "private_scene_candidate": "閉店後の菓子店に誘い、数字の話から離れる。",
+      "flavor_candidate": "今日は損得抜きで。少し付き合ってくださる？",
+      "relationship_status": "possible_mutual_affection_not_automatic",
+      "approval": "draft"
+    },
+    {
+      "id": "C035",
+      "source_name": "港湾管制官 ノアリス",
+      "relationship_tendency": "R07",
+      "approach": "互いの自由を尊重する相棒",
+      "private_scene_candidate": "予定を決めない散歩に誘う。",
+      "flavor_candidate": "行き先は未定です。よければ一緒に。",
+      "relationship_status": "possible_mutual_affection_not_automatic",
+      "approval": "draft"
+    },
+    {
+      "id": "C037",
+      "source_name": "潮路の会計士 ナミエ",
+      "relationship_tendency": "R06",
+      "approach": "機知と軽い駆け引き",
+      "private_scene_candidate": "港の食堂で食事を共にし、冗談を交わす。",
+      "flavor_candidate": "今日の勘定は私が。次はあなたの番よ。",
+      "relationship_status": "possible_mutual_affection_not_automatic",
+      "approval": "draft"
+    },
+    {
+      "id": "C144",
+      "source_name": "潮風の宿の女将 カトレア",
+      "relationship_tendency": "R05",
+      "approach": "帰る場所のような温かさ",
+      "private_scene_candidate": "宿の卓上遊戯で本気の勝負を挑む。",
+      "flavor_candidate": "さあ、もう一勝負。帰るにはまだ早いだろう？",
+      "relationship_status": "possible_mutual_affection_not_automatic",
+      "approval": "draft"
+    },
+    {
+      "id": "C021",
+      "source_name": "朝風のラジオ娘 陽菜乃",
+      "relationship_tendency": "R02",
+      "approach": "明るく素直な関心",
+      "private_scene_candidate": "放送後の散歩に誘い、普段の緊張を打ち明ける。",
+      "flavor_candidate": "今日はちょっとだけ、私の話を聞いてくれる？",
+      "relationship_status": "possible_mutual_affection_not_automatic",
+      "approval": "draft"
+    },
+    {
+      "id": "C045",
+      "source_name": "翼の園の先生 アメリア",
+      "relationship_tendency": "R03",
+      "approach": "穏やかな関係の積み重ね",
+      "private_scene_candidate": "休日に庭の手入れをしながら静かに会話する。",
+      "flavor_candidate": "次の休みも、こうして過ごせたら嬉しいです。",
+      "relationship_status": "possible_mutual_affection_not_automatic",
+      "approval": "draft"
+    },
+    {
+      "id": "C125",
+      "source_name": "街角を追う写真家 シエル",
+      "relationship_tendency": "R07",
+      "approach": "自由な相棒",
+      "private_scene_candidate": "街の記念写真に二人で写ることを提案する。",
+      "flavor_candidate": "今度は私も写るよ。あなたと一緒にね。",
+      "relationship_status": "possible_mutual_affection_not_automatic",
+      "approval": "draft"
+    },
+    {
+      "id": "C058",
+      "source_name": "対話の司会者 エヴァンジュ",
+      "relationship_tendency": "R04",
+      "approach": "洗練された対話と関心",
+      "private_scene_candidate": "放送を離れ、趣味についてゆっくり語る。",
+      "flavor_candidate": "今夜は司会者ではなく、一人の私として話したいの。",
+      "relationship_status": "possible_mutual_affection_not_automatic",
+      "approval": "draft"
+    }
+  ],
+  "notes": "方向性のみユーザー指定。個別の関係・台詞・年齢・容姿は未承認。人物の職業・動機・主体性を維持し、加入を恋愛同意と同一視しない。既存の個人評価とは別。"
+}
