@@ -42,3 +42,5 @@
 - D030 PR #10 fbdd6b6の比較提案を受領。data/profiles、tools/build_templates.py、srcのドラフト拡張と比較処理、tests/test_templates.py、docsの集計・対戦記録を追加。29件通過。100種類を試遊候補に推奨、未承認。原本・人物・ルールの変更なし。
 
 - D031 B2/C2の独立割当、src/retest系・比較処理・生成ツール・検査とdocs/RETEST.md、対戦CSV、集計を追加。候補20件の元性能維持とR2/R3切替を再試験。30件通過。C2は試遊候補のみ。
+
+- D032 C2の資源利用を追跡。src/c2_audit.py、tools/c2_summary.py、docs/C2_FLOW.md、CSVを追加。src/engine.pyの試験盤面とステップ通知を拡張。src/table.pyにローカル試遊、tests/test_c2.pyと説明・進捗・タスクを更新。33件通過。比較条件は未承認で原本不変。
