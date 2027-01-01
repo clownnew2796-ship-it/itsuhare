@@ -1,0 +1,423 @@
+{
+  "status": "experiment_not_for_runtime",
+  "base_commit": "38626e38a157878f47b46d9803d55e971e2632cd",
+  "base_profile": "data/proposals/R2.json",
+  "base_blob": "39870be6fa2618923169b3604a5c4fa3e1a239e7",
+  "attribute_overlay": "data/proposals/R2-color-overlay.json",
+  "attribute_blob": "69412e963ec644c8f4870884d69d6a6ca611e5e2",
+  "assignment_unchanged": true,
+  "variants": {
+    "R2": [],
+    "R3A": [
+      "fixed_power"
+    ],
+    "R3B": [
+      "attribute_production"
+    ],
+    "R3C": [
+      "attribute_scoring"
+    ],
+    "R3ABC": [
+      "fixed_power",
+      "attribute_production",
+      "attribute_scoring"
+    ]
+  },
+  "patches": [
+    {
+      "id": "PT011",
+      "group": "fixed_power",
+      "label": "大型資材工房",
+      "patch": {
+        "production": {
+          "MAT": 4
+        }
+      },
+      "purpose": "基礎生産への強い投資。6コスト維持。",
+      "card_id": "C025",
+      "card_attribute": "産業",
+      "before": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 1,
+          "REN": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "after": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 1,
+          "REN": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 4
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "PT013",
+      "group": "fixed_power",
+      "label": "大規模魔導炉",
+      "patch": {
+        "cost": {
+          "MAT": 3,
+          "KNOW": 2
+        },
+        "production": {
+          "MANA": 4
+        }
+      },
+      "purpose": "中盤の出力飛躍。コストと産出の同時変更なので別途コストのみ条件も試す。",
+      "card_id": "C030",
+      "card_attribute": "魔導",
+      "before": {
+        "cost": {
+          "REN": 2,
+          "MAT": 2,
+          "MANA": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MANA": 3
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "after": {
+        "cost": {
+          "MAT": 3,
+          "KNOW": 2
+        },
+        "production": {
+          "MANA": 4
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "PT048",
+      "group": "attribute_production",
+      "label": "共鳴研究主任",
+      "patch": {
+        "production": {}
+      },
+      "effect": {
+        "kind": "attribute_production",
+        "attribute": "学術",
+        "resource": "KNOW",
+        "per": 1,
+        "cap": 4
+      },
+      "purpose": "緑の自己強化。5コスト維持。",
+      "card_id": "C099",
+      "card_attribute": "学術",
+      "before": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 3,
+          "REN": 1
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "after": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 3,
+          "REN": 1
+        },
+        "production": {},
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "PT051",
+      "group": "attribute_production",
+      "label": "工房網の設計者",
+      "patch": {
+        "production": {}
+      },
+      "effect": {
+        "kind": "attribute_production",
+        "attribute": "産業",
+        "resource": "MAT",
+        "per": 1,
+        "cap": 4
+      },
+      "purpose": "白を集める意味。7コスト維持。",
+      "card_id": "C107",
+      "card_attribute": "産業",
+      "before": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 4,
+          "MANA": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "after": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 4,
+          "MANA": 1
+        },
+        "production": {},
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "PT033",
+      "group": "attribute_scoring",
+      "label": "研究成果の統括者",
+      "patch": {
+        "cost": {
+          "KNOW": 4,
+          "MANA": 2,
+          "REN": 1
+        },
+        "count_character": 0
+      },
+      "effect": {
+        "kind": "attribute_score",
+        "attribute": "学術",
+        "per": 2,
+        "cap": 14
+      },
+      "purpose": "緑特化を得点に転換。",
+      "card_id": "C059",
+      "card_attribute": "学術",
+      "before": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 3,
+          "KNOW": 2,
+          "REN": 2
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 1
+      },
+      "after": {
+        "cost": {
+          "KNOW": 4,
+          "MANA": 2,
+          "REN": 1
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "PT075",
+      "group": "attribute_scoring",
+      "label": "環都の事業統括者",
+      "patch": {
+        "cost": {
+          "REN": 4,
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "count_character": 0
+      },
+      "effect": {
+        "kind": "attribute_score",
+        "attribute": "経済",
+        "per": 2,
+        "cap": 14
+      },
+      "purpose": "黄の事業成果。",
+      "card_id": "C143",
+      "card_attribute": "経済",
+      "before": {
+        "cost": {
+          "REN": 3,
+          "MANA": 2,
+          "KNOW": 2,
+          "MAT": 2,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 1
+      },
+      "after": {
+        "cost": {
+          "REN": 4,
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "PT063",
+      "group": "attribute_scoring",
+      "label": "秘宝文化の継承者",
+      "patch": {
+        "cost": {
+          "REL": 6,
+          "KNOW": 1
+        },
+        "count_character": 0
+      },
+      "effect": {
+        "kind": "attribute_score",
+        "attribute": "社会",
+        "per": 2,
+        "cap": 14
+      },
+      "purpose": "青カード収集に特化。",
+      "card_id": "C130",
+      "card_attribute": "社会",
+      "before": {
+        "cost": {
+          "MANA": 2,
+          "MAT": 3,
+          "REN": 2,
+          "REL": 2,
+          "KNOW": 1
+        },
+        "production": {},
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 1
+      },
+      "after": {
+        "cost": {
+          "REL": 6,
+          "KNOW": 1
+        },
+        "production": {},
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "PT092",
+      "group": "attribute_scoring",
+      "label": "工房連盟の功労者",
+      "patch": {
+        "cost": {
+          "MAT": 4,
+          "REN": 3
+        },
+        "count_character": 0
+      },
+      "effect": {
+        "kind": "attribute_score",
+        "attribute": "産業",
+        "per": 2,
+        "cap": 14
+      },
+      "purpose": "白黄の接続。",
+      "card_id": "C192",
+      "card_attribute": "経済",
+      "before": {
+        "cost": {
+          "MANA": 2,
+          "REN": 2,
+          "MAT": 5,
+          "KNOW": 1
+        },
+        "production": {},
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 1
+      },
+      "after": {
+        "cost": {
+          "MAT": 4,
+          "REN": 3
+        },
+        "production": {},
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    }
+  ],
+  "semantics": {
+    "count_scope": "自分の加入済み通常人物のみ。初期勢力と未加入予定を除外。自身が加入済みで対象属性なら含める。属性はR2 overlayを使用。",
+    "production": "当該資源ステップ開始時点で人数を確定。min(cap,per*人数)。途中加入による当該ステップ再計算なし。後続ステップは更新。固定産出に加算するが今回の対象2件は元固定産出を空に置換。",
+    "scoring": "最終RELステップ完了後にmin(cap,per*人数)を加算。対象4件は旧所属総数倍率を0に置換。初期勢力を除外。",
+    "engine_required": "新フィールド未対応のエンジンに投入禁止。未知の能力は無視せずエラー。R3Aは固定値のみ。",
+    "comparison": "R2を対照。各群単独と組合せ。属性効果群は配分40均等の対照も別に設ける。"
+  },
+  "static_checks": {
+    "R2": {
+      "cards": 200,
+      "performance_signatures": 100,
+      "changed_cards": 0,
+      "protected_unchanged": 20,
+      "attribute_effect_cards": 0,
+      "static_dominance_pairs_excluding_effect_cards": []
+    },
+    "R3A": {
+      "cards": 200,
+      "performance_signatures": 100,
+      "changed_cards": 2,
+      "protected_unchanged": 20,
+      "attribute_effect_cards": 0,
+      "static_dominance_pairs_excluding_effect_cards": []
+    },
+    "R3B": {
+      "cards": 200,
+      "performance_signatures": 100,
+      "changed_cards": 2,
+      "protected_unchanged": 20,
+      "attribute_effect_cards": 2,
+      "static_dominance_pairs_excluding_effect_cards": []
+    },
+    "R3C": {
+      "cards": 200,
+      "performance_signatures": 100,
+      "changed_cards": 4,
+      "protected_unchanged": 20,
+      "attribute_effect_cards": 4,
+      "static_dominance_pairs_excluding_effect_cards": []
+    },
+    "R3ABC": {
+      "cards": 200,
+      "performance_signatures": 100,
+      "changed_cards": 8,
+      "protected_unchanged": 20,
+      "attribute_effect_cards": 6,
+      "static_dominance_pairs_excluding_effect_cards": []
+    }
+  }
+}
