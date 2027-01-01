@@ -13,6 +13,7 @@ ROUNDS = RULES['rounds']
 
 @dataclass
 class Board:
+    conversion = RULES["surplus_per_wild"]
     joined: list = field(default_factory=list)
     pending: dict = field(default_factory=dict)
     discarded: list = field(default_factory=list)
@@ -57,7 +58,7 @@ class Board:
             target = choose(self, r)
             if target is None:
                 self.wasted += 1
-                extra, self.surplus = divmod(self.surplus+1, RULES['surplus_per_wild'])
+                extra, self.surplus = divmod(self.surplus+1, self.conversion)
                 self.wild += extra
             else:
                 self._fill(target, r)
