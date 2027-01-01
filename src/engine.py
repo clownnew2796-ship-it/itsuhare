@@ -20,6 +20,15 @@ class Board:
     wild: int = 0
     wasted: int = 0
 
+    def preview_round(self, hand, keep, choose):
+        """Resolve one plan on an isolated board using read-only card definitions."""
+        trial = Board(joined=self.joined.copy(), discarded=self.discarded.copy(),
+                      pending={k:(c,n.copy()) for k,(c,n) in self.pending.items()},
+                      surplus=self.surplus, wild=self.wild, wasted=self.wasted)
+        trial.allocate(trial.plan(hand,keep),choose)
+        produce([trial],[choose])
+        return trial
+
     def ids(self):
         return [c['id'] for c in self.joined + self.discarded] + list(self.pending)
 
