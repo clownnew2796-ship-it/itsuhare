@@ -19,3 +19,5 @@
 変更ごとに前後・理由・影響ファイル・テスト・承認状況を記録。
 
 - D018 候補（レビュー待ち）: シンプルさ優先の差別化比較A/B/Cを提案。Bは終了時編成得点のみ、Cは倍率生産・加入報酬を個別比較。既存基本仕様の変更なし。影響: DIFFERENTIATION_TEST_PLAN.md、TASK_QUEUE.md、DEVELOPMENT_STATUS.md。検証未実施、正式採用未決定。
+
+- D019 候補（レビュー待ち）: ユーザー指摘と参考作品調査により複数固定生産を基本能力に分類。A0/A1比較（8枠は仮値）を先行し、ペア得点を差別化根拠から除外。200枚の配分は候補。影響: REFERENCE_ABILITY_AUDIT.md、DIFFERENTIATION_TEST_PLAN.md、TASK_QUEUE.md、DEVELOPMENT_STATUS.md。試験未実施、正式採用未決定。
