@@ -18,9 +18,9 @@ def distinct_probability(key):
     return ways[7]/comb(200,7)
 
 
-def load():
+def load(filename='template_trials.csv', keys='ABCD'):
     groups = defaultdict(list)
-    with (DATA.parent/'docs/template_trials.csv').open() as f:
+    with (DATA.parent/'docs'/filename).open() as f:
         for row in csv.DictReader(f):
             values = {k:int(v) if k not in ('profile','style') else v for k,v in row.items()}
             values['share'] = values['win']/values['winners']
@@ -28,7 +28,7 @@ def load():
             values['multi'] = int(values['mult']>=2)
             groups[row['profile'],values['size']].append(values)
     for n in range(2,6):
-        for key in 'ABCD':
+        for key in keys:
             rows = groups[key,n]
             assert len(rows)==60*n*n
             assert len({(r['seed'],r['shift'],r['seat']) for r in rows})==len(rows)

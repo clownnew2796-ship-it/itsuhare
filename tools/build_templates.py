@@ -34,12 +34,12 @@ def features(c):
                                    for r,n in c['cost'].items()))])
 
 
-def select(key):
+def select(key, locked):
     opts = [(i,k) for i,c in enumerate(pool) for k in quotas(key,group(c))]
     rows,lo,hi = [],[],[]
     for i in range(len(pool)):
         rows.append([int(i==j) for j,k in opts])
-        lo.append(0)
+        lo.append(int(pool[i]["id"] in locked))
         hi.append(1)
     for i in range(len(groups)):
         for k,v in quotas(key,i).items():
@@ -68,8 +68,8 @@ def select(key):
     return {i:k for (i,k),v in zip(opts,result.x) if v>.5}
 
 
-def build(key):
-    selected = select(key) if key!='A' else dict.fromkeys(range(200),1)
+def build(key, locked=()):
+    selected = select(key, locked) if key!='A' else dict.fromkeys(range(200),1)
     sources = [i for i,k in selected.items() for _ in range(k)]
     f = np.array([features(c) for c in pool])
     dist = abs(f[:,None,:]-f[sources]).sum(axis=2)
@@ -82,10 +82,22 @@ def build(key):
     ids = {s:f'PT{i:03}' for i,s in enumerate(selected,1)}
     templates = {ids[s]:{k:pool[s][k] for k in fields} for s in selected}
     members = {pool[i]['id']:ids[sources[j]] for i,j in zip(*linear_sum_assignment(dist))}
+    if locked:
+        key += '2'
+        assert all(pool[i]['id'] not in locked or members[pool[i]['id']]==ids[i]
+                   for i in range(200))
     payload = dict(profile=key,status='experiment',templates=templates,assignment=members)
     (data/'profiles'/f'{key}.json').write_text(json.dumps(payload,indent=2)+'\n')
 
 
 if __name__=='__main__':
-    for key in 'ABCD':
-        build(key)
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--protect-candidates', action='store_true')
+    if parser.parse_args().protect_candidates:
+        locked = {r['id'] for r in json.loads((data/'characters.json').read_text())['characters']}
+        for key in 'BC':
+            build(key,locked)
+    else:
+        for key in 'ABCD':
+            build(key)
