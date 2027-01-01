@@ -7,3 +7,5 @@
 - python3 -m src.simulate > docs/matches.csv で対戦表を再生成。python3 tools/summarize_matches.py で集計。[結果と限界](../docs/CP005.md)。
 
 engine.play は順序確定済みの山と2人の方策を受け、盤面・各ラウンド履歴・残り山を返す。S000は各盤面の基本産出に含める。各方策はpickで手札内の添字、keepで加入予定ID列、targetで支払い先のIDと資源の組を返す。通常資源でNoneは余剰、万能でNoneは持越し。万能は計画または各生産ステップの通常資源配置後に使用する試作順。内部方策は状態を書き換えない前提。ネットワーク対戦や手動操作UIは未実装。
+
+2〜5人用の試験では同方向に回す。実行方法は[性能共有試験](../docs/TEMPLATE_RESULTS.md)参照。

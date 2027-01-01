@@ -3,3 +3,6 @@
 参照: CHARACTER_WORLD.md、CHARACTER_NAMING.md、CHARACTER_DISTRIBUTION.md、CHARACTER_AUDIT.md、CHARACTER_DECISION_LOG.md。
 工程: 基礎方針→代表20人の候補→ユーザー評価→方針修正→全200人の配置→20人単位の詳細・承認→監査→Codex連携。現在は代表20案の評価待ち。全200人一括生成・画像生成なし。
 台帳: id, art_id, card_name, given_name, title, occupation, species, gender, appearance_age, actual_age（未確定null）、face_type, hair, eyes, build, height, clothes, colors, accessory, place, season_time, gesture, composition, personality, hook, bio, flavor, relations（相手ID・状態・説明）、performance_reference（元コミット・候補属性・phase・role・関係説明）、approval（名称・人物・画像を独立）、prompt（未作成null）、revision。将来読み仮名、居住地ID、所属ID、髪型/髪色分離、顔パーツ、身長数値、人物別プロンプト版を追加しスキーマを確定する。現時点は設計案、承認済み台帳ではない。
+
+## 性能共有の比較候補
+200人の独自人物は維持し、基本生産を中心に同一性能を複数人物で共有する案をCodexへ提案する。詳細は docs/CHARACTER_PERFORMANCE_TEMPLATES.md、機械可読の枠配分は data/character-performance-template-proposal.json。人物台帳に固定性能テンプレートIDは付与しない。現行性能・人物の変更なし、正式採用未決定。
