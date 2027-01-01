@@ -48,3 +48,5 @@
 - D033 カード4案をT01で比較。得点と生産を区別しやすいBを試遊画面だけに仮適用。src/cards_ui.py、src/table.py・css・js、tools/proof_cards.py、tools/check_table.py、assets/layout、docs/CARD_STUDIES.mdと案内を更新。性能・人物原本・ルール変更なし。
 
 - D034 B案で3人の構図差を検査。src/cards_ui.py、src/table.py、tools/proof_portraits.py、assets/layout/portraits.*、docs/CARD_STUDIES.mdを更新。試験画面限定。採用・性能変更なし。
+
+- D035 CP-003.6 仮説検証。AUDIT_CP003_5、CARD_DESIGN、docs/CP0036.md、評価・集計CSV、data/evaluation.schema.json、data/profiles/cp0036.json、src/balance36.py、tests/test_balance36.pyと進捗・タスクを更新。初動と戦略差を分離。37件通過、4800戦。原本と承認状態を維持。

@@ -1,0 +1,18 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"CP-003.6 weighted projection per card",
+  "type":"object",
+  "required":["id","role","cost","recycle","starter_gap","fixed","multiplier"],
+  "properties":{
+    "id":{"type":"string","pattern":"^C(00[1-9]|0[1-5][0-9]|060)$"},
+    "role":{"enum":["producer","hybrid","fixed","count_character"]},
+    "cost":{"type":"number","exclusiveMinimum":0},
+    "recycle":{"enum":[1,1.2,1.4,1.7,2]},
+    "starter_gap":{"type":"integer","minimum":0},
+    "fixed":{"type":"integer","minimum":0,"maximum":12},
+    "multiplier":{"enum":[0,1]}
+  },
+  "patternProperties":{"^R[1-4]_(plan|MAT|MANA|KNOW|REN|REL)$":{"type":"number","minimum":0}},
+  "minProperties":31,
+  "additionalProperties":false
+}
