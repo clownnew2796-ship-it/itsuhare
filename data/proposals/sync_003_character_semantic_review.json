@@ -1,0 +1,4634 @@
+{
+  "version": "1.0",
+  "decision": "SYNC-003",
+  "status": "proposal_only_no_runtime_changes",
+  "source_blob": "33fc06cbe7c4c0b2334cd5bbe34fc093c8eb506d",
+  "scope": {
+    "remaining153": 153,
+    "priority13": 13,
+    "previous_34": "retained as comparison labels; not approved"
+  },
+  "checks": {
+    "remaining153": {
+      "一次整合": 108,
+      "説明補強": 36,
+      "要再考": 9
+    },
+    "priority13": 13,
+    "unique_names": 200,
+    "unique_given_names": 200,
+    "exact_occupation_attribute_mixed": [],
+    "protected_20_unchanged": true
+  },
+  "notes": [
+    "一次整合は主活動と能力の机上スクリーニングであり個別世界観・費用・得点効率・可読性の合格を意味しない。標準理由の行と個別注記の行を分離。",
+    "13件は名称/職業/説明候補のみ。属性、種族、個人名、ID、性能を変更しない。",
+    "同職業でも性能差は個別の規模・担当・技能で説明する。正式な画像や能力変更は未実施。"
+  ],
+  "priority_proposals": [
+    {
+      "id": "C053",
+      "art_id": "A053",
+      "attribute": "神秘",
+      "species": "吸血鬼",
+      "before": {
+        "name": "大航路開拓の女船長 セレナ",
+        "occupation": "船長",
+        "given_name": "セレナ"
+      },
+      "proposal": {
+        "name": "大航路開拓の総船長 セレナ",
+        "title": "大航路開拓の総船長",
+        "occupation": "船長",
+        "given_name": "セレナ"
+      },
+      "flavor": "指揮官として複数の航路と船団を統率し、熟練者の功績を束ねる。",
+      "performance_rationale": "エース倍率×4・上限28を船団の実績として表す。",
+      "alternate_title": "大航路開拓の女船長",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 2,
+          "REN": 3,
+          "REL": 1
+        },
+        "special": null,
+        "production": {},
+        "recycle": "MAT",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": {
+          "kind": "merit_score",
+          "per": 4,
+          "cap": 28,
+          "token": "ace"
+        },
+        "productionEffect": null,
+        "reward": null
+      },
+      "approval": "pending"
+    },
+    {
+      "id": "C097",
+      "art_id": "A097",
+      "attribute": "技巧",
+      "species": "竜人",
+      "before": {
+        "name": "晶鉱取引所の管理長 ガーネ",
+        "occupation": "取引所管理者",
+        "given_name": "ガーネ"
+      },
+      "proposal": {
+        "name": "晶鉱選別所の主任技師 ガーネ",
+        "title": "晶鉱選別所の主任技師",
+        "occupation": "晶鉱選別技師",
+        "given_name": "ガーネ"
+      },
+      "flavor": "鉱石の純度測定と選別設備の維持を担う。取引は主活動ではない。",
+      "performance_rationale": "技巧・黒2青1の供給を加工と希少素材で説明。",
+      "alternate_title": "晶鉱取引所の品質管理長",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 2,
+          "REN": 2
+        },
+        "special": null,
+        "production": {
+          "MANA": 2,
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      },
+      "approval": "pending"
+    },
+    {
+      "id": "C102",
+      "art_id": "A102",
+      "attribute": "社交",
+      "species": "人間",
+      "before": {
+        "name": "鉱業商会の専属モデル 志帆",
+        "occupation": "モデル",
+        "given_name": "志帆"
+      },
+      "proposal": {
+        "name": "鉱業商会の専属広報モデル 志帆",
+        "title": "鉱業商会の専属広報モデル",
+        "occupation": "モデル",
+        "given_name": "志帆"
+      },
+      "flavor": "大規模な鉱業商会との専属契約と宣伝活動。支援者の出資・紹介が契約条件。",
+      "performance_rationale": "パトロン1と黄3の関係を明示。費用6・無得点は利用頻度再監査。",
+      "alternate_title": "鉱業商会の広報大使",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 2
+        },
+        "special": {
+          "kind": "patron",
+          "n": 1
+        },
+        "production": {
+          "REN": 3
+        },
+        "recycle": "KNOW",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      },
+      "approval": "pending"
+    },
+    {
+      "id": "C134",
+      "art_id": "A134",
+      "attribute": "神秘",
+      "species": "獣人",
+      "before": {
+        "name": "幻樹の精霊女王 シェリカ",
+        "occupation": "精霊女王",
+        "given_name": "シェリカ"
+      },
+      "proposal": {
+        "name": "幻樹の守護女王 シェリカ",
+        "title": "幻樹の守護女王",
+        "occupation": "守護女王",
+        "given_name": "シェリカ"
+      },
+      "flavor": "獣人の王族で幻樹の聖域を守る。精霊種族への変更は不要。",
+      "performance_rationale": "エース2は聖域防衛に協力する精鋭、青4・12点は守護の成果。",
+      "alternate_title": "幻樹聖域の守護総監",
+      "performance": {
+        "cost": {
+          "REL": 4
+        },
+        "special": {
+          "kind": "ace",
+          "n": 2
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed": 12,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      },
+      "approval": "pending"
+    },
+    {
+      "id": "C193",
+      "art_id": "A193",
+      "attribute": "神秘",
+      "species": "獣人",
+      "before": {
+        "name": "星晶宮殿の女王 ミレイア",
+        "occupation": "女王",
+        "given_name": "ミレイア"
+      },
+      "proposal": {
+        "name": "星晶聖殿の祭儀女王 ミレイア",
+        "title": "星晶聖殿の祭儀女王",
+        "occupation": "祭儀女王",
+        "given_name": "ミレイア"
+      },
+      "flavor": "獣人の王族であり星晶聖殿の祭儀と秘術継承を主宰する。",
+      "performance_rationale": "神秘×4上限26を秘術共同体の規模に結びつける。",
+      "alternate_title": "星晶宮殿の秘術統括者",
+      "performance": {
+        "cost": {
+          "REL": 7
+        },
+        "special": null,
+        "production": {},
+        "recycle": "REN",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": {
+          "kind": "attribute_score",
+          "attribute": "神秘",
+          "per": 4,
+          "cap": 26
+        },
+        "productionEffect": null,
+        "reward": null
+      },
+      "approval": "pending"
+    },
+    {
+      "id": "C198",
+      "art_id": "A198",
+      "attribute": "神秘",
+      "species": "人間",
+      "before": {
+        "name": "古代星都の継承姫 珠紀",
+        "occupation": "継承姫",
+        "given_name": "珠紀"
+      },
+      "proposal": {
+        "name": "古代星都の秘術継承姫 珠紀",
+        "title": "古代星都の秘術継承姫",
+        "occupation": "秘術継承者",
+        "given_name": "珠紀"
+      },
+      "flavor": "古代星都の王家の記録・儀式・結界技法を継承する。",
+      "performance_rationale": "青7・固定14点は古代文明の復元事業の成果。",
+      "alternate_title": "古代星都の祭儀継承者",
+      "performance": {
+        "cost": {
+          "REL": 7
+        },
+        "special": null,
+        "production": {},
+        "recycle": "KNOW",
+        "fixed": 14,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      },
+      "approval": "pending"
+    },
+    {
+      "id": "C100",
+      "art_id": "A100",
+      "attribute": "献身",
+      "species": "天使",
+      "before": {
+        "name": "巡礼宿の女将 ソレイユ",
+        "occupation": "旅館経営者",
+        "given_name": "ソレイユ"
+      },
+      "proposal": {
+        "name": "巡礼宿の女将 ソレイユ",
+        "title": "巡礼宿の女将",
+        "occupation": "旅館経営者",
+        "given_name": "ソレイユ"
+      },
+      "flavor": "巡礼者への宿泊支援が主活動。来訪者から地誌・秘術資料が集まる。",
+      "performance_rationale": "緑1青1。献身は支援目的による分類。",
+      "alternate_title": "巡礼宿の女主人",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 1
+        },
+        "special": null,
+        "production": {
+          "KNOW": 1,
+          "REL": 1
+        },
+        "recycle": "MAT",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      },
+      "approval": "pending"
+    },
+    {
+      "id": "C115",
+      "art_id": "A115",
+      "attribute": "献身",
+      "species": "その他",
+      "before": {
+        "name": "薬草園の薬剤師 ハルネ",
+        "occupation": "薬剤師",
+        "given_name": "ハルネ"
+      },
+      "proposal": {
+        "name": "薬草園の薬剤師 ハルネ",
+        "title": "薬草園の薬剤師",
+        "occupation": "薬剤師",
+        "given_name": "ハルネ"
+      },
+      "flavor": "日常の薬品調製と希少薬草の栽培を担当する。",
+      "performance_rationale": "白2青1を日常供給・希少薬材とする。",
+      "alternate_title": "薬草園の調薬師",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "MAT": 2,
+          "REL": 1
+        },
+        "recycle": "KNOW",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      },
+      "approval": "pending"
+    },
+    {
+      "id": "C137",
+      "art_id": "A137",
+      "attribute": "神秘",
+      "species": "竜人",
+      "before": {
+        "name": "古船探索の女船長 ドラセナ",
+        "occupation": "船長",
+        "given_name": "ドラセナ"
+      },
+      "proposal": {
+        "name": "古船探索の女船長 ドラセナ",
+        "title": "古船探索の女船長",
+        "occupation": "船長",
+        "given_name": "ドラセナ"
+      },
+      "flavor": "古船探索隊を率いて成果を公開し、次の遠征への協賛を獲得する。",
+      "performance_rationale": "パトロン2獲得とC053のエース参照を区別。",
+      "alternate_title": "古船遠征の船長",
+      "performance": {
+        "cost": {
+          "REL": 4
+        },
+        "special": null,
+        "production": {},
+        "recycle": "REL",
+        "fixed": 6,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": {
+          "kind": "patron",
+          "n": 2
+        }
+      },
+      "approval": "pending"
+    },
+    {
+      "id": "C171",
+      "art_id": "A171",
+      "attribute": "献身",
+      "species": "その他",
+      "before": {
+        "name": "魔導薬草園の薬師 ユフィ",
+        "occupation": "薬師",
+        "given_name": "ユフィ"
+      },
+      "proposal": {
+        "name": "魔導薬草園の薬師 ユフィ",
+        "title": "魔導薬草園の薬師",
+        "occupation": "薬師",
+        "given_name": "ユフィ"
+      },
+      "flavor": "治療用薬材を調製し、魔導設備で希少成分を抽出する。",
+      "performance_rationale": "黒2青1を調薬設備と希少薬材で説明。",
+      "alternate_title": "魔導薬草園の調薬主任",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 2,
+          "KNOW": 1,
+          "REN": 2
+        },
+        "special": null,
+        "production": {
+          "MANA": 2,
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      },
+      "approval": "pending"
+    },
+    {
+      "id": "C184",
+      "art_id": "A184",
+      "attribute": "献身",
+      "species": "エルフ",
+      "before": {
+        "name": "地域防災の救命士 イリナ",
+        "occupation": "救急救命士",
+        "given_name": "イリナ"
+      },
+      "proposal": {
+        "name": "地域防災の救命士 イリナ",
+        "title": "地域防災の救命士",
+        "occupation": "救急救命士",
+        "given_name": "イリナ"
+      },
+      "flavor": "地域救命活動を行い、訓練成果を共有する。",
+      "performance_rationale": "緑2は専門知識、エース1は技能者との協力。",
+      "alternate_title": "地域救命隊の救命士",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 2,
+          "REN": 1
+        },
+        "special": null,
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MAT",
+        "fixed": 2,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": {
+          "kind": "ace",
+          "n": 1
+        }
+      },
+      "approval": "pending"
+    },
+    {
+      "id": "C191",
+      "art_id": "A191",
+      "attribute": "技巧",
+      "species": "獣人",
+      "before": {
+        "name": "大魔導灯の設計士 レオナ",
+        "occupation": "魔導設備設計士",
+        "given_name": "レオナ"
+      },
+      "proposal": {
+        "name": "大魔導灯の主任設計士 レオナ",
+        "title": "大魔導灯の主任設計士",
+        "occupation": "魔導設備設計士",
+        "given_name": "レオナ"
+      },
+      "flavor": "都市規模の照明設備設計を統括し、精鋭技師と協業する。",
+      "performance_rationale": "エース2・技巧×4上限26に規模を対応。",
+      "alternate_title": "都市魔導灯の設計総監",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 2,
+          "REN": 2
+        },
+        "special": {
+          "kind": "ace",
+          "n": 2
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": {
+          "kind": "attribute_score",
+          "attribute": "技巧",
+          "per": 4,
+          "cap": 26
+        },
+        "productionEffect": null,
+        "reward": null
+      },
+      "approval": "pending"
+    },
+    {
+      "id": "C200",
+      "art_id": "A200",
+      "attribute": "献身",
+      "species": "人間",
+      "before": {
+        "name": "共同館の菓子職人 優奈",
+        "occupation": "菓子職人",
+        "given_name": "優奈"
+      },
+      "proposal": {
+        "name": "共同館の製菓工房長 優奈",
+        "title": "共同館の製菓工房長",
+        "occupation": "菓子職人",
+        "given_name": "優奈"
+      },
+      "flavor": "共同館の広域配給と大規模催事用の製菓を統括する。",
+      "performance_rationale": "費用7・白1・固定6点を事業規模で説明するが効率は別途検証。",
+      "alternate_title": "共同館の菓子職人",
+      "performance": {
+        "cost": {
+          "MAT": 3,
+          "MANA": 1,
+          "KNOW": 2,
+          "REN": 1
+        },
+        "special": null,
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "MANA",
+        "fixed": 6,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      },
+      "approval": "pending"
+    }
+  ],
+  "remaining_reviews": [
+    {
+      "id": "C001",
+      "name": "遺物庫の巫女 澄香",
+      "occupation": "巫女",
+      "attribute": "神秘",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "秘術・儀礼・魔法・希少遺物探索を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "REL": 1
+        },
+        "recycle": "MAT",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C002",
+      "name": "晶薬の魔女 リネット",
+      "occupation": "魔女",
+      "attribute": "神秘",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "秘術・儀礼・魔法・希少遺物探索を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MANA": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "REL": 1
+        },
+        "recycle": "MAT",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C003",
+      "name": "思い出の時計職人 ミレナ",
+      "occupation": "時計修理職人",
+      "attribute": "技巧",
+      "protected": true,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "MAT",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C004",
+      "name": "灯りの魔導職人 フィーネ",
+      "occupation": "魔導灯修理職人",
+      "attribute": "技巧",
+      "protected": true,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C005",
+      "name": "備品係のメイド こよみ",
+      "occupation": "メイド",
+      "attribute": "献身",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "生活支援・公共安全・医療等を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 1
+        },
+        "special": null,
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C006",
+      "name": "動力馬車の騎士 アストラ",
+      "occupation": "女騎士",
+      "attribute": "献身",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "女騎士の主活動は護衛。黒1は動力馬車の運用支援。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MANA",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C007",
+      "name": "異種族の仕立師 紬希",
+      "occupation": "織物・服飾職人",
+      "attribute": "技巧",
+      "protected": true,
+      "status": "説明補強",
+      "reason": "服飾職人の緑2は技法・型紙の共有。技巧と生産色は別。保護ID。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MAT",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C008",
+      "name": "灯術の魔女 メルヴィ",
+      "occupation": "魔女",
+      "attribute": "神秘",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "秘術・儀礼・魔法・希少遺物探索を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "MAT",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C009",
+      "name": "発掘現場の修復士 セイラ",
+      "occupation": "遺構修復士",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C010",
+      "name": "巡回警らの警察官 夏帆",
+      "occupation": "女性警察官",
+      "attribute": "献身",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "警察官の地域安全支援を主活動とし黄1は地域連絡とする。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "REN": 1
+        },
+        "recycle": "KNOW",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C011",
+      "name": "風車の魔導技師 風音",
+      "occupation": "風力魔導技師",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 1
+        },
+        "special": null,
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MAT",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C012",
+      "name": "工房写真の記録士 璃子",
+      "occupation": "写真家",
+      "attribute": "社交",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "商業・文化・交流・連絡調整を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "MAT",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C013",
+      "name": "魔導診療の女医 ラミア",
+      "occupation": "医師",
+      "attribute": "英知",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "医師を英知に分類するなら診療より医学研究・術式開発を主活動として明記。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "KNOW": 1,
+          "REL": 1
+        },
+        "recycle": "MANA",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C014",
+      "name": "古層の測量士 澪那",
+      "occupation": "考古遺跡測量士",
+      "attribute": "英知",
+      "protected": true,
+      "status": "一次整合",
+      "reason": "研究・教育・知識の解釈/伝達を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "REN",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C015",
+      "name": "夜の融資相談員 ベルナ",
+      "occupation": "地域金融相談員",
+      "attribute": "社交",
+      "protected": true,
+      "status": "説明補強",
+      "reason": "金融相談員の白1は調達支援。保護ID。",
+      "performance": {
+        "cost": {
+          "MANA": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C016",
+      "name": "交易商会の秘書 オルネ",
+      "occupation": "秘書",
+      "attribute": "社交",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "商業・文化・交流・連絡調整を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "REN": 1
+        },
+        "recycle": "REL",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C017",
+      "name": "数理教室の先生 史織",
+      "occupation": "教師",
+      "attribute": "英知",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "研究・教育・知識の解釈/伝達を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "KNOW": 1,
+          "REN": 1
+        },
+        "recycle": "MANA",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C018",
+      "name": "魔導救急のナース ミーナ",
+      "occupation": "看護師",
+      "attribute": "献身",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "生活支援・公共安全・医療等を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MANA": 2,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "KNOW",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C020",
+      "name": "魔導時計の修理士 メリッサ",
+      "occupation": "時計職人",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1
+        },
+        "special": null,
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MANA",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C021",
+      "name": "朝風のラジオ娘 陽菜乃",
+      "occupation": "地域ラジオ司会者",
+      "attribute": "社交",
+      "protected": true,
+      "status": "一次整合",
+      "reason": "商業・文化・交流・連絡調整を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "MAT",
+        "fixed": 1,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C022",
+      "name": "巡礼診療の聖女 聖良",
+      "occupation": "聖女",
+      "attribute": "神秘",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "聖女は秘術治療を主活動とし看護師・医師と区別。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 2
+        },
+        "special": null,
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MANA",
+        "fixed": 1,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": {
+          "kind": "patron",
+          "n": 1
+        }
+      }
+    },
+    {
+      "id": "C023",
+      "name": "診療所のナース 紗良",
+      "occupation": "看護師",
+      "attribute": "献身",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "生活支援・公共安全・医療等を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1
+        },
+        "special": null,
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "KNOW",
+        "fixed": 1,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C024",
+      "name": "演劇教室の先生 芹奈",
+      "occupation": "教師",
+      "attribute": "英知",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "研究・教育・知識の解釈/伝達を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "KNOW",
+        "fixed": 1,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C025",
+      "name": "循環資材工場の主任 ブリナ",
+      "occupation": "資材工場長",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 2
+        },
+        "special": null,
+        "production": {
+          "MAT": 2,
+          "MANA": 1
+        },
+        "recycle": "MANA",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C026",
+      "name": "晶器量産の工房長 陶子",
+      "occupation": "陶磁魔導具工房長",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MANA": 1,
+          "KNOW": 2,
+          "REN": 2
+        },
+        "special": {
+          "kind": "ace",
+          "n": 1
+        },
+        "production": {
+          "MANA": 2,
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C028",
+      "name": "星晶祭壇の巫女 ルチアナ",
+      "occupation": "巫女",
+      "attribute": "神秘",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "秘術・儀礼・魔法・希少遺物探索を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 1,
+          "REL": 1
+        },
+        "special": null,
+        "production": {
+          "REL": 2
+        },
+        "recycle": "REL",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C030",
+      "name": "大魔導炉の開発主任 ラウネ",
+      "occupation": "魔導炉開発者",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 2
+        },
+        "special": null,
+        "production": {
+          "MANA": 3
+        },
+        "recycle": "REL",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C032",
+      "name": "晶炉の研究技師 ネリア",
+      "occupation": "結晶研究者",
+      "attribute": "英知",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "研究・教育・知識の解釈/伝達を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MANA": 1,
+          "KNOW": 2,
+          "REN": 2
+        },
+        "special": null,
+        "production": {
+          "MANA": 2,
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C033",
+      "name": "夜晶の鑑定士 セラフィナ",
+      "occupation": "魔導結晶鑑定士",
+      "attribute": "英知",
+      "protected": true,
+      "status": "一次整合",
+      "reason": "研究・教育・知識の解釈/伝達を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 3,
+          "KNOW": 1,
+          "REL": 1
+        },
+        "special": null,
+        "production": {
+          "REL": 2
+        },
+        "recycle": "REL",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C034",
+      "name": "晶灯製造所の工房長 灯里",
+      "occupation": "魔導灯製造工房長",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 2,
+          "KNOW": 1,
+          "REN": 2
+        },
+        "special": null,
+        "production": {
+          "MANA": 2,
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C035",
+      "name": "港湾管制官 ノアリス",
+      "occupation": "港湾物流管制官",
+      "attribute": "技巧",
+      "protected": true,
+      "status": "説明補強",
+      "reason": "港湾管制は技術運用が主、黄2は物流を通じた交流。保護ID。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 2,
+          "REN": 1
+        },
+        "special": null,
+        "production": {
+          "REN": 2
+        },
+        "recycle": "REN",
+        "fixed": 2,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C036",
+      "name": "始発の機関技師 エルネ",
+      "occupation": "魔導交通機関技師",
+      "attribute": "技巧",
+      "protected": true,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MANA": 2,
+          "KNOW": 1,
+          "REN": 2
+        },
+        "special": null,
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "MAT",
+        "fixed": 2,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C037",
+      "name": "潮路の会計士 ナミエ",
+      "occupation": "港湾会計士",
+      "attribute": "社交",
+      "protected": true,
+      "status": "説明補強",
+      "reason": "会計士の緑3は商業実務の知識。保護ID。",
+      "performance": {
+        "cost": {
+          "MANA": 2,
+          "KNOW": 2,
+          "REL": 3
+        },
+        "special": null,
+        "production": {
+          "KNOW": 3
+        },
+        "recycle": "MANA",
+        "fixed": 4,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C038",
+      "name": "魔導護衛隊の騎士 エリネ",
+      "occupation": "女騎士",
+      "attribute": "献身",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "生活支援・公共安全・医療等を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 3
+        },
+        "special": null,
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "MANA",
+        "fixed": 2,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": {
+          "kind": "ace",
+          "n": 1
+        }
+      }
+    },
+    {
+      "id": "C039",
+      "name": "航路研究所の主任技師 マリス",
+      "occupation": "航路研究技師",
+      "attribute": "英知",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "研究・教育・知識の解釈/伝達を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 3,
+          "KNOW": 1,
+          "REN": 2
+        },
+        "special": null,
+        "production": {
+          "KNOW": 3
+        },
+        "recycle": "REL",
+        "fixed": 3,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": {
+          "kind": "KNOW",
+          "n": 1
+        }
+      }
+    },
+    {
+      "id": "C040",
+      "name": "環状物流網の整備総監 紗綾",
+      "occupation": "物流網整備総監",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 2
+        },
+        "special": {
+          "kind": "patron",
+          "n": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "REN",
+        "fixed": 4,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C042",
+      "name": "魔導医工学の女医 佳乃",
+      "occupation": "医師",
+      "attribute": "英知",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "魔導医工学研究・パトロン獲得は研究助成で説明。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 2,
+          "KNOW": 1,
+          "REN": 1
+        },
+        "special": null,
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MAT",
+        "fixed": 2,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": {
+          "kind": "patron",
+          "n": 1
+        }
+      }
+    },
+    {
+      "id": "C043",
+      "name": "夜市の照明演出家 莉央",
+      "occupation": "照明演出家",
+      "attribute": "社交",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "照明演出家は文化制作が主、技巧と社交の組得点で技術者との協業を表す。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 2
+        },
+        "special": null,
+        "production": {},
+        "recycle": "REN",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": {
+          "kind": "complete_attribute_set_score",
+          "attributes": [
+            "社交",
+            "技巧"
+          ],
+          "per": 5,
+          "cap": 8
+        },
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C044",
+      "name": "古文書の解読士 アリゼ",
+      "occupation": "古文書解読士",
+      "attribute": "英知",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "研究・教育・知識の解釈/伝達を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MANA": 2,
+          "KNOW": 1,
+          "REN": 1
+        },
+        "special": null,
+        "production": {},
+        "recycle": "REL",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": {
+          "kind": "attribute_score",
+          "attribute": "英知",
+          "per": 2,
+          "cap": 7
+        },
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C045",
+      "name": "翼の園の先生 アメリア",
+      "occupation": "保育士",
+      "attribute": "献身",
+      "protected": true,
+      "status": "一次整合",
+      "reason": "生活支援・公共安全・医療等を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 3,
+          "MANA": 1,
+          "REN": 1,
+          "REL": 1
+        },
+        "special": null,
+        "production": {},
+        "recycle": "REL",
+        "fixed": 5,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C046",
+      "name": "街史写真の編纂者 望実",
+      "occupation": "写真家",
+      "attribute": "社交",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "商業・文化・交流・連絡調整を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 1
+        },
+        "special": null,
+        "production": {},
+        "recycle": "KNOW",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": {
+          "kind": "attribute_score",
+          "attribute": "社交",
+          "per": 3,
+          "cap": 8
+        },
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C047",
+      "name": "異文化商談の通訳士 アリシア",
+      "occupation": "通訳士",
+      "attribute": "英知",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "通訳士は言語知識の専門職として英知。商談の社交とは役割を区別。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 3,
+          "KNOW": 1,
+          "REN": 2
+        },
+        "special": null,
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "KNOW",
+        "fixed": 6,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C048",
+      "name": "共同資料庫の管理人 マティナ",
+      "occupation": "資料庫管理者",
+      "attribute": "献身",
+      "protected": false,
+      "status": "要再考",
+      "reason": "資料庫の管理人は英知にも見える。共同館の生活備品管理に限定し、費用9・白2・8点に見合う広域規模を明示。",
+      "performance": {
+        "cost": {
+          "MAT": 3,
+          "MANA": 2,
+          "KNOW": 1,
+          "REN": 3
+        },
+        "special": null,
+        "production": {
+          "MAT": 2
+        },
+        "recycle": "KNOW",
+        "fixed": 8,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C049",
+      "name": "小さな遺物館の案内人 穂乃",
+      "occupation": "遺物展示員",
+      "attribute": "神秘",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "遺物展示員は古代秘術資料の解説を主活動とし一般観光案内と区別。",
+      "performance": {
+        "cost": {
+          "REL": 4
+        },
+        "special": null,
+        "production": {},
+        "recycle": "MAT",
+        "fixed": 6,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C050",
+      "name": "環都大劇場の座長 ロゼッタ",
+      "occupation": "劇場座長",
+      "attribute": "社交",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "商業・文化・交流・連絡調整を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 4,
+          "KNOW": 1,
+          "REN": 1,
+          "REL": 1
+        },
+        "special": null,
+        "production": {},
+        "recycle": "REN",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": {
+          "kind": "merit_score",
+          "per": 4,
+          "cap": 28,
+          "token": "patron"
+        },
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C052",
+      "name": "古層文庫の司書 ヴェリナ",
+      "occupation": "古文書司書",
+      "attribute": "英知",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "研究・教育・知識の解釈/伝達を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "REL": 5
+        },
+        "special": null,
+        "production": {},
+        "recycle": "REN",
+        "fixed": 8,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C056",
+      "name": "秘花庭園の主宰者 フローラ",
+      "occupation": "秘花庭園主宰者",
+      "attribute": "神秘",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "秘術・儀礼・魔法・希少遺物探索を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "REL": 6
+        },
+        "special": null,
+        "production": {},
+        "recycle": "REN",
+        "fixed": 10,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C057",
+      "name": "地域医療の総看護師長 フェリカ",
+      "occupation": "看護師",
+      "attribute": "献身",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "生活支援・公共安全・医療等を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 2,
+          "REN": 2
+        },
+        "special": null,
+        "production": {},
+        "recycle": "MANA",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": {
+          "kind": "attribute_score",
+          "attribute": "献身",
+          "per": 4,
+          "cap": 26
+        },
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C058",
+      "name": "対話の司会者 エヴァンジュ",
+      "occupation": "公共放送番組司会者",
+      "attribute": "社交",
+      "protected": true,
+      "status": "一次整合",
+      "reason": "商業・文化・交流・連絡調整を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 4,
+          "KNOW": 1,
+          "REL": 2
+        },
+        "special": null,
+        "production": {},
+        "recycle": "MAT",
+        "fixed": 10,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C059",
+      "name": "環都研究会の議長 琴葉",
+      "occupation": "研究統括者",
+      "attribute": "英知",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "研究・教育・知識の解釈/伝達を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 2,
+          "KNOW": 1,
+          "REN": 2
+        },
+        "special": null,
+        "production": {},
+        "recycle": "REL",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": {
+          "kind": "attribute_score",
+          "attribute": "英知",
+          "per": 4,
+          "cap": 28
+        },
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C060",
+      "name": "工房連盟の代表 マルヴァ",
+      "occupation": "工芸職人組合代表",
+      "attribute": "技巧",
+      "protected": true,
+      "status": "要再考",
+      "reason": "費用10・総人数倍率1は工房連盟の統括規模と整合するが大型として低効率の可能性。保護IDなので数値変更禁止。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 3,
+          "KNOW": 4,
+          "REN": 2
+        },
+        "special": null,
+        "production": {},
+        "recycle": "KNOW",
+        "fixed": 0,
+        "totalMultiplier": 1,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C061",
+      "name": "機関実習の先生 ミリア",
+      "occupation": "教師",
+      "attribute": "英知",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "研究・教育・知識の解釈/伝達を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "KNOW": 1,
+          "REN": 1
+        },
+        "recycle": "REN",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C062",
+      "name": "鑑識課の警察官 怜奈",
+      "occupation": "女性警察官",
+      "attribute": "献身",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "鑑識は英知にも見えるが地域安全の職務が主活動。緑1を鑑識知識とする。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "KNOW",
+        "fixed": 1,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C063",
+      "name": "備品管理の秘書 佳澄",
+      "occupation": "秘書",
+      "attribute": "社交",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "秘書の白1は社交職の業務支援。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "MAT",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C064",
+      "name": "精霊語の通訳士 ルミナ",
+      "occupation": "精霊通訳士",
+      "attribute": "英知",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "研究・教育・知識の解釈/伝達を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "MAT",
+        "fixed": 1,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C065",
+      "name": "夜晶撮影の観測士 イヴ",
+      "occupation": "魔導写真家",
+      "attribute": "社交",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "魔導写真家は文化記録を主活動とし青1は希少な撮影素材。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C066",
+      "name": "星待ちの観測員 リシア",
+      "occupation": "天文観測員",
+      "attribute": "英知",
+      "protected": true,
+      "status": "説明補強",
+      "reason": "天文観測員の黄1は観測情報の公開・交流。保護ID。",
+      "performance": {
+        "cost": {
+          "KNOW": 2
+        },
+        "special": null,
+        "production": {
+          "REN": 1
+        },
+        "recycle": "MANA",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C067",
+      "name": "街の診療所の女医 エルザ",
+      "occupation": "医師",
+      "attribute": "英知",
+      "protected": false,
+      "status": "要再考",
+      "reason": "街の診療所の女医は献身にも見える。医師を英知に置く共通基準に沿い研究診療・症例研究を明示。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "KNOW": 1,
+          "REL": 1
+        },
+        "recycle": "MANA",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C068",
+      "name": "魔導燃料の商人 サビーネ",
+      "occupation": "燃料商",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "要再考",
+      "reason": "燃料商は社交に見えやすい。燃料調製・供給技師の肩書き候補と比較。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1
+        },
+        "special": null,
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MANA",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C070",
+      "name": "防災設備の消防士 セリス",
+      "occupation": "消防士",
+      "attribute": "献身",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "生活支援・公共安全・医療等を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "KNOW": 3
+        },
+        "special": null,
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "MANA",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C071",
+      "name": "空路実習の先生 紗月",
+      "occupation": "教師",
+      "attribute": "英知",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "研究・教育・知識の解釈/伝達を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "KNOW",
+        "fixed": 1,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": {
+          "kind": "patron",
+          "n": 1
+        }
+      }
+    },
+    {
+      "id": "C072",
+      "name": "港の動力機関士 莉緒奈",
+      "occupation": "船舶機関士",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2
+        },
+        "special": null,
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MAT",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C073",
+      "name": "奉納晶の巫女 伊織",
+      "occupation": "巫女",
+      "attribute": "神秘",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "秘術・儀礼・魔法・希少遺物探索を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C074",
+      "name": "補給隊の騎士 明莉",
+      "occupation": "女騎士",
+      "attribute": "献身",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "生活支援・公共安全・医療等を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MANA": 3
+        },
+        "special": null,
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "REN",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C075",
+      "name": "魔導屋敷のメイド 鈴乃",
+      "occupation": "メイド",
+      "attribute": "献身",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "魔導屋敷の維持管理で黒1、主人からの支援をパトロン獲得と説明。",
+      "performance": {
+        "cost": {
+          "MAT": 2
+        },
+        "special": null,
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MAT",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": {
+          "kind": "patron",
+          "n": 1
+        }
+      }
+    },
+    {
+      "id": "C076",
+      "name": "翼ある修理士 ユリエ",
+      "occupation": "魔導具修理士",
+      "attribute": "技巧",
+      "protected": true,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 2,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "MAT",
+        "fixed": 2,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C077",
+      "name": "晶花栽培の魔女 エミリア",
+      "occupation": "魔女",
+      "attribute": "神秘",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "秘術・儀礼・魔法・希少遺物探索を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C078",
+      "name": "研究広報の聞き手 エコラ",
+      "occupation": "科学広報員",
+      "attribute": "英知",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "研究・教育・知識の解釈/伝達を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "KNOW": 1,
+          "REN": 1
+        },
+        "recycle": "MANA",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C079",
+      "name": "鉄道案内の乗務員 フレア",
+      "occupation": "鉄道乗務員",
+      "attribute": "献身",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "鉄道乗務員は交通案内・生活支援を主活動とし黄1は旅客交流。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "REN": 1
+        },
+        "recycle": "REN",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C080",
+      "name": "月灯の魔女 カーミラ",
+      "occupation": "魔女",
+      "attribute": "神秘",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "秘術・儀礼・魔法・希少遺物探索を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1
+        },
+        "special": null,
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MANA",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C081",
+      "name": "魔導鉄道の整備士 茉帆",
+      "occupation": "鉄道整備士",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2
+        },
+        "special": null,
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MAT",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C082",
+      "name": "飛行具の整備士 リディア",
+      "occupation": "飛行具整備士",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1
+        },
+        "special": null,
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MANA",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C083",
+      "name": "療養院の聖女 アンジェラ",
+      "occupation": "聖女",
+      "attribute": "神秘",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "療養院の聖女は宗教的・魔法的治癒を主活動にする。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MANA",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C084",
+      "name": "空港案内の講習員 ルシェ",
+      "occupation": "空路案内講習員",
+      "attribute": "英知",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "研究・教育・知識の解釈/伝達を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "MAT",
+        "fixed": 1,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C085",
+      "name": "魔獣晶の採取士 ニーヴ",
+      "occupation": "使い魔訓練士",
+      "attribute": "神秘",
+      "protected": false,
+      "status": "要再考",
+      "reason": "採取士の肩書きと使い魔訓練士の職業が不一致。魔獣を育成・誘導して晶を採取する主活動に統一。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": {
+          "kind": "ace",
+          "n": 1
+        }
+      }
+    },
+    {
+      "id": "C086",
+      "name": "動力織機の職人 セイネ",
+      "occupation": "織物職人",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1
+        },
+        "special": null,
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MANA",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C087",
+      "name": "研究室の秘書 シルヴィ",
+      "occupation": "秘書",
+      "attribute": "社交",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "研究室秘書は研究者と異なり連絡調整を主とする。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "KNOW",
+        "fixed": 1,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C088",
+      "name": "魔導消防隊の機関員 梢",
+      "occupation": "消防士",
+      "attribute": "献身",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "生活支援・公共安全・医療等を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2
+        },
+        "special": null,
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MAT",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C089",
+      "name": "夜会のバニーガール リリカ",
+      "occupation": "バニーガール",
+      "attribute": "社交",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "商業・文化・交流・連絡調整を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "REN": 1
+        },
+        "recycle": "REN",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C090",
+      "name": "時計技術の講師 時雨",
+      "occupation": "技術講師",
+      "attribute": "英知",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "研究・教育・知識の解釈/伝達を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "KNOW": 1,
+          "REL": 1
+        },
+        "recycle": "MANA",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C091",
+      "name": "舞台装置の技師 エルナ",
+      "occupation": "舞台技師",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2
+        },
+        "special": null,
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MAT",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C092",
+      "name": "劇場のバニーガール 桃香",
+      "occupation": "バニーガール",
+      "attribute": "社交",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "商業・文化・交流・連絡調整を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "REN": 1
+        },
+        "recycle": "REN",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": {
+          "kind": "patron",
+          "n": 1
+        }
+      }
+    },
+    {
+      "id": "C093",
+      "name": "衣装室のメイド ローネ",
+      "occupation": "メイド",
+      "attribute": "献身",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "生活支援・公共安全・医療等を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2
+        },
+        "special": null,
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C094",
+      "name": "修理店の受付嬢 ユリア",
+      "occupation": "受付係",
+      "attribute": "献身",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "生活支援・公共安全・医療等を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "REN": 1
+        },
+        "recycle": "REL",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C095",
+      "name": "旅館の備品係 小夜",
+      "occupation": "宿泊施設管理員",
+      "attribute": "献身",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "生活支援・公共安全・医療等を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2
+        },
+        "special": null,
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C098",
+      "name": "星図解析官 オルカ",
+      "occupation": "観測データ研究員",
+      "attribute": "英知",
+      "protected": true,
+      "status": "一次整合",
+      "reason": "研究・教育・知識の解釈/伝達を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 4,
+          "KNOW": 1,
+          "REN": 2
+        },
+        "special": null,
+        "production": {
+          "KNOW": 3
+        },
+        "recycle": "REL",
+        "fixed": 4,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C099",
+      "name": "共鳴研究の主任 理緒",
+      "occupation": "共鳴研究者",
+      "attribute": "英知",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "研究・教育・知識の解釈/伝達を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 2,
+          "REN": 1
+        },
+        "special": null,
+        "production": {},
+        "recycle": "MANA",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": {
+          "kind": "attribute_production",
+          "attribute": "英知",
+          "resource": "KNOW",
+          "per": 1,
+          "cap": 4
+        },
+        "reward": null
+      }
+    },
+    {
+      "id": "C101",
+      "name": "信用組合の秘書 ロザリン",
+      "occupation": "秘書",
+      "attribute": "社交",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "商業・文化・交流・連絡調整を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 1
+        },
+        "special": null,
+        "production": {
+          "REN": 2
+        },
+        "recycle": "KNOW",
+        "fixed": 1,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": {
+          "kind": "patron",
+          "n": 1
+        }
+      }
+    },
+    {
+      "id": "C104",
+      "name": "動力橋の設計士 エルミナ",
+      "occupation": "橋梁技師",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1,
+          "REN": 2
+        },
+        "special": null,
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "KNOW",
+        "fixed": 1,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": {
+          "kind": "ace",
+          "n": 1
+        }
+      }
+    },
+    {
+      "id": "C105",
+      "name": "魔導装備の騎士 カリナ",
+      "occupation": "女騎士",
+      "attribute": "献身",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "生活支援・公共安全・医療等を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 3,
+          "REN": 2
+        },
+        "special": null,
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "REL",
+        "fixed": 2,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": {
+          "kind": "ace",
+          "n": 1
+        }
+      }
+    },
+    {
+      "id": "C107",
+      "name": "工房網の設計者 アニカ",
+      "occupation": "生産網設計者",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 3
+        },
+        "special": null,
+        "production": {},
+        "recycle": "KNOW",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": {
+          "kind": "attribute_production",
+          "attribute": "技巧",
+          "resource": "MAT",
+          "per": 1,
+          "cap": 4
+        },
+        "reward": null
+      }
+    },
+    {
+      "id": "C108",
+      "name": "星灯ラウンジのバニーガール ミモザ",
+      "occupation": "バニーガール",
+      "attribute": "社交",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "商業・文化・交流・連絡調整を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 1
+        },
+        "special": null,
+        "production": {
+          "REN": 2
+        },
+        "recycle": "KNOW",
+        "fixed": 1,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": {
+          "kind": "patron",
+          "n": 1
+        }
+      }
+    },
+    {
+      "id": "C109",
+      "name": "食材市場の料理人 菜月",
+      "occupation": "料理人",
+      "attribute": "献身",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "献身倍率は調理・給食の支援網を参照。市場販売を主活動にしない。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 1
+        },
+        "special": null,
+        "production": {},
+        "recycle": "MAT",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": {
+          "kind": "attribute_score",
+          "attribute": "献身",
+          "per": 3,
+          "cap": 9
+        },
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C110",
+      "name": "晶脈鉄道の開発総監 アルネ",
+      "occupation": "晶脈鉄道開発総監",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "鉄道開発が青3と虹晶を供給する理由を晶脈の開削・回収技術で説明。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 2,
+          "KNOW": 1,
+          "REL": 1
+        },
+        "special": null,
+        "production": {
+          "REL": 3
+        },
+        "recycle": "MANA",
+        "fixed": 2,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": {
+          "kind": "wild",
+          "n": 1
+        }
+      }
+    },
+    {
+      "id": "C111",
+      "name": "礼装の仕立師 綾乃",
+      "occupation": "仕立師",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 3,
+          "KNOW": 1,
+          "REN": 1
+        },
+        "special": null,
+        "production": {},
+        "recycle": "REN",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": {
+          "kind": "attribute_score",
+          "attribute": "技巧",
+          "per": 3,
+          "cap": 8
+        },
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C113",
+      "name": "港町の女性料理長 アガタ",
+      "occupation": "料理人",
+      "attribute": "献身",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "料理長の技能連携でエース獲得。固定6点との関係を説明。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 2,
+          "REN": 2
+        },
+        "special": null,
+        "production": {},
+        "recycle": "MAT",
+        "fixed": 6,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": {
+          "kind": "ace",
+          "n": 1
+        }
+      }
+    },
+    {
+      "id": "C114",
+      "name": "資材共同購買の主任 美織",
+      "occupation": "資材共同購買主任",
+      "attribute": "献身",
+      "protected": false,
+      "status": "要再考",
+      "reason": "共同購買主任は商業/生活支援の境界。利益より生活物資共同調達を明記。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 1
+        },
+        "special": null,
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "KNOW",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C116",
+      "name": "魔導機関の設計士 ティア",
+      "occupation": "機関設計士",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 2
+        },
+        "special": null,
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "MANA",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": {
+          "kind": "attribute_score",
+          "attribute": "技巧",
+          "per": 1,
+          "cap": 5
+        },
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C118",
+      "name": "遺跡観光事業の統括者 エルシア",
+      "occupation": "遺跡観光事業統括者",
+      "attribute": "社交",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "商業・文化・交流・連絡調整を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MANA": 1,
+          "KNOW": 2,
+          "REN": 2
+        },
+        "special": null,
+        "production": {
+          "REN": 3
+        },
+        "recycle": "MANA",
+        "fixed": 3,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": {
+          "kind": "patron",
+          "n": 1
+        }
+      }
+    },
+    {
+      "id": "C119",
+      "name": "空路の魔導探査士 ルフナ",
+      "occupation": "飛行探査士",
+      "attribute": "神秘",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "秘術・儀礼・魔法・希少遺物探索を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 2
+        },
+        "special": null,
+        "production": {
+          "MANA": 2,
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C120",
+      "name": "街路灯の整備主任 ラナ",
+      "occupation": "魔導設備整備士",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1,
+          "REN": 2
+        },
+        "special": null,
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "KNOW",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": {
+          "kind": "attribute_score",
+          "attribute": "技巧",
+          "per": 1,
+          "cap": 4
+        },
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C121",
+      "name": "幻装工房の量産主任 ネヴァ",
+      "occupation": "幻装工房量産主任",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 2
+        },
+        "special": null,
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "REN",
+        "fixed": 3,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": {
+          "kind": "ace",
+          "n": 1
+        }
+      }
+    },
+    {
+      "id": "C123",
+      "name": "鉱脈調査の主任 ドリア",
+      "occupation": "地質調査員",
+      "attribute": "英知",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "地質調査員の白2青1は調査で得る資材と希少試料。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "MAT": 2,
+          "REL": 1
+        },
+        "recycle": "KNOW",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C125",
+      "name": "街角を追う写真家 シエル",
+      "occupation": "地域記録写真家",
+      "attribute": "社交",
+      "protected": true,
+      "status": "説明補強",
+      "reason": "地域記録写真家の黒2は撮影機材・現像技術の供給。保護ID。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 1,
+          "REL": 2
+        },
+        "special": null,
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "REL",
+        "fixed": 2,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C126",
+      "name": "精霊契約の調停士 セレネ",
+      "occupation": "精霊通訳士",
+      "attribute": "英知",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "調停士は精霊語解析を主活動とし、社交とは区別。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {},
+        "recycle": "MAT",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": {
+          "kind": "attribute_score",
+          "attribute": "英知",
+          "per": 3,
+          "cap": 8
+        },
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C128",
+      "name": "交易夜会のバニーガール ルージュ",
+      "occupation": "バニーガール",
+      "attribute": "社交",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "商業・文化・交流・連絡調整を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 2
+        },
+        "special": null,
+        "production": {},
+        "recycle": "REN",
+        "fixed": 5,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": {
+          "kind": "patron",
+          "n": 1
+        }
+      }
+    },
+    {
+      "id": "C129",
+      "name": "星晶探査隊の記録主任 リュネ",
+      "occupation": "星晶探査記録主任",
+      "attribute": "神秘",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "探査記録主任は研究より秘境探索が主。エース1費用は探査隊員の協力。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 2,
+          "KNOW": 1,
+          "REN": 1
+        },
+        "special": {
+          "kind": "ace",
+          "n": 1
+        },
+        "production": {
+          "REL": 3
+        },
+        "recycle": "MANA",
+        "fixed": 4,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C130",
+      "name": "古層文化の継承者 ヴァリス",
+      "occupation": "文化遺産継承者",
+      "attribute": "神秘",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "秘術・儀礼・魔法・希少遺物探索を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 2,
+          "KNOW": 1,
+          "REN": 2,
+          "REL": 2
+        },
+        "special": {
+          "kind": "wild",
+          "n": 1
+        },
+        "production": {},
+        "recycle": "KNOW",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": {
+          "kind": "attribute_score",
+          "attribute": "神秘",
+          "per": 4,
+          "cap": 28
+        },
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C131",
+      "name": "時計塔の修復職人 ラフィ",
+      "occupation": "時計職人",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "費用9・白2・8点は都市時計塔の大規模復元事業として説明。",
+      "performance": {
+        "cost": {
+          "MAT": 3,
+          "MANA": 2,
+          "KNOW": 1,
+          "REN": 3
+        },
+        "special": null,
+        "production": {
+          "MAT": 2
+        },
+        "recycle": "KNOW",
+        "fixed": 8,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C132",
+      "name": "気象情報の編集者 ミスト",
+      "occupation": "気象広報員",
+      "attribute": "英知",
+      "protected": false,
+      "status": "要再考",
+      "reason": "気象広報員の社交/英知境界と虹晶指定の意味を検討。既報の低ピックを性能監査へ。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 2,
+          "KNOW": 1,
+          "REN": 2
+        },
+        "special": {
+          "kind": "wild",
+          "n": 1
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "MAT",
+        "fixed": 7,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C133",
+      "name": "遺跡宿の女主人 リュカ",
+      "occupation": "遺産宿経営者",
+      "attribute": "献身",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "宿の女主人がエース2を獲得する理由を探索隊支援・専門人材への協力にする。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "REN": 2
+        },
+        "special": null,
+        "production": {},
+        "recycle": "KNOW",
+        "fixed": 6,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": {
+          "kind": "ace",
+          "n": 2
+        }
+      }
+    },
+    {
+      "id": "C135",
+      "name": "秘宝劇場の芸術監督 レイナ",
+      "occupation": "劇場芸術監督",
+      "attribute": "社交",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "商業・文化・交流・連絡調整を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "REL": 6
+        },
+        "special": null,
+        "production": {},
+        "recycle": "MAT",
+        "fixed": 10,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C136",
+      "name": "天空祭の巫女 天音",
+      "occupation": "巫女",
+      "attribute": "神秘",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "秘術・儀礼・魔法・希少遺物探索を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "REL": 5
+        },
+        "special": null,
+        "production": {},
+        "recycle": "MANA",
+        "fixed": 8,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C138",
+      "name": "百年種子庫の学者 若葉",
+      "occupation": "植物保存研究者",
+      "attribute": "英知",
+      "protected": true,
+      "status": "一次整合",
+      "reason": "研究・教育・知識の解釈/伝達を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 2,
+          "KNOW": 3,
+          "REN": 1,
+          "REL": 1
+        },
+        "special": null,
+        "production": {},
+        "recycle": "MAT",
+        "fixed": 11,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C139",
+      "name": "地域予報の気象士 雫",
+      "occupation": "気象研究員",
+      "attribute": "英知",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "研究・教育・知識の解釈/伝達を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 3,
+          "KNOW": 1,
+          "REN": 2
+        },
+        "special": null,
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "MAT",
+        "fixed": 7,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C142",
+      "name": "環都大放送の制作総監 ノエリア",
+      "occupation": "公共放送制作総監",
+      "attribute": "社交",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "商業・文化・交流・連絡調整を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 5,
+          "MANA": 2,
+          "REN": 1
+        },
+        "special": null,
+        "production": {},
+        "recycle": "REN",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": {
+          "kind": "complete_attribute_set_score",
+          "attributes": [
+            "献身",
+            "技巧",
+            "英知",
+            "社交",
+            "神秘"
+          ],
+          "per": 15,
+          "cap": 28
+        },
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C143",
+      "name": "都市事業の総監 レナータ",
+      "occupation": "事業統括者",
+      "attribute": "社交",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "商業・文化・交流・連絡調整を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 2,
+          "KNOW": 2,
+          "REN": 3
+        },
+        "special": null,
+        "production": {},
+        "recycle": "MAT",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": {
+          "kind": "attribute_score",
+          "attribute": "社交",
+          "per": 4,
+          "cap": 28
+        },
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C144",
+      "name": "潮風の宿の女将 カトレア",
+      "occupation": "旅館経営者",
+      "attribute": "献身",
+      "protected": true,
+      "status": "一次整合",
+      "reason": "生活支援・公共安全・医療等を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 5,
+          "REL": 1
+        },
+        "special": null,
+        "production": {},
+        "recycle": "MAT",
+        "fixed": 10,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C146",
+      "name": "気象観測網の事業総監 ヴェスナ",
+      "occupation": "気象観測事業総監",
+      "attribute": "社交",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "気象観測事業総監は観測研究そのものではなく事業運営が主。",
+      "performance": {
+        "cost": {
+          "MAT": 3,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 2
+        },
+        "special": null,
+        "production": {},
+        "recycle": "MAT",
+        "fixed": 10,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C148",
+      "name": "環都の結界主任 イレーネ",
+      "occupation": "都市結界保守主任",
+      "attribute": "技巧",
+      "protected": true,
+      "status": "要再考",
+      "reason": "都市結界主任は神秘にも見える。都市インフラ保守技師として分類根拠を明確化。費用10・総数倍率は保護。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 2,
+          "KNOW": 3,
+          "REN": 2,
+          "REL": 1
+        },
+        "special": null,
+        "production": {},
+        "recycle": "MANA",
+        "fixed": 0,
+        "totalMultiplier": 1,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C149",
+      "name": "大交易航路の商会長 ゼルダ",
+      "occupation": "交易商会長",
+      "attribute": "社交",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "商業・文化・交流・連絡調整を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 2,
+          "KNOW": 1,
+          "REN": 2
+        },
+        "special": {
+          "kind": "patron",
+          "n": 2
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed": 12,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C150",
+      "name": "臨床研究の看護師 美澄",
+      "occupation": "看護師",
+      "attribute": "献身",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "臨床研究ではなく患者ケアを主活動に固定し、研究担当医師との境界を明示。",
+      "performance": {
+        "cost": {
+          "MAT": 3,
+          "MANA": 1,
+          "KNOW": 2,
+          "REN": 1
+        },
+        "special": null,
+        "production": {},
+        "recycle": "MAT",
+        "fixed": 10,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C151",
+      "name": "橋材の修繕士 有紗",
+      "occupation": "橋梁技師",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "MAT",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": {
+          "kind": "ace",
+          "n": 1
+        }
+      }
+    },
+    {
+      "id": "C152",
+      "name": "窯の動力技師 イザラ",
+      "occupation": "陶芸家",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "要再考",
+      "reason": "カード名は動力技師、職業は陶芸家。窯の設備運用を主とする職業名に統一する候補。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 1
+        },
+        "special": null,
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MAT",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C153",
+      "name": "建材回収の建築士 琴音",
+      "occupation": "建築士",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "MAT",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C154",
+      "name": "星晶の観測員 ソフィア",
+      "occupation": "天文観測員",
+      "attribute": "英知",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "研究・教育・知識の解釈/伝達を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C155",
+      "name": "晶石店の鑑定士 実花",
+      "occupation": "晶石鑑定士",
+      "attribute": "英知",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "研究・教育・知識の解釈/伝達を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 2
+        },
+        "special": null,
+        "production": {
+          "REL": 2
+        },
+        "recycle": "MANA",
+        "fixed": 1,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": {
+          "kind": "ace",
+          "n": 1
+        }
+      }
+    },
+    {
+      "id": "C158",
+      "name": "魔導具店の販売員 シェナ",
+      "occupation": "販売員",
+      "attribute": "社交",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "商業・文化・交流・連絡調整を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "REN": 1
+        },
+        "recycle": "REL",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C159",
+      "name": "晶石工房の技師 マルネ",
+      "occupation": "晶石工房技師",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C161",
+      "name": "駅の動力管理員 ユニカ",
+      "occupation": "交通設備管理員",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MAT",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C162",
+      "name": "薬草園の植物学者 芽衣",
+      "occupation": "植物学者",
+      "attribute": "英知",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "研究・教育・知識の解釈/伝達を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MANA",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C163",
+      "name": "共同館のメイド 日和",
+      "occupation": "メイド",
+      "attribute": "献身",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "生活支援・公共安全・医療等を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 1
+        },
+        "special": null,
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C165",
+      "name": "市場調査の分析員 エミル",
+      "occupation": "市場分析員",
+      "attribute": "英知",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "市場分析員は商業そのものではなく統計分析が主活動。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "KNOW",
+        "fixed": 1,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C166",
+      "name": "薬晶精製の魔女 ルナリア",
+      "occupation": "魔女",
+      "attribute": "神秘",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "秘術・儀礼・魔法・希少遺物探索を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C167",
+      "name": "観測器の修繕士 ノエミ",
+      "occupation": "観測機器整備士",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 1
+        },
+        "special": null,
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C168",
+      "name": "夜勤のメイド ノクタ",
+      "occupation": "メイド",
+      "attribute": "献身",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "生活支援・公共安全・医療等を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C170",
+      "name": "撮影灯の整備士 イリア",
+      "occupation": "撮影機材技師",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 1
+        },
+        "special": null,
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MANA",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C172",
+      "name": "薬材再生工房の主任 アレシア",
+      "occupation": "薬材再生工房主任",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "薬材再生は医療支援と区別し製造・再生加工を主活動とする。",
+      "performance": {
+        "cost": {
+          "MAT": 3,
+          "MANA": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "MAT": 2,
+          "REL": 1
+        },
+        "recycle": "KNOW",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C175",
+      "name": "商業記録の編纂士 文乃",
+      "occupation": "商業資料編纂士",
+      "attribute": "英知",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "研究・教育・知識の解釈/伝達を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 3,
+          "REN": 2
+        },
+        "special": null,
+        "production": {},
+        "recycle": "KNOW",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": {
+          "kind": "attribute_score",
+          "attribute": "英知",
+          "per": 3,
+          "cap": 9
+        },
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C176",
+      "name": "港湾護衛の騎士 ネリナ",
+      "occupation": "女騎士",
+      "attribute": "献身",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "生活支援・公共安全・医療等を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 2
+        },
+        "special": null,
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "MAT",
+        "fixed": 1,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": {
+          "kind": "MANA",
+          "n": 1
+        }
+      }
+    },
+    {
+      "id": "C177",
+      "name": "晶材輸送網の補給長 フィオナ",
+      "occupation": "晶材輸送補給長",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "輸送補給と技巧の関係は晶材輸送設備運用を主活動にする。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 2,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {
+          "MAT": 2,
+          "REL": 1
+        },
+        "recycle": "KNOW",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C180",
+      "name": "事業財団の秘書 ヴェラーナ",
+      "occupation": "秘書",
+      "attribute": "社交",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "商業・文化・交流・連絡調整を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 1
+        },
+        "special": null,
+        "production": {
+          "REN": 2
+        },
+        "recycle": "REN",
+        "fixed": 1,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": {
+          "kind": "MAT",
+          "n": 1
+        }
+      }
+    },
+    {
+      "id": "C182",
+      "name": "星晶宿場の探査主任 ルセラ",
+      "occupation": "宿場探査主任",
+      "attribute": "神秘",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "秘術・儀礼・魔法・希少遺物探索を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 2,
+          "KNOW": 1,
+          "REN": 1,
+          "REL": 1
+        },
+        "special": null,
+        "production": {
+          "REN": 1,
+          "REL": 2
+        },
+        "recycle": "MANA",
+        "fixed": 4,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C183",
+      "name": "治癒術研究所の主任 アナベル",
+      "occupation": "治癒術研究主任",
+      "attribute": "英知",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "研究・教育・知識の解釈/伝達を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MANA": 2,
+          "KNOW": 2,
+          "REL": 2
+        },
+        "special": null,
+        "production": {
+          "KNOW": 3
+        },
+        "recycle": "MANA",
+        "fixed": 3,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": {
+          "kind": "KNOW",
+          "n": 1
+        }
+      }
+    },
+    {
+      "id": "C186",
+      "name": "訪問看護の責任者 エリサ",
+      "occupation": "看護師",
+      "attribute": "献身",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "生活支援・公共安全・医療等を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1
+        },
+        "special": null,
+        "production": {},
+        "recycle": "MAT",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": {
+          "kind": "attribute_score",
+          "attribute": "献身",
+          "per": 3,
+          "cap": 8
+        },
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C188",
+      "name": "古文書修復の聖女 アリーナ",
+      "occupation": "聖女",
+      "attribute": "神秘",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "聖女の古文書修復は聖典・秘術の継承に限定し一般司書と区別。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 1,
+          "REL": 1
+        },
+        "special": null,
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "REL",
+        "fixed": 2,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C189",
+      "name": "環都防災予報の総監 オルティア",
+      "occupation": "防災予報事業総監",
+      "attribute": "英知",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "研究・教育・知識の解釈/伝達を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 4,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 2
+        },
+        "special": null,
+        "production": {},
+        "recycle": "MAT",
+        "fixed": 11,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C190",
+      "name": "舞台芸術研究会の座長 真琴",
+      "occupation": "舞台芸術研究座長",
+      "attribute": "英知",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "研究・教育・知識の解釈/伝達を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 3,
+          "MANA": 1,
+          "KNOW": 2,
+          "REN": 1
+        },
+        "special": null,
+        "production": {},
+        "recycle": "REL",
+        "fixed": 10,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C192",
+      "name": "工房支援の財務総監 クラリス",
+      "occupation": "産業金融家",
+      "attribute": "社交",
+      "protected": false,
+      "status": "説明補強",
+      "reason": "産業金融家の技巧倍率は工房支援への投資成果として整合。",
+      "performance": {
+        "cost": {
+          "MAT": 4,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 2
+        },
+        "special": null,
+        "production": {},
+        "recycle": "MANA",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": {
+          "kind": "attribute_score",
+          "attribute": "技巧",
+          "per": 4,
+          "cap": 28
+        },
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C194",
+      "name": "中央市場再編の事業総監 柚葉",
+      "occupation": "中央市場事業総監",
+      "attribute": "社交",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "商業・文化・交流・連絡調整を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 2,
+          "KNOW": 1,
+          "REN": 2,
+          "REL": 1
+        },
+        "special": null,
+        "production": {},
+        "recycle": "MAT",
+        "fixed": 10,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C195",
+      "name": "古層鉄道の復元総監 クロエ",
+      "occupation": "歴史鉄道復元総監",
+      "attribute": "技巧",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "製造・整備・設計・資材加工を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 5,
+          "KNOW": 1,
+          "REL": 1
+        },
+        "special": null,
+        "production": {},
+        "recycle": "REN",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": {
+          "kind": "merit_score",
+          "per": 4,
+          "cap": 28,
+          "token": "ace"
+        },
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C196",
+      "name": "学術院のメイド長 エレナ",
+      "occupation": "メイド",
+      "attribute": "献身",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "生活支援・公共安全・医療等を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 4,
+          "REL": 1
+        },
+        "special": null,
+        "production": {},
+        "recycle": "MAT",
+        "fixed": 0,
+        "totalMultiplier": 0,
+        "scoreEffect": {
+          "kind": "attribute_score",
+          "attribute": "献身",
+          "per": 4,
+          "cap": 28
+        },
+        "productionEffect": null,
+        "reward": null
+      }
+    },
+    {
+      "id": "C199",
+      "name": "魔導具展示会の企画者 オリヴィア",
+      "occupation": "展示企画者",
+      "attribute": "社交",
+      "protected": false,
+      "status": "一次整合",
+      "reason": "商業・文化・交流・連絡調整を主活動とする。名称と属性を比較上維持。",
+      "performance": {
+        "cost": {
+          "MAT": 5,
+          "KNOW": 1,
+          "REN": 1
+        },
+        "special": null,
+        "production": {
+          "REN": 1
+        },
+        "recycle": "MAT",
+        "fixed": 7,
+        "totalMultiplier": 0,
+        "scoreEffect": null,
+        "productionEffect": null,
+        "reward": null
+      }
+    }
+  ]
+}
