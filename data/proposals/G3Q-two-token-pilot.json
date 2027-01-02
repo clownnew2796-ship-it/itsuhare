@@ -1,0 +1,1877 @@
+{
+  "ref": "eeace423fce41b099e2749d549d113ea1d240959",
+  "seeds": [
+    781000,
+    781001,
+    781002,
+    781003,
+    781004,
+    781005,
+    781006,
+    781007
+  ],
+  "checks": [
+    "join reward once",
+    "preview isolated",
+    "no repeat",
+    "scrap no reward",
+    "merit multiplier",
+    "merit cap",
+    "attribute self counts",
+    "dynamic production snapshot",
+    "later snapshot updates",
+    "full mask optimal",
+    "default target stable",
+    "priority favors later production",
+    "equal choice patron",
+    "balance choice ace",
+    "separate multiplier",
+    "choice follows marginal score",
+    "capped multiplier chooses other",
+    "join token once",
+    "no token repeat",
+    "scrap grants no token",
+    "token preview isolated",
+    "award tie",
+    "award zero",
+    "threshold3 blocks two",
+    "threshold1 white patron",
+    "black ace",
+    "cap2 blocks third",
+    "cap5 permits third",
+    "green gives one",
+    "yellow patron blue ace",
+    "special paid once",
+    "spend removes base point",
+    "spend preview isolated",
+    "wild or ace cannot pay patron",
+    "later token completes",
+    "no repeat payment",
+    "spending reduces multiplier",
+    "two tokens atomic shortage",
+    "two tokens exact payment",
+    "no double spending two",
+    "two tokens removes ten points before new card",
+    "two ace payment"
+  ],
+  "spendChanges": {
+    "REPLACE15": [
+      {
+        "id": "C026",
+        "attr": "技巧",
+        "before": [
+          0,
+          2,
+          2,
+          2,
+          0
+        ],
+        "after": [
+          0,
+          1,
+          2,
+          2,
+          0
+        ],
+        "special": "ace",
+        "specialN": 1,
+        "price": 6
+      },
+      {
+        "id": "C040",
+        "attr": "技巧",
+        "before": [
+          2,
+          1,
+          1,
+          2,
+          0
+        ],
+        "after": [
+          1,
+          1,
+          1,
+          2,
+          0
+        ],
+        "special": "patron",
+        "specialN": 1,
+        "price": 6
+      },
+      {
+        "id": "C102",
+        "attr": "社交",
+        "before": [
+          1,
+          1,
+          1,
+          3,
+          0
+        ],
+        "after": [
+          1,
+          1,
+          1,
+          2,
+          0
+        ],
+        "special": "patron",
+        "specialN": 1,
+        "price": 6
+      },
+      {
+        "id": "C129",
+        "attr": "神秘",
+        "before": [
+          1,
+          3,
+          1,
+          1,
+          0
+        ],
+        "after": [
+          1,
+          2,
+          1,
+          1,
+          0
+        ],
+        "special": "ace",
+        "specialN": 1,
+        "price": 6
+      },
+      {
+        "id": "C134",
+        "attr": "神秘",
+        "before": [
+          0,
+          0,
+          0,
+          0,
+          6
+        ],
+        "after": [
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        "special": "ace",
+        "specialN": 1,
+        "price": 6
+      },
+      {
+        "id": "C147",
+        "attr": "社交",
+        "before": [
+          4,
+          1,
+          0,
+          4,
+          0
+        ],
+        "after": [
+          3,
+          1,
+          0,
+          4,
+          0
+        ],
+        "special": "patron",
+        "specialN": 1,
+        "price": 9
+      },
+      {
+        "id": "C149",
+        "attr": "社交",
+        "before": [
+          2,
+          2,
+          1,
+          3,
+          0
+        ],
+        "after": [
+          2,
+          2,
+          1,
+          2,
+          0
+        ],
+        "special": "patron",
+        "specialN": 1,
+        "price": 8
+      },
+      {
+        "id": "C191",
+        "attr": "技巧",
+        "before": [
+          2,
+          2,
+          2,
+          2,
+          0
+        ],
+        "after": [
+          1,
+          2,
+          2,
+          2,
+          0
+        ],
+        "special": "ace",
+        "specialN": 1,
+        "price": 8
+      }
+    ],
+    "REPLACE12": [
+      {
+        "id": "C026",
+        "attr": "技巧",
+        "before": [
+          0,
+          2,
+          2,
+          2,
+          0
+        ],
+        "after": [
+          0,
+          1,
+          2,
+          2,
+          0
+        ],
+        "special": "ace",
+        "specialN": 1,
+        "price": 6
+      },
+      {
+        "id": "C040",
+        "attr": "技巧",
+        "before": [
+          2,
+          1,
+          1,
+          2,
+          0
+        ],
+        "after": [
+          1,
+          1,
+          1,
+          2,
+          0
+        ],
+        "special": "patron",
+        "specialN": 1,
+        "price": 6
+      },
+      {
+        "id": "C102",
+        "attr": "社交",
+        "before": [
+          1,
+          1,
+          1,
+          3,
+          0
+        ],
+        "after": [
+          1,
+          1,
+          1,
+          2,
+          0
+        ],
+        "special": "patron",
+        "specialN": 1,
+        "price": 6
+      },
+      {
+        "id": "C129",
+        "attr": "神秘",
+        "before": [
+          1,
+          3,
+          1,
+          1,
+          0
+        ],
+        "after": [
+          1,
+          2,
+          1,
+          1,
+          0
+        ],
+        "special": "ace",
+        "specialN": 1,
+        "price": 6
+      },
+      {
+        "id": "C134",
+        "attr": "神秘",
+        "before": [
+          0,
+          0,
+          0,
+          0,
+          6
+        ],
+        "after": [
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        "special": "ace",
+        "specialN": 1,
+        "price": 6
+      },
+      {
+        "id": "C147",
+        "attr": "社交",
+        "before": [
+          4,
+          1,
+          0,
+          4,
+          0
+        ],
+        "after": [
+          3,
+          1,
+          0,
+          4,
+          0
+        ],
+        "special": "patron",
+        "specialN": 1,
+        "price": 9
+      },
+      {
+        "id": "C149",
+        "attr": "社交",
+        "before": [
+          2,
+          2,
+          1,
+          3,
+          0
+        ],
+        "after": [
+          2,
+          2,
+          1,
+          2,
+          0
+        ],
+        "special": "patron",
+        "specialN": 1,
+        "price": 8
+      },
+      {
+        "id": "C191",
+        "attr": "技巧",
+        "before": [
+          2,
+          2,
+          2,
+          2,
+          0
+        ],
+        "after": [
+          1,
+          2,
+          2,
+          2,
+          0
+        ],
+        "special": "ace",
+        "specialN": 1,
+        "price": 8
+      }
+    ],
+    "MIX15": [
+      {
+        "id": "C026",
+        "attr": "技巧",
+        "before": [
+          0,
+          2,
+          2,
+          2,
+          0
+        ],
+        "after": [
+          0,
+          1,
+          2,
+          2,
+          0
+        ],
+        "special": "ace",
+        "specialN": 1,
+        "price": 6
+      },
+      {
+        "id": "C040",
+        "attr": "技巧",
+        "before": [
+          2,
+          1,
+          1,
+          2,
+          0
+        ],
+        "after": [
+          1,
+          1,
+          1,
+          2,
+          0
+        ],
+        "special": "patron",
+        "specialN": 1,
+        "price": 6
+      },
+      {
+        "id": "C102",
+        "attr": "社交",
+        "before": [
+          1,
+          1,
+          1,
+          3,
+          0
+        ],
+        "after": [
+          1,
+          1,
+          1,
+          2,
+          0
+        ],
+        "special": "patron",
+        "specialN": 1,
+        "price": 6
+      },
+      {
+        "id": "C129",
+        "attr": "神秘",
+        "before": [
+          1,
+          3,
+          1,
+          1,
+          0
+        ],
+        "after": [
+          1,
+          2,
+          1,
+          1,
+          0
+        ],
+        "special": "ace",
+        "specialN": 1,
+        "price": 6
+      },
+      {
+        "id": "C134",
+        "attr": "神秘",
+        "before": [
+          0,
+          0,
+          0,
+          0,
+          6
+        ],
+        "after": [
+          0,
+          0,
+          0,
+          0,
+          4
+        ],
+        "special": "ace",
+        "specialN": 2,
+        "price": 6
+      },
+      {
+        "id": "C147",
+        "attr": "社交",
+        "before": [
+          4,
+          1,
+          0,
+          4,
+          0
+        ],
+        "after": [
+          3,
+          1,
+          0,
+          3,
+          0
+        ],
+        "special": "patron",
+        "specialN": 2,
+        "price": 9
+      },
+      {
+        "id": "C149",
+        "attr": "社交",
+        "before": [
+          2,
+          2,
+          1,
+          3,
+          0
+        ],
+        "after": [
+          1,
+          2,
+          1,
+          2,
+          0
+        ],
+        "special": "patron",
+        "specialN": 2,
+        "price": 8
+      },
+      {
+        "id": "C191",
+        "attr": "技巧",
+        "before": [
+          2,
+          2,
+          2,
+          2,
+          0
+        ],
+        "after": [
+          1,
+          1,
+          2,
+          2,
+          0
+        ],
+        "special": "ace",
+        "specialN": 2,
+        "price": 8
+      }
+    ],
+    "MIX12": [
+      {
+        "id": "C026",
+        "attr": "技巧",
+        "before": [
+          0,
+          2,
+          2,
+          2,
+          0
+        ],
+        "after": [
+          0,
+          1,
+          2,
+          2,
+          0
+        ],
+        "special": "ace",
+        "specialN": 1,
+        "price": 6
+      },
+      {
+        "id": "C040",
+        "attr": "技巧",
+        "before": [
+          2,
+          1,
+          1,
+          2,
+          0
+        ],
+        "after": [
+          1,
+          1,
+          1,
+          2,
+          0
+        ],
+        "special": "patron",
+        "specialN": 1,
+        "price": 6
+      },
+      {
+        "id": "C102",
+        "attr": "社交",
+        "before": [
+          1,
+          1,
+          1,
+          3,
+          0
+        ],
+        "after": [
+          1,
+          1,
+          1,
+          2,
+          0
+        ],
+        "special": "patron",
+        "specialN": 1,
+        "price": 6
+      },
+      {
+        "id": "C129",
+        "attr": "神秘",
+        "before": [
+          1,
+          3,
+          1,
+          1,
+          0
+        ],
+        "after": [
+          1,
+          2,
+          1,
+          1,
+          0
+        ],
+        "special": "ace",
+        "specialN": 1,
+        "price": 6
+      },
+      {
+        "id": "C134",
+        "attr": "神秘",
+        "before": [
+          0,
+          0,
+          0,
+          0,
+          6
+        ],
+        "after": [
+          0,
+          0,
+          0,
+          0,
+          4
+        ],
+        "special": "ace",
+        "specialN": 2,
+        "price": 6
+      },
+      {
+        "id": "C147",
+        "attr": "社交",
+        "before": [
+          4,
+          1,
+          0,
+          4,
+          0
+        ],
+        "after": [
+          3,
+          1,
+          0,
+          3,
+          0
+        ],
+        "special": "patron",
+        "specialN": 2,
+        "price": 9
+      },
+      {
+        "id": "C149",
+        "attr": "社交",
+        "before": [
+          2,
+          2,
+          1,
+          3,
+          0
+        ],
+        "after": [
+          1,
+          2,
+          1,
+          2,
+          0
+        ],
+        "special": "patron",
+        "specialN": 2,
+        "price": 8
+      },
+      {
+        "id": "C191",
+        "attr": "技巧",
+        "before": [
+          2,
+          2,
+          2,
+          2,
+          0
+        ],
+        "after": [
+          1,
+          1,
+          2,
+          2,
+          0
+        ],
+        "special": "ace",
+        "specialN": 2,
+        "price": 8
+      }
+    ]
+  },
+  "summary": [
+    {
+      "profile": "REPLACE15",
+      "mode": 7,
+      "pair": "priority/priority",
+      "n": 8,
+      "avg": 64,
+      "min": 44,
+      "max": 84,
+      "p80": 1,
+      "p100": 0,
+      "patron": 4.125,
+      "ace": 3.75,
+      "spentP": 0.25,
+      "spentA": 0.125,
+      "spendSeats": 6,
+      "joined": 11.3125,
+      "pending": 0.1875,
+      "r1two": 0.75,
+      "absMargin": 14.5,
+      "wins": 0.375,
+      "usage": {
+        "C026": {
+          "picked": 1,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C040": {
+          "picked": 5,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C102": {
+          "picked": 3,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C129": {
+          "picked": 2,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C134": {
+          "picked": 2,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C147": {
+          "picked": 3,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C149": {
+          "picked": 3,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C191": {
+          "picked": 4,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        }
+      }
+    },
+    {
+      "profile": "REPLACE15",
+      "mode": 7,
+      "pair": "priority/growth",
+      "n": 16,
+      "avg": 59.75,
+      "min": 40,
+      "max": 88,
+      "p80": 2,
+      "p100": 0,
+      "patron": 3.6875,
+      "ace": 3.3125,
+      "spentP": 0.375,
+      "spentA": 0.21875,
+      "spendSeats": 15,
+      "joined": 11.34375,
+      "pending": 0.0625,
+      "r1two": 0.84375,
+      "absMargin": 12.25,
+      "wins": 0.625,
+      "usage": {
+        "C026": {
+          "picked": 2,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C040": {
+          "picked": 10,
+          "kept": 7,
+          "joined": 7,
+          "spent": 7
+        },
+        "C102": {
+          "picked": 6,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C129": {
+          "picked": 4,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C134": {
+          "picked": 4,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C147": {
+          "picked": 6,
+          "kept": 4,
+          "joined": 3,
+          "spent": 3
+        },
+        "C149": {
+          "picked": 6,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C191": {
+          "picked": 8,
+          "kept": 7,
+          "joined": 7,
+          "spent": 7
+        }
+      }
+    },
+    {
+      "profile": "REPLACE15",
+      "mode": 10,
+      "pair": "priority/priority",
+      "n": 8,
+      "avg": 78.625,
+      "min": 60,
+      "max": 113,
+      "p80": 6,
+      "p100": 1,
+      "patron": 4.1875,
+      "ace": 3.125,
+      "spentP": 0.25,
+      "spentA": 0.125,
+      "spendSeats": 5,
+      "joined": 12.25,
+      "pending": 0,
+      "r1two": 0.9375,
+      "absMargin": 15.5,
+      "wins": 0.375,
+      "usage": {
+        "C026": {
+          "picked": 1,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C040": {
+          "picked": 6,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C102": {
+          "picked": 5,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C129": {
+          "picked": 1,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C134": {
+          "picked": 1,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C147": {
+          "picked": 2,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C149": {
+          "picked": 3,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C191": {
+          "picked": 2,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        }
+      }
+    },
+    {
+      "profile": "REPLACE15",
+      "mode": 10,
+      "pair": "priority/growth",
+      "n": 16,
+      "avg": 75.90625,
+      "min": 47,
+      "max": 98,
+      "p80": 13,
+      "p100": 0,
+      "patron": 4.28125,
+      "ace": 3.6875,
+      "spentP": 0.25,
+      "spentA": 0.15625,
+      "spendSeats": 13,
+      "joined": 12.71875,
+      "pending": 0.03125,
+      "r1two": 0.96875,
+      "absMargin": 14.4375,
+      "wins": 0.75,
+      "usage": {
+        "C026": {
+          "picked": 0,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C040": {
+          "picked": 11,
+          "kept": 4,
+          "joined": 4,
+          "spent": 4
+        },
+        "C102": {
+          "picked": 7,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C129": {
+          "picked": 3,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C134": {
+          "picked": 5,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C147": {
+          "picked": 6,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C149": {
+          "picked": 4,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C191": {
+          "picked": 6,
+          "kept": 4,
+          "joined": 4,
+          "spent": 4
+        }
+      }
+    },
+    {
+      "profile": "REPLACE12",
+      "mode": 7,
+      "pair": "priority/priority",
+      "n": 8,
+      "avg": 62.5,
+      "min": 44,
+      "max": 84,
+      "p80": 1,
+      "p100": 0,
+      "patron": 3.5,
+      "ace": 3.125,
+      "spentP": 0.25,
+      "spentA": 0.125,
+      "spendSeats": 6,
+      "joined": 11.3125,
+      "pending": 0.1875,
+      "r1two": 0.75,
+      "absMargin": 14.5,
+      "wins": 0.375,
+      "usage": {
+        "C026": {
+          "picked": 1,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C040": {
+          "picked": 5,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C102": {
+          "picked": 3,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C129": {
+          "picked": 2,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C134": {
+          "picked": 2,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C147": {
+          "picked": 3,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C149": {
+          "picked": 3,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C191": {
+          "picked": 4,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        }
+      }
+    },
+    {
+      "profile": "REPLACE12",
+      "mode": 7,
+      "pair": "priority/growth",
+      "n": 16,
+      "avg": 58.25,
+      "min": 37,
+      "max": 83,
+      "p80": 1,
+      "p100": 0,
+      "patron": 3.40625,
+      "ace": 2.6875,
+      "spentP": 0.375,
+      "spentA": 0.21875,
+      "spendSeats": 15,
+      "joined": 11.3125,
+      "pending": 0.0625,
+      "r1two": 0.84375,
+      "absMargin": 10.875,
+      "wins": 0.6875,
+      "usage": {
+        "C026": {
+          "picked": 2,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C040": {
+          "picked": 10,
+          "kept": 7,
+          "joined": 7,
+          "spent": 7
+        },
+        "C102": {
+          "picked": 6,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C129": {
+          "picked": 4,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C134": {
+          "picked": 4,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C147": {
+          "picked": 6,
+          "kept": 4,
+          "joined": 3,
+          "spent": 3
+        },
+        "C149": {
+          "picked": 6,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C191": {
+          "picked": 8,
+          "kept": 7,
+          "joined": 7,
+          "spent": 7
+        }
+      }
+    },
+    {
+      "profile": "REPLACE12",
+      "mode": 10,
+      "pair": "priority/priority",
+      "n": 8,
+      "avg": 77.6875,
+      "min": 59,
+      "max": 112,
+      "p80": 6,
+      "p100": 1,
+      "patron": 3.75,
+      "ace": 2.5625,
+      "spentP": 0.3125,
+      "spentA": 0.125,
+      "spendSeats": 5,
+      "joined": 12.1875,
+      "pending": 0,
+      "r1two": 0.9375,
+      "absMargin": 14.875,
+      "wins": 0.375,
+      "usage": {
+        "C026": {
+          "picked": 1,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C040": {
+          "picked": 6,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C102": {
+          "picked": 5,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C129": {
+          "picked": 1,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C134": {
+          "picked": 1,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C147": {
+          "picked": 3,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C149": {
+          "picked": 3,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C191": {
+          "picked": 2,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        }
+      }
+    },
+    {
+      "profile": "REPLACE12",
+      "mode": 10,
+      "pair": "priority/growth",
+      "n": 16,
+      "avg": 74.5,
+      "min": 47,
+      "max": 98,
+      "p80": 13,
+      "p100": 0,
+      "patron": 3.90625,
+      "ace": 3.1875,
+      "spentP": 0.28125,
+      "spentA": 0.15625,
+      "spendSeats": 13,
+      "joined": 12.8125,
+      "pending": 0.0625,
+      "r1two": 0.96875,
+      "absMargin": 14.625,
+      "wins": 0.75,
+      "usage": {
+        "C026": {
+          "picked": 1,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C040": {
+          "picked": 10,
+          "kept": 4,
+          "joined": 4,
+          "spent": 4
+        },
+        "C102": {
+          "picked": 7,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C129": {
+          "picked": 3,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C134": {
+          "picked": 5,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C147": {
+          "picked": 7,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C149": {
+          "picked": 4,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C191": {
+          "picked": 6,
+          "kept": 4,
+          "joined": 4,
+          "spent": 4
+        }
+      }
+    },
+    {
+      "profile": "MIX15",
+      "mode": 7,
+      "pair": "priority/priority",
+      "n": 8,
+      "avg": 64.25,
+      "min": 44,
+      "max": 84,
+      "p80": 2,
+      "p100": 0,
+      "patron": 4.1875,
+      "ace": 3.375,
+      "spentP": 0.25,
+      "spentA": 0.375,
+      "spendSeats": 6,
+      "joined": 12,
+      "pending": 0.0625,
+      "r1two": 0.75,
+      "absMargin": 15,
+      "wins": 0.375,
+      "usage": {
+        "C026": {
+          "picked": 1,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C040": {
+          "picked": 5,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C102": {
+          "picked": 3,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C129": {
+          "picked": 2,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C134": {
+          "picked": 2,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C147": {
+          "picked": 3,
+          "kept": 1,
+          "joined": 1,
+          "spent": 2
+        },
+        "C149": {
+          "picked": 3,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C191": {
+          "picked": 4,
+          "kept": 3,
+          "joined": 3,
+          "spent": 6
+        }
+      }
+    },
+    {
+      "profile": "MIX15",
+      "mode": 7,
+      "pair": "priority/growth",
+      "n": 16,
+      "avg": 61.28125,
+      "min": 40,
+      "max": 90,
+      "p80": 3,
+      "p100": 0,
+      "patron": 3.65625,
+      "ace": 3.28125,
+      "spentP": 0.46875,
+      "spentA": 0.3125,
+      "spendSeats": 13,
+      "joined": 11.46875,
+      "pending": 0.09375,
+      "r1two": 0.84375,
+      "absMargin": 13.5625,
+      "wins": 0.5,
+      "usage": {
+        "C026": {
+          "picked": 2,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C040": {
+          "picked": 10,
+          "kept": 6,
+          "joined": 6,
+          "spent": 6
+        },
+        "C102": {
+          "picked": 6,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C129": {
+          "picked": 4,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C134": {
+          "picked": 4,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C147": {
+          "picked": 6,
+          "kept": 3,
+          "joined": 3,
+          "spent": 6
+        },
+        "C149": {
+          "picked": 6,
+          "kept": 1,
+          "joined": 1,
+          "spent": 2
+        },
+        "C191": {
+          "picked": 8,
+          "kept": 6,
+          "joined": 5,
+          "spent": 10
+        }
+      }
+    },
+    {
+      "profile": "MIX15",
+      "mode": 10,
+      "pair": "priority/priority",
+      "n": 8,
+      "avg": 77.5,
+      "min": 60,
+      "max": 98,
+      "p80": 6,
+      "p100": 0,
+      "patron": 4.0625,
+      "ace": 2.9375,
+      "spentP": 0.1875,
+      "spentA": 0.25,
+      "spendSeats": 4,
+      "joined": 12.1875,
+      "pending": 0,
+      "r1two": 0.9375,
+      "absMargin": 11.5,
+      "wins": 0.375,
+      "usage": {
+        "C026": {
+          "picked": 1,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C040": {
+          "picked": 4,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C102": {
+          "picked": 5,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C129": {
+          "picked": 1,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C134": {
+          "picked": 1,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C147": {
+          "picked": 1,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C149": {
+          "picked": 1,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C191": {
+          "picked": 3,
+          "kept": 2,
+          "joined": 2,
+          "spent": 4
+        }
+      }
+    },
+    {
+      "profile": "MIX15",
+      "mode": 10,
+      "pair": "priority/growth",
+      "n": 16,
+      "avg": 76.21875,
+      "min": 54,
+      "max": 112,
+      "p80": 12,
+      "p100": 1,
+      "patron": 4,
+      "ace": 3.5625,
+      "spentP": 0.4375,
+      "spentA": 0.3125,
+      "spendSeats": 12,
+      "joined": 12.90625,
+      "pending": 0.0625,
+      "r1two": 0.96875,
+      "absMargin": 16.0625,
+      "wins": 0.75,
+      "usage": {
+        "C026": {
+          "picked": 0,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C040": {
+          "picked": 11,
+          "kept": 5,
+          "joined": 5,
+          "spent": 5
+        },
+        "C102": {
+          "picked": 6,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C129": {
+          "picked": 3,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C134": {
+          "picked": 5,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C147": {
+          "picked": 5,
+          "kept": 3,
+          "joined": 3,
+          "spent": 6
+        },
+        "C149": {
+          "picked": 4,
+          "kept": 1,
+          "joined": 1,
+          "spent": 2
+        },
+        "C191": {
+          "picked": 6,
+          "kept": 5,
+          "joined": 5,
+          "spent": 10
+        }
+      }
+    },
+    {
+      "profile": "MIX12",
+      "mode": 7,
+      "pair": "priority/priority",
+      "n": 8,
+      "avg": 62.75,
+      "min": 44,
+      "max": 84,
+      "p80": 1,
+      "p100": 0,
+      "patron": 3.5625,
+      "ace": 2.75,
+      "spentP": 0.25,
+      "spentA": 0.375,
+      "spendSeats": 6,
+      "joined": 12,
+      "pending": 0.0625,
+      "r1two": 0.75,
+      "absMargin": 15.5,
+      "wins": 0.4375,
+      "usage": {
+        "C026": {
+          "picked": 1,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C040": {
+          "picked": 5,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C102": {
+          "picked": 3,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C129": {
+          "picked": 2,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C134": {
+          "picked": 2,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C147": {
+          "picked": 3,
+          "kept": 1,
+          "joined": 1,
+          "spent": 2
+        },
+        "C149": {
+          "picked": 3,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C191": {
+          "picked": 4,
+          "kept": 3,
+          "joined": 3,
+          "spent": 6
+        }
+      }
+    },
+    {
+      "profile": "MIX12",
+      "mode": 7,
+      "pair": "priority/growth",
+      "n": 16,
+      "avg": 58.875,
+      "min": 40,
+      "max": 77,
+      "p80": 0,
+      "p100": 0,
+      "patron": 3.21875,
+      "ace": 2.75,
+      "spentP": 0.46875,
+      "spentA": 0.25,
+      "spendSeats": 14,
+      "joined": 11.4375,
+      "pending": 0.09375,
+      "r1two": 0.84375,
+      "absMargin": 9.75,
+      "wins": 0.6875,
+      "usage": {
+        "C026": {
+          "picked": 2,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C040": {
+          "picked": 10,
+          "kept": 6,
+          "joined": 6,
+          "spent": 6
+        },
+        "C102": {
+          "picked": 6,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C129": {
+          "picked": 4,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C134": {
+          "picked": 4,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C147": {
+          "picked": 6,
+          "kept": 3,
+          "joined": 3,
+          "spent": 6
+        },
+        "C149": {
+          "picked": 6,
+          "kept": 1,
+          "joined": 1,
+          "spent": 2
+        },
+        "C191": {
+          "picked": 8,
+          "kept": 5,
+          "joined": 4,
+          "spent": 8
+        }
+      }
+    },
+    {
+      "profile": "MIX12",
+      "mode": 10,
+      "pair": "priority/priority",
+      "n": 8,
+      "avg": 76,
+      "min": 59,
+      "max": 98,
+      "p80": 6,
+      "p100": 0,
+      "patron": 3.5625,
+      "ace": 2.5,
+      "spentP": 0.3125,
+      "spentA": 0.25,
+      "spendSeats": 4,
+      "joined": 12.1875,
+      "pending": 0,
+      "r1two": 0.9375,
+      "absMargin": 9.5,
+      "wins": 0.375,
+      "usage": {
+        "C026": {
+          "picked": 1,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C040": {
+          "picked": 4,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C102": {
+          "picked": 5,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C129": {
+          "picked": 1,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C134": {
+          "picked": 1,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C147": {
+          "picked": 2,
+          "kept": 1,
+          "joined": 1,
+          "spent": 2
+        },
+        "C149": {
+          "picked": 1,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C191": {
+          "picked": 3,
+          "kept": 2,
+          "joined": 2,
+          "spent": 4
+        }
+      }
+    },
+    {
+      "profile": "MIX12",
+      "mode": 10,
+      "pair": "priority/growth",
+      "n": 16,
+      "avg": 74.40625,
+      "min": 53,
+      "max": 98,
+      "p80": 11,
+      "p100": 0,
+      "patron": 3.53125,
+      "ace": 3.0625,
+      "spentP": 0.5,
+      "spentA": 0.3125,
+      "spendSeats": 12,
+      "joined": 12.90625,
+      "pending": 0.125,
+      "r1two": 0.96875,
+      "absMargin": 12.4375,
+      "wins": 0.6875,
+      "usage": {
+        "C026": {
+          "picked": 1,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C040": {
+          "picked": 12,
+          "kept": 5,
+          "joined": 5,
+          "spent": 5
+        },
+        "C102": {
+          "picked": 6,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C129": {
+          "picked": 3,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C134": {
+          "picked": 5,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C147": {
+          "picked": 6,
+          "kept": 4,
+          "joined": 4,
+          "spent": 8
+        },
+        "C149": {
+          "picked": 4,
+          "kept": 1,
+          "joined": 1,
+          "spent": 2
+        },
+        "C191": {
+          "picked": 6,
+          "kept": 5,
+          "joined": 5,
+          "spent": 10
+        }
+      }
+    }
+  ]
+}
