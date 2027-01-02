@@ -1,0 +1,1252 @@
+{
+  "status": "draft_R4_leader_performance_not_runtime",
+  "base_commit": "0ac2c7fbf59438a600a35e805ee2c1290e725552",
+  "source_blobs": {
+    "leaders": "2b7786bd05919743befecfbc14e2703459ad7298",
+    "W4ABC": "1f2acbbab3d1e56a6065f74cf00f57c706bd6c64",
+    "W6": "f235faa13bfdcb9a32c36688f8b4ac28626c9374",
+    "rules": "5cefd793fb7dc84c3dc3ed7fcdd5ed215679e536"
+  },
+  "base": "W4ABC/W2S3 BCD fixed ordinary card candidates, W5/W6 not applied",
+  "leaders": [
+    {
+      "id": "L01",
+      "name": "千景",
+      "organization_candidate": "産業工房連盟",
+      "species_candidate": "狐系獣人",
+      "role": "白・人数拡大",
+      "reason": "工房と生活基盤を支え、白の仲間を増やす。",
+      "side_b": {
+        "production": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 0,
+          "REL": 0
+        },
+        "score": null,
+        "active": null
+      },
+      "side_a": {
+        "production": {
+          "MAT": 3,
+          "MANA": 1,
+          "KNOW": 0,
+          "REN": 0,
+          "REL": 0
+        },
+        "score": {
+          "kind": "attribute_score",
+          "attribute": "献身",
+          "per": 1,
+          "cap": 8
+        },
+        "active": null
+      },
+      "optional_active_test": {
+        "kind": "extra_recycle_cube_once_per_game",
+        "timing": "during_own_planning_recycle",
+        "amount": 1,
+        "color": "same_as_selected_card_recycle",
+        "uses": 1
+      }
+    },
+    {
+      "id": "L02",
+      "name": "グラナ",
+      "organization_candidate": "先端重工財団",
+      "species_candidate": "竜人",
+      "role": "黒・大型生産",
+      "reason": "大型設備の開発。印刷された固定供給の合計3以上の通常人物を評価。",
+      "side_b": {
+        "production": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 0,
+          "REL": 0
+        },
+        "score": null,
+        "active": null
+      },
+      "side_a": {
+        "production": {
+          "MAT": 2,
+          "MANA": 2,
+          "KNOW": 0,
+          "REN": 0,
+          "REL": 0
+        },
+        "score": {
+          "kind": "fixed_production_threshold_score",
+          "minimum": 3,
+          "per": 2,
+          "cap": 8
+        },
+        "active": null
+      },
+      "optional_active_test": {
+        "kind": "extra_recycle_cube_once_per_game",
+        "timing": "during_own_planning_recycle",
+        "amount": 1,
+        "color": "same_as_selected_card_recycle",
+        "uses": 1
+      }
+    },
+    {
+      "id": "L03",
+      "name": "アデル",
+      "organization_candidate": "魔導技術機構",
+      "species_candidate": "悪魔",
+      "role": "黒・技術連鎖",
+      "reason": "魔導装置の普及を支える技師・職人を集める。",
+      "side_b": {
+        "production": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 0,
+          "REL": 0
+        },
+        "score": null,
+        "active": null
+      },
+      "side_a": {
+        "production": {
+          "MAT": 1,
+          "MANA": 2,
+          "KNOW": 1,
+          "REN": 0,
+          "REL": 0
+        },
+        "score": {
+          "kind": "attribute_score",
+          "attribute": "技巧",
+          "per": 1,
+          "cap": 8
+        },
+        "active": null
+      },
+      "optional_active_test": {
+        "kind": "extra_recycle_cube_once_per_game",
+        "timing": "during_own_planning_recycle",
+        "amount": 1,
+        "color": "same_as_selected_card_recycle",
+        "uses": 1
+      }
+    },
+    {
+      "id": "L04",
+      "name": "セレス",
+      "organization_candidate": "星晶魔術協会",
+      "species_candidate": "精霊系",
+      "role": "青・伝承収集",
+      "reason": "希少な青を早期供給。青の人数を評価。総生産3の比較。",
+      "side_b": {
+        "production": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 0,
+          "REL": 0
+        },
+        "score": null,
+        "active": null
+      },
+      "side_a": {
+        "production": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 0,
+          "REN": 0,
+          "REL": 1
+        },
+        "score": {
+          "kind": "attribute_score",
+          "attribute": "神秘",
+          "per": 2,
+          "cap": 8
+        },
+        "active": null
+      },
+      "optional_active_test": {
+        "kind": "extra_recycle_cube_once_per_game",
+        "timing": "during_own_planning_recycle",
+        "amount": 1,
+        "color": "same_as_selected_card_recycle",
+        "uses": 1
+      }
+    },
+    {
+      "id": "L05",
+      "name": "エルヴィナ",
+      "organization_candidate": "中央学術院",
+      "species_candidate": "エルフ",
+      "role": "緑・研究特化",
+      "reason": "専門家と研究成果を育てる。",
+      "side_b": {
+        "production": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 0,
+          "REL": 0
+        },
+        "score": null,
+        "active": null
+      },
+      "side_a": {
+        "production": {
+          "MAT": 2,
+          "MANA": 0,
+          "KNOW": 2,
+          "REN": 0,
+          "REL": 0
+        },
+        "score": {
+          "kind": "attribute_score",
+          "attribute": "英知",
+          "per": 1,
+          "cap": 8
+        },
+        "active": null
+      },
+      "optional_active_test": {
+        "kind": "extra_recycle_cube_once_per_game",
+        "timing": "during_own_planning_recycle",
+        "amount": 1,
+        "color": "same_as_selected_card_recycle",
+        "uses": 1
+      }
+    },
+    {
+      "id": "L06",
+      "name": "リュミエ",
+      "organization_candidate": "文明探究機関",
+      "species_candidate": "人工生命体",
+      "role": "緑黄・知識交流",
+      "reason": "研究と文化・事業の協力を評価。",
+      "side_b": {
+        "production": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 0,
+          "REL": 0
+        },
+        "score": null,
+        "active": null
+      },
+      "side_a": {
+        "production": {
+          "MAT": 1,
+          "MANA": 0,
+          "KNOW": 2,
+          "REN": 1,
+          "REL": 0
+        },
+        "score": {
+          "kind": "complete_attribute_set_score",
+          "attributes": [
+            "英知",
+            "社交"
+          ],
+          "per": 3,
+          "cap": 9
+        },
+        "active": null
+      },
+      "optional_active_test": {
+        "kind": "extra_recycle_cube_once_per_game",
+        "timing": "during_own_planning_recycle",
+        "amount": 1,
+        "color": "same_as_selected_card_recycle",
+        "uses": 1
+      }
+    },
+    {
+      "id": "L07",
+      "name": "香澄",
+      "organization_candidate": "環都商業連合",
+      "species_candidate": "人間",
+      "role": "黄・事業拡大",
+      "reason": "市場・商店と交流の輪を広げる。",
+      "side_b": {
+        "production": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 0,
+          "REL": 0
+        },
+        "score": null,
+        "active": null
+      },
+      "side_a": {
+        "production": {
+          "MAT": 2,
+          "MANA": 0,
+          "KNOW": 0,
+          "REN": 2,
+          "REL": 0
+        },
+        "score": {
+          "kind": "attribute_score",
+          "attribute": "社交",
+          "per": 1,
+          "cap": 8
+        },
+        "active": null
+      },
+      "optional_active_test": {
+        "kind": "extra_recycle_cube_once_per_game",
+        "timing": "during_own_planning_recycle",
+        "amount": 1,
+        "color": "same_as_selected_card_recycle",
+        "uses": 1
+      }
+    },
+    {
+      "id": "L08",
+      "name": "ヴィオラ",
+      "organization_candidate": "国際交易財団",
+      "species_candidate": "吸血鬼",
+      "role": "黄青・異文化交易",
+      "reason": "伝承文化との交易を評価。",
+      "side_b": {
+        "production": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 0,
+          "REL": 0
+        },
+        "score": null,
+        "active": null
+      },
+      "side_a": {
+        "production": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 0,
+          "REN": 1,
+          "REL": 1
+        },
+        "score": {
+          "kind": "complete_attribute_set_score",
+          "attributes": [
+            "社交",
+            "神秘"
+          ],
+          "per": 3,
+          "cap": 9
+        },
+        "active": null
+      },
+      "optional_active_test": {
+        "kind": "extra_recycle_cube_once_per_game",
+        "timing": "during_own_planning_recycle",
+        "amount": 1,
+        "color": "same_as_selected_card_recycle",
+        "uses": 1
+      }
+    },
+    {
+      "id": "L09",
+      "name": "エステラ",
+      "organization_candidate": "都市文化協会",
+      "species_candidate": "天使",
+      "role": "青・文化成果",
+      "reason": "青の固定6点以上の公開・文化成果を評価。",
+      "side_b": {
+        "production": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 0,
+          "REL": 0
+        },
+        "score": null,
+        "active": null
+      },
+      "side_a": {
+        "production": {
+          "MAT": 1,
+          "MANA": 0,
+          "KNOW": 1,
+          "REN": 1,
+          "REL": 1
+        },
+        "score": {
+          "kind": "attribute_fixed_vp_threshold_score",
+          "attribute": "神秘",
+          "minimum_fixed_vp": 6,
+          "per": 2,
+          "cap": 8
+        },
+        "active": null
+      },
+      "optional_active_test": {
+        "kind": "extra_recycle_cube_once_per_game",
+        "timing": "during_own_planning_recycle",
+        "amount": 1,
+        "color": "same_as_selected_card_recycle",
+        "uses": 1
+      }
+    },
+    {
+      "id": "L10",
+      "name": "凛花",
+      "organization_candidate": "共創交流機構",
+      "species_candidate": "人間",
+      "role": "五色・多様性",
+      "reason": "各分野を結ぶ共同事業を評価。初期生産は共通面と同じ。",
+      "side_b": {
+        "production": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 0,
+          "REL": 0
+        },
+        "score": null,
+        "active": null
+      },
+      "side_a": {
+        "production": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 0,
+          "REL": 0
+        },
+        "score": {
+          "kind": "complete_attribute_set_score",
+          "attributes": [
+            "献身",
+            "技巧",
+            "英知",
+            "社交",
+            "神秘"
+          ],
+          "per": 5,
+          "cap": 10
+        },
+        "active": null
+      },
+      "optional_active_test": {
+        "kind": "extra_recycle_cube_once_per_game",
+        "timing": "during_own_planning_recycle",
+        "amount": 1,
+        "color": "same_as_selected_card_recycle",
+        "uses": 1
+      }
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "L04",
+      "label": "青を含む4個",
+      "production": {
+        "MAT": 2,
+        "MANA": 1,
+        "KNOW": 0,
+        "REN": 0,
+        "REL": 1
+      },
+      "score_unchanged": true
+    },
+    {
+      "id": "L03",
+      "label": "白なし・黒2青1",
+      "production": {
+        "MAT": 0,
+        "MANA": 2,
+        "KNOW": 0,
+        "REN": 0,
+        "REL": 1
+      },
+      "score_unchanged": true
+    },
+    {
+      "id": "L01",
+      "label": "白3のみ",
+      "production": {
+        "MAT": 3,
+        "MANA": 0,
+        "KNOW": 0,
+        "REN": 0,
+        "REL": 0
+      },
+      "score_unchanged": true
+    }
+  ],
+  "variants": {
+    "R40": {
+      "production": "common",
+      "score": "none",
+      "active": "none"
+    },
+    "R4P": {
+      "production": "individual",
+      "score": "none",
+      "active": "none"
+    },
+    "R4S": {
+      "production": "common",
+      "score": "individual",
+      "active": "none"
+    },
+    "R4PS": {
+      "production": "individual",
+      "score": "individual",
+      "active": "none"
+    },
+    "R4A": {
+      "production": "common",
+      "score": "none",
+      "active": "common_once"
+    },
+    "R4PSA": {
+      "production": "individual",
+      "score": "individual",
+      "active": "common_once"
+    }
+  },
+  "static_checks": {
+    "normal_cards": 200,
+    "leader_ids": 10,
+    "common_production": {
+      "MAT": 2,
+      "MANA": 1,
+      "KNOW": 1,
+      "REN": 0,
+      "REL": 0
+    },
+    "common_direct": {
+      "total": 72,
+      "producers": 72,
+      "by_attribute": {
+        "神秘": 9,
+        "技巧": 20,
+        "献身": 18,
+        "社交": 11,
+        "英知": 14
+      },
+      "ids": [
+        "C001",
+        "C002",
+        "C003",
+        "C004",
+        "C005",
+        "C006",
+        "C007",
+        "C008",
+        "C009",
+        "C010",
+        "C011",
+        "C012",
+        "C013",
+        "C014",
+        "C015",
+        "C016",
+        "C017",
+        "C019",
+        "C020",
+        "C021",
+        "C023",
+        "C024",
+        "C061",
+        "C062",
+        "C063",
+        "C064",
+        "C065",
+        "C067",
+        "C068",
+        "C069",
+        "C071",
+        "C072",
+        "C073",
+        "C075",
+        "C077",
+        "C078",
+        "C079",
+        "C080",
+        "C081",
+        "C082",
+        "C083",
+        "C084",
+        "C085",
+        "C086",
+        "C087",
+        "C088",
+        "C089",
+        "C090",
+        "C091",
+        "C092",
+        "C093",
+        "C094",
+        "C095",
+        "C096",
+        "C151",
+        "C152",
+        "C153",
+        "C154",
+        "C156",
+        "C157",
+        "C158",
+        "C159",
+        "C160",
+        "C161",
+        "C162",
+        "C163",
+        "C164",
+        "C165",
+        "C166",
+        "C167",
+        "C168",
+        "C170"
+      ],
+      "opening_hand_7_at_least_one_direct_producer": 0.9586120443671057,
+      "table_14_at_least_one_direct_producer": 0.9985259762354874
+    },
+    "individual": {
+      "L01": {
+        "total_production": 4,
+        "direct": {
+          "total": 26,
+          "producers": 26,
+          "by_attribute": {
+            "献身": 13,
+            "技巧": 12,
+            "神秘": 1
+          },
+          "ids": [
+            "C005",
+            "C006",
+            "C011",
+            "C020",
+            "C023",
+            "C068",
+            "C072",
+            "C075",
+            "C080",
+            "C081",
+            "C082",
+            "C086",
+            "C088",
+            "C091",
+            "C093",
+            "C095",
+            "C096",
+            "C152",
+            "C157",
+            "C160",
+            "C161",
+            "C163",
+            "C164",
+            "C167",
+            "C168",
+            "C170"
+          ],
+          "opening_hand_7_at_least_one_direct_producer": 0.6287573062366596,
+          "table_14_at_least_one_direct_producer": 0.8674950825639884
+        },
+        "eligible_score_pool": 47
+      },
+      "L02": {
+        "total_production": 4,
+        "direct": {
+          "total": 27,
+          "producers": 27,
+          "by_attribute": {
+            "献身": 14,
+            "技巧": 12,
+            "神秘": 1
+          },
+          "ids": [
+            "C005",
+            "C006",
+            "C011",
+            "C020",
+            "C023",
+            "C068",
+            "C072",
+            "C074",
+            "C075",
+            "C080",
+            "C081",
+            "C082",
+            "C086",
+            "C088",
+            "C091",
+            "C093",
+            "C095",
+            "C096",
+            "C152",
+            "C157",
+            "C160",
+            "C161",
+            "C163",
+            "C164",
+            "C167",
+            "C168",
+            "C170"
+          ],
+          "opening_hand_7_at_least_one_direct_producer": 0.6436923571351849,
+          "table_14_at_least_one_direct_producer": 0.8781563977599894
+        },
+        "eligible_score_pool": 38
+      },
+      "L03": {
+        "total_production": 4,
+        "direct": {
+          "total": 50,
+          "producers": 50,
+          "by_attribute": {
+            "神秘": 8,
+            "技巧": 13,
+            "献身": 8,
+            "社交": 10,
+            "英知": 11
+          },
+          "ids": [
+            "C002",
+            "C003",
+            "C004",
+            "C006",
+            "C008",
+            "C009",
+            "C010",
+            "C012",
+            "C013",
+            "C014",
+            "C015",
+            "C016",
+            "C017",
+            "C018",
+            "C019",
+            "C020",
+            "C021",
+            "C023",
+            "C061",
+            "C063",
+            "C064",
+            "C065",
+            "C067",
+            "C068",
+            "C069",
+            "C073",
+            "C074",
+            "C076",
+            "C077",
+            "C078",
+            "C079",
+            "C080",
+            "C082",
+            "C083",
+            "C084",
+            "C085",
+            "C086",
+            "C089",
+            "C090",
+            "C092",
+            "C094",
+            "C151",
+            "C153",
+            "C154",
+            "C156",
+            "C158",
+            "C159",
+            "C162",
+            "C166",
+            "C170"
+          ],
+          "opening_hand_7_at_least_one_direct_producer": 0.8712245647066278,
+          "table_14_at_least_one_direct_producer": 0.9848185852670388
+        },
+        "eligible_score_pool": 47
+      },
+      "L04": {
+        "total_production": 3,
+        "direct": {
+          "total": 8,
+          "producers": 8,
+          "by_attribute": {
+            "献身": 2,
+            "技巧": 5,
+            "神秘": 1
+          },
+          "ids": [
+            "C006",
+            "C020",
+            "C023",
+            "C068",
+            "C080",
+            "C082",
+            "C086",
+            "C170"
+          ],
+          "opening_hand_7_at_least_one_direct_producer": 0.251907156863852,
+          "table_14_at_least_one_direct_producer": 0.44643977886801645
+        },
+        "eligible_score_pool": 28
+      },
+      "L05": {
+        "total_production": 4,
+        "direct": {
+          "total": 53,
+          "producers": 53,
+          "by_attribute": {
+            "神秘": 5,
+            "技巧": 13,
+            "献身": 17,
+            "社交": 10,
+            "英知": 8
+          },
+          "ids": [
+            "C001",
+            "C003",
+            "C004",
+            "C005",
+            "C010",
+            "C011",
+            "C012",
+            "C014",
+            "C016",
+            "C019",
+            "C021",
+            "C024",
+            "C062",
+            "C063",
+            "C064",
+            "C065",
+            "C066",
+            "C069",
+            "C070",
+            "C071",
+            "C072",
+            "C073",
+            "C075",
+            "C077",
+            "C079",
+            "C081",
+            "C084",
+            "C085",
+            "C087",
+            "C088",
+            "C089",
+            "C091",
+            "C092",
+            "C093",
+            "C094",
+            "C095",
+            "C096",
+            "C151",
+            "C152",
+            "C153",
+            "C154",
+            "C156",
+            "C157",
+            "C158",
+            "C159",
+            "C160",
+            "C161",
+            "C163",
+            "C164",
+            "C165",
+            "C166",
+            "C167",
+            "C168"
+          ],
+          "opening_hand_7_at_least_one_direct_producer": 0.8885353188044992,
+          "table_14_at_least_one_direct_producer": 0.9887085302065963
+        },
+        "eligible_score_pool": 40
+      },
+      "L06": {
+        "total_production": 4,
+        "direct": {
+          "total": 29,
+          "producers": 29,
+          "by_attribute": {
+            "技巧": 6,
+            "献身": 5,
+            "社交": 9,
+            "英知": 5,
+            "神秘": 4
+          },
+          "ids": [
+            "C003",
+            "C004",
+            "C010",
+            "C012",
+            "C014",
+            "C016",
+            "C019",
+            "C021",
+            "C063",
+            "C064",
+            "C065",
+            "C066",
+            "C069",
+            "C070",
+            "C073",
+            "C077",
+            "C079",
+            "C084",
+            "C085",
+            "C089",
+            "C092",
+            "C094",
+            "C151",
+            "C153",
+            "C154",
+            "C156",
+            "C158",
+            "C159",
+            "C166"
+          ],
+          "opening_hand_7_at_least_one_direct_producer": 0.6720235805193142,
+          "table_14_at_least_one_direct_producer": 0.8971315037144258
+        },
+        "eligible_score_pool": {
+          "英知": 40,
+          "社交": 38
+        }
+      },
+      "L07": {
+        "total_production": 4,
+        "direct": {
+          "total": 19,
+          "producers": 18,
+          "by_attribute": {
+            "献身": 11,
+            "技巧": 7
+          },
+          "ids": [
+            "C005",
+            "C011",
+            "C072",
+            "C075",
+            "C081",
+            "C088",
+            "C091",
+            "C093",
+            "C095",
+            "C096",
+            "C152",
+            "C157",
+            "C160",
+            "C161",
+            "C163",
+            "C164",
+            "C167",
+            "C168"
+          ],
+          "opening_hand_7_at_least_one_direct_producer": 0.48870148158614146,
+          "table_14_at_least_one_direct_producer": 0.7452809937161998
+        },
+        "eligible_score_pool": 38
+      },
+      "L08": {
+        "total_production": 4,
+        "direct": {
+          "total": 8,
+          "producers": 8,
+          "by_attribute": {
+            "献身": 2,
+            "技巧": 5,
+            "神秘": 1
+          },
+          "ids": [
+            "C006",
+            "C020",
+            "C023",
+            "C068",
+            "C080",
+            "C082",
+            "C086",
+            "C170"
+          ],
+          "opening_hand_7_at_least_one_direct_producer": 0.251907156863852,
+          "table_14_at_least_one_direct_producer": 0.44643977886801645
+        },
+        "eligible_score_pool": {
+          "社交": 38,
+          "神秘": 28
+        }
+      },
+      "L09": {
+        "total_production": 4,
+        "direct": {
+          "total": 27,
+          "producers": 27,
+          "by_attribute": {
+            "技巧": 6,
+            "献身": 4,
+            "社交": 9,
+            "英知": 4,
+            "神秘": 4
+          },
+          "ids": [
+            "C003",
+            "C004",
+            "C010",
+            "C012",
+            "C014",
+            "C016",
+            "C019",
+            "C021",
+            "C063",
+            "C064",
+            "C065",
+            "C069",
+            "C073",
+            "C077",
+            "C079",
+            "C084",
+            "C085",
+            "C089",
+            "C092",
+            "C094",
+            "C151",
+            "C153",
+            "C154",
+            "C156",
+            "C158",
+            "C159",
+            "C166"
+          ],
+          "opening_hand_7_at_least_one_direct_producer": 0.6436923571351849,
+          "table_14_at_least_one_direct_producer": 0.8781563977599894
+        },
+        "eligible_score_pool": 12
+      },
+      "L10": {
+        "total_production": 4,
+        "direct": {
+          "total": 72,
+          "producers": 72,
+          "by_attribute": {
+            "神秘": 9,
+            "技巧": 20,
+            "献身": 18,
+            "社交": 11,
+            "英知": 14
+          },
+          "ids": [
+            "C001",
+            "C002",
+            "C003",
+            "C004",
+            "C005",
+            "C006",
+            "C007",
+            "C008",
+            "C009",
+            "C010",
+            "C011",
+            "C012",
+            "C013",
+            "C014",
+            "C015",
+            "C016",
+            "C017",
+            "C019",
+            "C020",
+            "C021",
+            "C023",
+            "C024",
+            "C061",
+            "C062",
+            "C063",
+            "C064",
+            "C065",
+            "C067",
+            "C068",
+            "C069",
+            "C071",
+            "C072",
+            "C073",
+            "C075",
+            "C077",
+            "C078",
+            "C079",
+            "C080",
+            "C081",
+            "C082",
+            "C083",
+            "C084",
+            "C085",
+            "C086",
+            "C087",
+            "C088",
+            "C089",
+            "C090",
+            "C091",
+            "C092",
+            "C093",
+            "C094",
+            "C095",
+            "C096",
+            "C151",
+            "C152",
+            "C153",
+            "C154",
+            "C156",
+            "C157",
+            "C158",
+            "C159",
+            "C160",
+            "C161",
+            "C162",
+            "C163",
+            "C164",
+            "C165",
+            "C166",
+            "C167",
+            "C168",
+            "C170"
+          ],
+          "opening_hand_7_at_least_one_direct_producer": 0.9586120443671057,
+          "table_14_at_least_one_direct_producer": 0.9985259762354874
+        },
+        "eligible_score_pool": {
+          "献身": 47,
+          "技巧": 47,
+          "英知": 40,
+          "社交": 38,
+          "神秘": 28
+        }
+      }
+    },
+    "alternatives": [
+      {
+        "id": "L04",
+        "label": "青を含む4個",
+        "production": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 0,
+          "REN": 0,
+          "REL": 1
+        },
+        "score_unchanged": true,
+        "direct": {
+          "total": 26,
+          "producers": 26,
+          "by_attribute": {
+            "献身": 13,
+            "技巧": 12,
+            "神秘": 1
+          },
+          "ids": [
+            "C005",
+            "C006",
+            "C011",
+            "C020",
+            "C023",
+            "C068",
+            "C072",
+            "C075",
+            "C080",
+            "C081",
+            "C082",
+            "C086",
+            "C088",
+            "C091",
+            "C093",
+            "C095",
+            "C096",
+            "C152",
+            "C157",
+            "C160",
+            "C161",
+            "C163",
+            "C164",
+            "C167",
+            "C168",
+            "C170"
+          ],
+          "opening_hand_7_at_least_one_direct_producer": 0.6287573062366596,
+          "table_14_at_least_one_direct_producer": 0.8674950825639884
+        }
+      },
+      {
+        "id": "L03",
+        "label": "白なし・黒2青1",
+        "production": {
+          "MAT": 0,
+          "MANA": 2,
+          "KNOW": 0,
+          "REN": 0,
+          "REL": 1
+        },
+        "score_unchanged": true,
+        "direct": {
+          "total": 1,
+          "producers": 1,
+          "by_attribute": {
+            "献身": 1
+          },
+          "ids": [
+            "C074"
+          ],
+          "opening_hand_7_at_least_one_direct_producer": 0.03500000000000003,
+          "table_14_at_least_one_direct_producer": 0.0700000000000004
+        }
+      },
+      {
+        "id": "L01",
+        "label": "白3のみ",
+        "production": {
+          "MAT": 3,
+          "MANA": 0,
+          "KNOW": 0,
+          "REN": 0,
+          "REL": 0
+        },
+        "score_unchanged": true,
+        "direct": {
+          "total": 18,
+          "producers": 18,
+          "by_attribute": {
+            "献身": 11,
+            "技巧": 7
+          },
+          "ids": [
+            "C005",
+            "C011",
+            "C072",
+            "C075",
+            "C081",
+            "C088",
+            "C091",
+            "C093",
+            "C095",
+            "C096",
+            "C152",
+            "C157",
+            "C160",
+            "C161",
+            "C163",
+            "C164",
+            "C167",
+            "C168"
+          ],
+          "opening_hand_7_at_least_one_direct_producer": 0.48870148158614146,
+          "table_14_at_least_one_direct_producer": 0.7452809937161998
+        }
+      }
+    ]
+  },
+  "semantics": {
+    "initial": "各自1人の初期ヒロインを別枠で選ぶ。200枚に混ぜず、開始時の資源0、毎R固定順に初期生産。自身や他プレイヤーのヒロインは人数・属性・得点参照から除く。初心者B面は全員共通。選択方式は試験では割当固定、製品版の選択方式は未確定。",
+    "score": "最終青生産後の自分の加入済み通常カードのみ。属性数/セット数は既存の数式を使用。固定供給閾値と固定点閾値は実際に採用したプロファイルの固定欄で判定、動的供給や倍率点を含めない。上限適用。初期ヒロインは通常カードの得点に加算しないが自分の固有得点は一度だけ加算。",
+    "active": "比較用の全員共通能力のみ。計画中に1枚の短期協力を処理する際、任意でそのカードの色キューブを通常1個に加え1個取得、ゲーム中1回。既存の配置・余剰・即時完成手順で処理。追加の手札消費なし、他プレイヤーに影響しない。使用済みマーカー1個、別タイミングや新フェイズなし。R4A/PSAのみ。固有アクティブ10種は今回は作らない。",
+    "direct": "初期生産ベクトル単独で費用の各色を満たすカードの数。短期協力・万能・他カードの生産・実際の完成順・ドラフト競合を考慮しない。初手7枚/卓14枚の確率は均等シャッフルの理論値、加入・勝率ではない。",
+    "runtime": "新効果を無視せず拒否。R4は独立した初期勢力プロファイルとして実装。通常カードや既存S000を上書きしない。"
+  },
+  "limitations": "総生産量が同じでも色の順序と希少性で強さが違う。L04と代替3個型、白なし、白3単色は特に初動検証。固有点は上限8〜10の仮案で等価を保証しない。L02/L09の閾値式は追加負担の候補、単純倍率への変更も比較。W5/W6併用は後試験。人物原本side_a=nullのまま。実装・対戦・正式採用なし。"
+}
