@@ -27,3 +27,7 @@
 
 ## CP-CHAR-008（人物魅力・嗜好比較候補）
 既存7魅力系統に独立した9第一印象方向を提案。代表20人の仮タグ、既存7サンプル、6比較（文章3・画像候補3）と未評価記録を追加。docs/CHARACTER_PREFERENCE_V01.md、data/character-preference-v01-proposal.json 参照。嗜好・個別人物・画風の正式承認や200人配分変更なし。次工程は主要組織の理念。
+
+
+## ATTR-001 / SYNC-001 共通属性追補
+[五属性共通仕様](ATTRIBUTE_SPEC.md) を優先する。白献身・黒技巧・緑英知・黄社交・青神秘。旧分類と旧分布は比較履歴。200人の試験対応は data/character_attribute_sync_v1.json を参照。正式な個別所属・名前・職業は未承認。元台帳を書き換えない。

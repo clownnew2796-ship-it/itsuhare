@@ -13,3 +13,7 @@
 
 ## 文明史・伝承V0.1（CP-CHAR-007・候補）
 6時代の相対年表、4伝承、共鳴規格の限界、5つの社会的摩擦を整理。世界観V0.4を補助する案。詳細: docs/CHARACTER_HISTORY_V01.md、docs/CHARACTER_WORLD_TEXTURE_V01.md。正式年号・神の実在・種族起源・名称・ゲーム仕様は変更しない。
+
+
+## ATTR-001 / SYNC-001 共通属性追補
+[五属性共通仕様](ATTRIBUTE_SPEC.md) を優先する。白献身・黒技巧・緑英知・黄社交・青神秘。旧分類と旧分布は比較履歴。200人の試験対応は data/character_attribute_sync_v1.json を参照。正式な個別所属・名前・職業は未承認。元台帳を書き換えない。
