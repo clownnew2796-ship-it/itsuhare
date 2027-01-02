@@ -1,0 +1,881 @@
+{
+  "status": "draft_W6_score_exit_redundancy_not_runtime",
+  "base_commit": "bb62a039233d3e6d2e739eb6ea1b645f2ca425b8",
+  "source_blobs": {
+    "W4ABC": "1f2acbbab3d1e56a6065f74cf00f57c706bd6c64",
+    "W5": "d95cc200da39a2a2a31fea9ec21bb7cdd1cae3fb",
+    "R3": "d6bbf1a82392b996e2202021b736a2c48f822c96",
+    "romance": "88c13067503767fbe3b1ecc5461df76cc6780fd3"
+  },
+  "base": "W4ABC with W2S3 B/C/D numeric candidates; W5 not applied",
+  "patches": [
+    {
+      "id": "C103",
+      "name": "地域福祉の相談員 悠里",
+      "attribute": "献身",
+      "before": {
+        "cost": {
+          "KNOW": 2,
+          "MANA": 1,
+          "MAT": 3,
+          "REN": 1
+        },
+        "production": {},
+        "recycle": "MANA",
+        "fixed_vp": 6,
+        "count_character": 0
+      },
+      "delta": {
+        "fixed_vp": 0
+      },
+      "effect": {
+        "kind": "attribute_score",
+        "attribute": "献身",
+        "per": 2,
+        "cap": 10
+      },
+      "reason": "地域福祉の対象となる生活支援の連携。",
+      "break_even_count": 3,
+      "strictly_better_count": 4,
+      "break_even_unit": "joined_of_color"
+    },
+    {
+      "id": "C109",
+      "name": "食材市場の料理人 菜月",
+      "attribute": "献身",
+      "before": {
+        "cost": {
+          "MAT": 3,
+          "REN": 1,
+          "MANA": 1,
+          "KNOW": 2
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 6,
+        "count_character": 0
+      },
+      "delta": {
+        "fixed_vp": 0
+      },
+      "effect": {
+        "kind": "attribute_score",
+        "attribute": "献身",
+        "per": 2,
+        "cap": 10
+      },
+      "reason": "食材市場と生活支援職の協力。",
+      "break_even_count": 3,
+      "strictly_better_count": 4,
+      "break_even_unit": "joined_of_color"
+    },
+    {
+      "id": "C186",
+      "name": "訪問看護の責任者 エリサ",
+      "attribute": "献身",
+      "before": {
+        "cost": {
+          "MANA": 1,
+          "MAT": 3,
+          "KNOW": 1,
+          "REN": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 5,
+        "count_character": 0
+      },
+      "delta": {
+        "fixed_vp": 0
+      },
+      "effect": {
+        "kind": "attribute_score",
+        "attribute": "献身",
+        "per": 2,
+        "cap": 10
+      },
+      "reason": "訪問看護と生活支援網の連携。",
+      "break_even_count": 3,
+      "strictly_better_count": 3,
+      "break_even_unit": "joined_of_color"
+    },
+    {
+      "id": "C111",
+      "name": "礼装の仕立師 綾乃",
+      "attribute": "技巧",
+      "before": {
+        "cost": {
+          "MAT": 3,
+          "KNOW": 2,
+          "REN": 1
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed_vp": 5,
+        "count_character": 0
+      },
+      "delta": {
+        "fixed_vp": 0
+      },
+      "effect": {
+        "kind": "attribute_score",
+        "attribute": "技巧",
+        "per": 2,
+        "cap": 10
+      },
+      "reason": "礼装制作を支える職人網。",
+      "break_even_count": 3,
+      "strictly_better_count": 3,
+      "break_even_unit": "joined_of_color"
+    },
+    {
+      "id": "C116",
+      "name": "魔導機関の設計士 ティア",
+      "attribute": "技巧",
+      "before": {
+        "cost": {
+          "MAT": 3,
+          "MANA": 3
+        },
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 3,
+        "count_character": 0
+      },
+      "delta": {
+        "fixed_vp": 0
+      },
+      "effect": {
+        "kind": "attribute_score",
+        "attribute": "技巧",
+        "per": 1,
+        "cap": 5
+      },
+      "reason": "機関設計と工房の共同事業。生産2を維持するため倍率を抑える。",
+      "break_even_count": 3,
+      "strictly_better_count": 4,
+      "break_even_unit": "joined_of_color"
+    },
+    {
+      "id": "C120",
+      "name": "街路灯の整備主任 ラナ",
+      "attribute": "技巧",
+      "before": {
+        "cost": {
+          "REN": 3,
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 2,
+        "count_character": 0
+      },
+      "delta": {
+        "fixed_vp": 0
+      },
+      "effect": {
+        "kind": "attribute_score",
+        "attribute": "技巧",
+        "per": 1,
+        "cap": 5
+      },
+      "reason": "街路灯の保守網。生産2を維持するため倍率を抑える。",
+      "break_even_count": 2,
+      "strictly_better_count": 3,
+      "break_even_unit": "joined_of_color"
+    },
+    {
+      "id": "C044",
+      "name": "古文書の解読士 アリゼ",
+      "attribute": "英知",
+      "before": {
+        "cost": {
+          "MANA": 2,
+          "KNOW": 1,
+          "REN": 1,
+          "MAT": 1
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 4,
+        "count_character": 0
+      },
+      "delta": {
+        "fixed_vp": 0
+      },
+      "effect": {
+        "kind": "attribute_score",
+        "attribute": "英知",
+        "per": 2,
+        "cap": 10
+      },
+      "reason": "解読を支える研究者の共同研究。",
+      "break_even_count": 2,
+      "strictly_better_count": 3,
+      "break_even_unit": "joined_of_color"
+    },
+    {
+      "id": "C126",
+      "name": "精霊契約の調停士 セレネ",
+      "attribute": "英知",
+      "before": {
+        "cost": {
+          "MANA": 1,
+          "MAT": 3,
+          "KNOW": 1,
+          "REN": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 5,
+        "count_character": 0
+      },
+      "delta": {
+        "fixed_vp": 0
+      },
+      "effect": {
+        "kind": "attribute_score",
+        "attribute": "英知",
+        "per": 2,
+        "cap": 10
+      },
+      "reason": "異文化調停と専門家の協力。",
+      "break_even_count": 3,
+      "strictly_better_count": 3,
+      "break_even_unit": "joined_of_color"
+    },
+    {
+      "id": "C175",
+      "name": "商業記録の編纂士 文乃",
+      "attribute": "英知",
+      "before": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 3,
+          "KNOW": 1,
+          "REN": 2
+        },
+        "production": {},
+        "recycle": "KNOW",
+        "fixed_vp": 6,
+        "count_character": 0
+      },
+      "delta": {
+        "fixed_vp": 0
+      },
+      "effect": {
+        "kind": "attribute_score",
+        "attribute": "英知",
+        "per": 2,
+        "cap": 10
+      },
+      "reason": "商業記録の編纂と専門家の調査連携。",
+      "break_even_count": 3,
+      "strictly_better_count": 4,
+      "break_even_unit": "joined_of_color"
+    },
+    {
+      "id": "C043",
+      "name": "夜市の照明演出家 莉央",
+      "attribute": "社交",
+      "before": {
+        "cost": {
+          "MANA": 2,
+          "REN": 2,
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed_vp": 5,
+        "count_character": 0
+      },
+      "delta": {
+        "fixed_vp": 0
+      },
+      "effect": {
+        "kind": "complete_attribute_set_score",
+        "attributes": [
+          "献身",
+          "技巧",
+          "社交"
+        ],
+        "per": 4,
+        "cap": 12
+      },
+      "reason": "夜市の運営・設備・社交の三職能編成。",
+      "break_even_count": 2,
+      "strictly_better_count": 2,
+      "break_even_unit": "sets"
+    },
+    {
+      "id": "C046",
+      "name": "街史写真の編纂者 望実",
+      "attribute": "社交",
+      "before": {
+        "cost": {
+          "REN": 1,
+          "MAT": 3,
+          "KNOW": 1,
+          "MANA": 1
+        },
+        "production": {},
+        "recycle": "KNOW",
+        "fixed_vp": 5,
+        "count_character": 0
+      },
+      "delta": {
+        "fixed_vp": 0
+      },
+      "effect": {
+        "kind": "complete_attribute_set_score",
+        "attributes": [
+          "献身",
+          "英知",
+          "社交"
+        ],
+        "per": 4,
+        "cap": 12
+      },
+      "reason": "日常・調査・文化発信を結ぶ街史制作。",
+      "break_even_count": 2,
+      "strictly_better_count": 2,
+      "break_even_unit": "sets"
+    },
+    {
+      "id": "C128",
+      "name": "交易夜会のバニーガール ルージュ",
+      "attribute": "社交",
+      "before": {
+        "cost": {
+          "REN": 2,
+          "KNOW": 2,
+          "MAT": 1,
+          "MANA": 1
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed_vp": 5,
+        "count_character": 0
+      },
+      "delta": {
+        "fixed_vp": 0
+      },
+      "effect": {
+        "kind": "complete_attribute_set_score",
+        "attributes": [
+          "英知",
+          "社交",
+          "神秘"
+        ],
+        "per": 4,
+        "cap": 12
+      },
+      "reason": "異文化交流のための専門家・社交・伝承関係者。",
+      "break_even_count": 2,
+      "strictly_better_count": 2,
+      "break_even_unit": "sets"
+    },
+    {
+      "id": "C049",
+      "name": "小さな遺物館の案内人 穂乃",
+      "attribute": "神秘",
+      "before": {
+        "cost": {
+          "REL": 4
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 6,
+        "count_character": 0
+      },
+      "delta": {
+        "fixed_vp": 0
+      },
+      "effect": {
+        "kind": "attribute_score",
+        "attribute": "神秘",
+        "per": 2,
+        "cap": 10
+      },
+      "reason": "展示文化を支える伝承関係者。",
+      "break_even_count": 3,
+      "strictly_better_count": 4,
+      "break_even_unit": "joined_of_color"
+    },
+    {
+      "id": "C137",
+      "name": "古船探索の女船長 ドラセナ",
+      "attribute": "神秘",
+      "before": {
+        "cost": {
+          "REL": 4
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 6,
+        "count_character": 0
+      },
+      "delta": {
+        "fixed_vp": 0
+      },
+      "effect": {
+        "kind": "attribute_score",
+        "attribute": "神秘",
+        "per": 2,
+        "cap": 10
+      },
+      "reason": "古船の調査・保存と探索者の連携。",
+      "break_even_count": 3,
+      "strictly_better_count": 4,
+      "break_even_unit": "joined_of_color"
+    },
+    {
+      "id": "C136",
+      "name": "天空祭の巫女 天音",
+      "attribute": "神秘",
+      "before": {
+        "cost": {
+          "REL": 5
+        },
+        "production": {},
+        "recycle": "MANA",
+        "fixed_vp": 8,
+        "count_character": 0
+      },
+      "delta": {
+        "fixed_vp": 0
+      },
+      "effect": {
+        "kind": "attribute_score",
+        "attribute": "神秘",
+        "per": 2,
+        "cap": 10
+      },
+      "reason": "祭祀文化の共同事業。固定8点が有力な対照。",
+      "break_even_count": 4,
+      "strictly_better_count": 5,
+      "break_even_unit": "joined_of_color"
+    }
+  ],
+  "variants": {
+    "W60": {
+      "groups": []
+    },
+    "W6W": {
+      "groups": [
+        "献身"
+      ]
+    },
+    "W6K": {
+      "groups": [
+        "技巧"
+      ]
+    },
+    "W6G": {
+      "groups": [
+        "英知"
+      ]
+    },
+    "W6Y": {
+      "groups": [
+        "社交"
+      ]
+    },
+    "W6B": {
+      "groups": [
+        "神秘"
+      ]
+    },
+    "W6Ymono": {
+      "groups": [
+        "社交"
+      ],
+      "yellowMono": true
+    },
+    "W6CORE": {
+      "groups": [
+        "献身",
+        "技巧",
+        "英知",
+        "社交"
+      ]
+    },
+    "W6ALL": {
+      "groups": [
+        "献身",
+        "技巧",
+        "英知",
+        "社交",
+        "神秘"
+      ]
+    },
+    "W6ALLmono": {
+      "groups": [
+        "献身",
+        "技巧",
+        "英知",
+        "社交",
+        "神秘"
+      ],
+      "yellowMono": true
+    }
+  },
+  "stats": {
+    "W60": {
+      "effects": 0,
+      "fixed_vp": 558,
+      "retained_positive_fixed_vp_cards": 93,
+      "old_total_multiplier_cards": 7,
+      "changed_cards": 0
+    },
+    "W6W": {
+      "effects": 3,
+      "fixed_vp": 541,
+      "retained_positive_fixed_vp_cards": 90,
+      "old_total_multiplier_cards": 7,
+      "changed_cards": 3
+    },
+    "W6K": {
+      "effects": 3,
+      "fixed_vp": 548,
+      "retained_positive_fixed_vp_cards": 90,
+      "old_total_multiplier_cards": 7,
+      "changed_cards": 3
+    },
+    "W6G": {
+      "effects": 3,
+      "fixed_vp": 543,
+      "retained_positive_fixed_vp_cards": 90,
+      "old_total_multiplier_cards": 7,
+      "changed_cards": 3
+    },
+    "W6Y": {
+      "effects": 3,
+      "fixed_vp": 543,
+      "retained_positive_fixed_vp_cards": 90,
+      "old_total_multiplier_cards": 7,
+      "changed_cards": 3
+    },
+    "W6B": {
+      "effects": 3,
+      "fixed_vp": 538,
+      "retained_positive_fixed_vp_cards": 90,
+      "old_total_multiplier_cards": 7,
+      "changed_cards": 3
+    },
+    "W6Ymono": {
+      "effects": 3,
+      "fixed_vp": 543,
+      "retained_positive_fixed_vp_cards": 90,
+      "old_total_multiplier_cards": 7,
+      "changed_cards": 3
+    },
+    "W6CORE": {
+      "effects": 12,
+      "fixed_vp": 501,
+      "retained_positive_fixed_vp_cards": 81,
+      "old_total_multiplier_cards": 7,
+      "changed_cards": 12
+    },
+    "W6ALL": {
+      "effects": 15,
+      "fixed_vp": 481,
+      "retained_positive_fixed_vp_cards": 78,
+      "old_total_multiplier_cards": 7,
+      "changed_cards": 15
+    },
+    "W6ALLmono": {
+      "effects": 15,
+      "fixed_vp": 481,
+      "retained_positive_fixed_vp_cards": 78,
+      "old_total_multiplier_cards": 7,
+      "changed_cards": 15
+    }
+  },
+  "exits": {
+    "献身": {
+      "medium": [
+        "C103",
+        "C109",
+        "C186"
+      ],
+      "w5_anchor": "C196",
+      "anchor_note": "W5Wのみ（W5Tと排他）。",
+      "retained_fixed_score_ids": [
+        "C023",
+        "C038",
+        "C045",
+        "C048",
+        "C057",
+        "C062",
+        "C105",
+        "C113",
+        "C133",
+        "C144",
+        "C150",
+        "C176",
+        "C184",
+        "C200"
+      ]
+    },
+    "技巧": {
+      "medium": [
+        "C111",
+        "C116",
+        "C120"
+      ],
+      "w5_anchor": "C192",
+      "anchor_note": "黄属性だが黒人数を参照。",
+      "retained_fixed_score_ids": [
+        "C035",
+        "C036",
+        "C040",
+        "C076",
+        "C104",
+        "C110",
+        "C121",
+        "C131",
+        "C169",
+        "C178",
+        "C191",
+        "C195"
+      ]
+    },
+    "英知": {
+      "medium": [
+        "C044",
+        "C126",
+        "C175"
+      ],
+      "w5_anchor": "C059",
+      "anchor_note": "W5M。",
+      "retained_fixed_score_ids": [
+        "C024",
+        "C039",
+        "C042",
+        "C047",
+        "C051",
+        "C052",
+        "C055",
+        "C064",
+        "C071",
+        "C084",
+        "C098",
+        "C132",
+        "C138",
+        "C139",
+        "C155",
+        "C165",
+        "C183",
+        "C189",
+        "C190",
+        "C197"
+      ]
+    },
+    "社交": {
+      "medium": [
+        "C043",
+        "C046",
+        "C128"
+      ],
+      "w5_anchor": "C143",
+      "anchor_note": "W5M。",
+      "retained_fixed_score_ids": [
+        "C021",
+        "C037",
+        "C041",
+        "C050",
+        "C058",
+        "C087",
+        "C101",
+        "C108",
+        "C118",
+        "C125",
+        "C135",
+        "C142",
+        "C146",
+        "C147",
+        "C149",
+        "C180",
+        "C185",
+        "C194",
+        "C199"
+      ]
+    },
+    "神秘": {
+      "medium": [
+        "C049",
+        "C137",
+        "C136"
+      ],
+      "w5_anchor": "C130",
+      "anchor_note": "W5M。",
+      "retained_fixed_score_ids": [
+        "C022",
+        "C053",
+        "C054",
+        "C056",
+        "C129",
+        "C134",
+        "C140",
+        "C141",
+        "C145",
+        "C182",
+        "C188",
+        "C193",
+        "C198"
+      ]
+    }
+  },
+  "exposure": {
+    "2": {
+      "drafted": 56,
+      "groups": {
+        "1": {
+          "at_least_one": 0.28,
+          "at_least_two": 5.551115123125783e-17,
+          "expected": 0.28
+        },
+        "3": {
+          "at_least_one": 0.6289447236180905,
+          "at_least_two": 0.18994974874371873,
+          "expected": 0.84
+        },
+        "4": {
+          "at_least_one": 0.7344223656352831,
+          "at_least_two": 0.31251179756651287,
+          "expected": 1.12
+        },
+        "5": {
+          "at_least_one": 0.8103016897394879,
+          "at_least_two": 0.4309050692184638,
+          "expected": 1.4
+        },
+        "6": {
+          "at_least_one": 0.8647791531989171,
+          "at_least_two": 0.5379143724423423,
+          "expected": 1.68
+        }
+      }
+    },
+    "3": {
+      "drafted": 84,
+      "groups": {
+        "1": {
+          "at_least_one": 0.4200000000000005,
+          "at_least_two": 4.996003610813204e-16,
+          "expected": 0.42
+        },
+        "3": {
+          "at_least_one": 0.8070199482259786,
+          "at_least_two": 0.38043246535708963,
+          "expected": 1.26
+        },
+        "4": {
+          "at_least_one": 0.8893058586270842,
+          "at_least_two": 0.5601622170226617,
+          "expected": 1.68
+        },
+        "5": {
+          "at_least_one": 0.9367462049297623,
+          "at_least_two": 0.6995444734163714,
+          "expected": 2.1
+        },
+        "6": {
+          "at_least_one": 0.9639939935754032,
+          "at_least_two": 0.8005072617015582,
+          "expected": 2.52
+        }
+      }
+    },
+    "4": {
+      "drafted": 112,
+      "groups": {
+        "1": {
+          "at_least_one": 0.56,
+          "at_least_two": -2.220446049250313e-16,
+          "expected": 0.56
+        },
+        "3": {
+          "at_least_one": 0.9164489112227806,
+          "at_least_two": 0.5900167504187603,
+          "expected": 1.68
+        },
+        "4": {
+          "at_least_one": 0.9639500378372403,
+          "at_least_two": 0.7739455313794011,
+          "expected": 2.24
+        },
+        "5": {
+          "at_least_one": 0.9845500162159602,
+          "at_least_two": 0.8815501243223611,
+          "expected": 2.8
+        },
+        "6": {
+          "at_least_one": 0.9934238530560241,
+          "at_least_two": 0.9401808320156406,
+          "expected": 3.36
+        }
+      }
+    },
+    "5": {
+      "drafted": 140,
+      "groups": {
+        "1": {
+          "at_least_one": 0.7,
+          "at_least_two": -3.3306690738754696e-16,
+          "expected": 0.7
+        },
+        "3": {
+          "at_least_one": 0.9739454850007614,
+          "at_least_two": 0.7852748591442058,
+          "expected": 2.1
+        },
+        "4": {
+          "at_least_one": 0.9924613839849918,
+          "at_least_two": 0.9183977880480698,
+          "expected": 2.8
+        },
+        "5": {
+          "at_least_one": 0.9978461097099977,
+          "at_least_two": 0.9709224810849686,
+          "expected": 3.5
+        },
+        "6": {
+          "at_least_one": 0.999392492482307,
+          "at_least_two": 0.9901141958484508,
+          "expected": 4.2
+        }
+      }
+    }
+  },
+  "semantics": {
+    "replacement": "固定得点を条件得点に置換、加算しない。費用、固定供給、短期協力、属性、名前は保持。",
+    "scope": "最終青生産後の加入済み通常カード。自身は条件一致なら含む。初期勢力・未加入・短期協力済みを除外。",
+    "set": "指定3色の加入枚数の最小値×4、上限12。同一人物の組内重複なし。別の得点カード同士では同じ人物の参照を許す。W5の5色組と同一の最小値方式だが3色入力の実装検査が必要。",
+    "yellow_control": "同じ3枚の黄条件を黄人数×2上限10と比較。",
+    "combine": "W5と対象IDが重複しないことのみ確認。W5併用は独立試験後、効果の重なりを含め別条件を登録。",
+    "exposure": "均等にシャッフルした200枚から人数×28枚を卓全体で使用。指定機能札の山露出であって個人獲得・加入・勝率ではない。4枚の数値はW6中型3枚＋W5対応1枚を仮に併用した場合の例で、機能の同一性や成立率を保証しない。"
+  },
+  "checks": {
+    "ids": 200,
+    "medium_candidates": 15,
+    "protected_unchanged": 30,
+    "mechanical_fields_held": [
+      "cost",
+      "production",
+      "recycle",
+      "attribute",
+      "name",
+      "count_character"
+    ],
+    "w5_overlap": 0
+  },
+  "limitations": "W6COREを第一比較候補とし、青の中型固定得点は当面維持する案を推奨。青の倍率化は希少色で得点を下げる恐れがあり、W6B/W6ALLは比較専用。技巧の併用カードは生産との二重恩恵に注意。黄3色組の複雑さと同色版を比較。実戦上の得点分布・完成難度は未検証。"
+}

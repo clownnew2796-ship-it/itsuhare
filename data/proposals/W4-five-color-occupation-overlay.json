@@ -1,0 +1,2168 @@
+{
+  "status": "draft_W4_five_color_occupation_and_vocabulary",
+  "base_commit": "9b2952aca172c47f8ef449d12f1b97d31049cc54",
+  "source_blobs": {
+    "W2S1": "3ec2ec9f7248979cd2b49006d13c0a0babd0fda6",
+    "W2S3": "d79d957200647fe07a5f2e34b8bf94b6708a555b",
+    "R3": "d6bbf1a82392b996e2202021b736a2c48f822c96"
+  },
+  "attribute_defs": [
+    {
+      "attribute": "献身",
+      "color": "白",
+      "hex": "#E5E5E5",
+      "emblem": "薔薇",
+      "resource_id": "MAT",
+      "flavor": "資材",
+      "role": "基盤・生活支援・人数拡大"
+    },
+    {
+      "attribute": "技巧",
+      "color": "黒",
+      "hex": "#303038",
+      "emblem": "歯車",
+      "resource_id": "MANA",
+      "flavor": "魔力",
+      "role": "生産・設備・供給網"
+    },
+    {
+      "attribute": "英知",
+      "color": "緑",
+      "hex": "#438C58",
+      "emblem": "書",
+      "resource_id": "KNOW",
+      "flavor": "知識",
+      "role": "教育・医療・研究・参照型生産"
+    },
+    {
+      "attribute": "社交",
+      "color": "黄",
+      "hex": "#DFB73E",
+      "emblem": "冠",
+      "resource_id": "REN",
+      "flavor": "資金",
+      "role": "交流・事業・芸術・編成得点"
+    },
+    {
+      "attribute": "神秘",
+      "color": "青",
+      "hex": "#347FB9",
+      "emblem": "月星",
+      "resource_id": "REL",
+      "flavor": "星晶",
+      "role": "魔術・伝承・未知の世界・特別な成果"
+    }
+  ],
+  "rows": [
+    {
+      "id": "C001",
+      "card_name": "遺物庫の巫女 澄香",
+      "occupation": "巫女",
+      "old_attribute": "英知",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT043"
+    },
+    {
+      "id": "C002",
+      "card_name": "晶薬の魔女 リネット",
+      "occupation": "魔女",
+      "old_attribute": "英知",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT042"
+    },
+    {
+      "id": "C003",
+      "card_name": "思い出の時計職人 ミレナ",
+      "occupation": "時計修理職人",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": true,
+      "r2_template": "PT001"
+    },
+    {
+      "id": "C004",
+      "card_name": "灯りの魔導職人 フィーネ",
+      "occupation": "魔導灯修理職人",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": true,
+      "r2_template": "PT002"
+    },
+    {
+      "id": "C005",
+      "card_name": "備品係のメイド こよみ",
+      "occupation": "メイド",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT045"
+    },
+    {
+      "id": "C006",
+      "card_name": "動力馬車の騎士 アストラ",
+      "occupation": "女騎士",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT003"
+    },
+    {
+      "id": "C007",
+      "card_name": "異種族の仕立師 紬希",
+      "occupation": "織物・服飾職人",
+      "old_attribute": "英知",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": true,
+      "r2_template": "PT004"
+    },
+    {
+      "id": "C008",
+      "card_name": "灯術の魔女 メルヴィ",
+      "occupation": "魔女",
+      "old_attribute": "英知",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT005"
+    },
+    {
+      "id": "C009",
+      "card_name": "発掘現場の修復士 セイラ",
+      "occupation": "遺構修復士",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT007"
+    },
+    {
+      "id": "C010",
+      "card_name": "巡回警らの警察官 夏帆",
+      "occupation": "女性警察官",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT040"
+    },
+    {
+      "id": "C011",
+      "card_name": "風車の魔導技師 風音",
+      "occupation": "風力魔導技師",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT037"
+    },
+    {
+      "id": "C012",
+      "card_name": "工房写真の記録士 璃子",
+      "occupation": "写真家",
+      "old_attribute": "技巧",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT001"
+    },
+    {
+      "id": "C013",
+      "card_name": "魔導診療の女医 ラミア",
+      "occupation": "医師",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT039"
+    },
+    {
+      "id": "C014",
+      "card_name": "古層の測量士 澪那",
+      "occupation": "考古遺跡測量士",
+      "old_attribute": "勇気",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": true,
+      "r2_template": "PT006"
+    },
+    {
+      "id": "C015",
+      "card_name": "夜の融資相談員 ベルナ",
+      "occupation": "地域金融相談員",
+      "old_attribute": "献身",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": true,
+      "r2_template": "PT007"
+    },
+    {
+      "id": "C016",
+      "card_name": "交易商会の秘書 オルネ",
+      "occupation": "秘書",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT040"
+    },
+    {
+      "id": "C017",
+      "card_name": "数理教室の先生 史織",
+      "occupation": "教師",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT039"
+    },
+    {
+      "id": "C018",
+      "card_name": "魔導救急のナース ミーナ",
+      "occupation": "看護師",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT008"
+    },
+    {
+      "id": "C019",
+      "card_name": "交番の相談員 杏奈",
+      "occupation": "女性警察官",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT040"
+    },
+    {
+      "id": "C020",
+      "card_name": "魔導時計の修理士 メリッサ",
+      "occupation": "時計職人",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT003"
+    },
+    {
+      "id": "C021",
+      "card_name": "朝風のラジオ娘 陽菜乃",
+      "occupation": "地域ラジオ司会者",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": true,
+      "r2_template": "PT009"
+    },
+    {
+      "id": "C022",
+      "card_name": "巡礼診療の聖女 聖良",
+      "occupation": "聖女",
+      "old_attribute": "勇気",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT083"
+    },
+    {
+      "id": "C023",
+      "card_name": "診療所のナース 紗良",
+      "occupation": "看護師",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT035"
+    },
+    {
+      "id": "C024",
+      "card_name": "演劇教室の先生 芹奈",
+      "occupation": "教師",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT010"
+    },
+    {
+      "id": "C025",
+      "card_name": "循環資材工場の主任 ブリナ",
+      "occupation": "資材工場長",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT011"
+    },
+    {
+      "id": "C026",
+      "card_name": "晶器量産の工房長 陶子",
+      "occupation": "陶磁魔導具工房長",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT055"
+    },
+    {
+      "id": "C027",
+      "card_name": "共同館の備品管理長 瑠羽",
+      "occupation": "施設管理者",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT012"
+    },
+    {
+      "id": "C028",
+      "card_name": "星晶祭壇の巫女 ルチアナ",
+      "occupation": "巫女",
+      "old_attribute": "英知",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT014"
+    },
+    {
+      "id": "C029",
+      "card_name": "空輸資材の補給主任 ルディア",
+      "occupation": "空輸補給主任",
+      "old_attribute": "勇気",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT012"
+    },
+    {
+      "id": "C030",
+      "card_name": "大魔導炉の開発主任 ラウネ",
+      "occupation": "魔導炉開発者",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT013"
+    },
+    {
+      "id": "C031",
+      "card_name": "使い魔輸送隊の補給長 フェルネ",
+      "occupation": "使い魔輸送隊補給長",
+      "old_attribute": "勇気",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT012"
+    },
+    {
+      "id": "C032",
+      "card_name": "晶炉の研究技師 ネリア",
+      "occupation": "結晶研究者",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT055"
+    },
+    {
+      "id": "C033",
+      "card_name": "夜晶の鑑定士 セラフィナ",
+      "occupation": "魔導結晶鑑定士",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": true,
+      "r2_template": "PT014"
+    },
+    {
+      "id": "C034",
+      "card_name": "晶灯製造所の工房長 灯里",
+      "occupation": "魔導灯製造工房長",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT055"
+    },
+    {
+      "id": "C035",
+      "card_name": "港湾管制官 ノアリス",
+      "occupation": "港湾物流管制官",
+      "old_attribute": "魅力",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": true,
+      "r2_template": "PT015"
+    },
+    {
+      "id": "C036",
+      "card_name": "始発の機関技師 エルネ",
+      "occupation": "魔導交通機関技師",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": true,
+      "r2_template": "PT016"
+    },
+    {
+      "id": "C037",
+      "card_name": "潮路の会計士 ナミエ",
+      "occupation": "港湾会計士",
+      "old_attribute": "英知",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": true,
+      "r2_template": "PT017"
+    },
+    {
+      "id": "C038",
+      "card_name": "魔導護衛隊の騎士 エリネ",
+      "occupation": "女騎士",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT057"
+    },
+    {
+      "id": "C039",
+      "card_name": "航路研究所の主任技師 マリス",
+      "occupation": "航路研究技師",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT047"
+    },
+    {
+      "id": "C040",
+      "card_name": "環状物流網の整備総監 紗綾",
+      "occupation": "物流網整備総監",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT018"
+    },
+    {
+      "id": "C041",
+      "card_name": "都市時報網の運営主任 千歳",
+      "occupation": "時報網運営主任",
+      "old_attribute": "魅力",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT087"
+    },
+    {
+      "id": "C042",
+      "card_name": "魔導医工学の女医 佳乃",
+      "occupation": "医師",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT019"
+    },
+    {
+      "id": "C043",
+      "card_name": "夜市の照明演出家 莉央",
+      "occupation": "照明演出家",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT020"
+    },
+    {
+      "id": "C044",
+      "card_name": "古文書の解読士 アリゼ",
+      "occupation": "古文書解読士",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT021"
+    },
+    {
+      "id": "C045",
+      "card_name": "翼の園の先生 アメリア",
+      "occupation": "保育士",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": true,
+      "r2_template": "PT022"
+    },
+    {
+      "id": "C046",
+      "card_name": "街史写真の編纂者 望実",
+      "occupation": "写真家",
+      "old_attribute": "英知",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT023"
+    },
+    {
+      "id": "C047",
+      "card_name": "異文化商談の通訳士 アリシア",
+      "occupation": "通訳士",
+      "old_attribute": "魅力",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT024"
+    },
+    {
+      "id": "C048",
+      "card_name": "共同資料庫の管理人 マティナ",
+      "occupation": "資料庫管理者",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT064"
+    },
+    {
+      "id": "C049",
+      "card_name": "小さな遺物館の案内人 穂乃",
+      "occupation": "遺物展示員",
+      "old_attribute": "魅力",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT025"
+    },
+    {
+      "id": "C050",
+      "card_name": "環都大劇場の座長 ロゼッタ",
+      "occupation": "劇場座長",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT081"
+    },
+    {
+      "id": "C051",
+      "card_name": "百灯祭の幻術師 ユーネ",
+      "occupation": "幻術師",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT026"
+    },
+    {
+      "id": "C052",
+      "card_name": "古層文庫の司書 ヴェリナ",
+      "occupation": "古文書司書",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT027"
+    },
+    {
+      "id": "C053",
+      "card_name": "大航路開拓の女船長 セレナ",
+      "occupation": "船長",
+      "old_attribute": "勇気",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT028"
+    },
+    {
+      "id": "C054",
+      "card_name": "使い魔航路の召喚術師 瑠璃奈",
+      "occupation": "召喚術師",
+      "old_attribute": "勇気",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT028"
+    },
+    {
+      "id": "C055",
+      "card_name": "遺物市の鑑定商 エルマ",
+      "occupation": "遺物鑑定商",
+      "old_attribute": "魅力",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT029"
+    },
+    {
+      "id": "C056",
+      "card_name": "秘花庭園の主宰者 フローラ",
+      "occupation": "秘花庭園主宰者",
+      "old_attribute": "魅力",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT030"
+    },
+    {
+      "id": "C057",
+      "card_name": "地域医療の総看護師長 フェリカ",
+      "occupation": "看護師",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT031"
+    },
+    {
+      "id": "C058",
+      "card_name": "対話の司会者 エヴァンジュ",
+      "occupation": "公共放送番組司会者",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": true,
+      "r2_template": "PT032"
+    },
+    {
+      "id": "C059",
+      "card_name": "環都研究会の議長 琴葉",
+      "occupation": "研究統括者",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT033"
+    },
+    {
+      "id": "C060",
+      "card_name": "工房連盟の代表 マルヴァ",
+      "occupation": "工芸職人組合代表",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": true,
+      "r2_template": "PT034"
+    },
+    {
+      "id": "C061",
+      "card_name": "機関実習の先生 ミリア",
+      "occupation": "教師",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT046"
+    },
+    {
+      "id": "C062",
+      "card_name": "鑑識課の警察官 怜奈",
+      "occupation": "女性警察官",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT010"
+    },
+    {
+      "id": "C063",
+      "card_name": "備品管理の秘書 佳澄",
+      "occupation": "秘書",
+      "old_attribute": "献身",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT001"
+    },
+    {
+      "id": "C064",
+      "card_name": "精霊語の通訳士 ルミナ",
+      "occupation": "精霊通訳士",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT009"
+    },
+    {
+      "id": "C065",
+      "card_name": "夜晶撮影の観測士 イヴ",
+      "occupation": "魔導写真家",
+      "old_attribute": "英知",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT002"
+    },
+    {
+      "id": "C066",
+      "card_name": "星待ちの観測員 リシア",
+      "occupation": "天文観測員",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": true,
+      "r2_template": "PT036"
+    },
+    {
+      "id": "C067",
+      "card_name": "街の診療所の女医 エルザ",
+      "occupation": "医師",
+      "old_attribute": "献身",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT039"
+    },
+    {
+      "id": "C068",
+      "card_name": "魔導燃料の商人 サビーネ",
+      "occupation": "燃料商",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT003"
+    },
+    {
+      "id": "C069",
+      "card_name": "星晶の宝石細工師 花梨",
+      "occupation": "宝石職人",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT002"
+    },
+    {
+      "id": "C070",
+      "card_name": "防災設備の消防士 セリス",
+      "occupation": "消防士",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT044"
+    },
+    {
+      "id": "C071",
+      "card_name": "空路実習の先生 紗月",
+      "occupation": "教師",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT010"
+    },
+    {
+      "id": "C072",
+      "card_name": "港の動力機関士 莉緒奈",
+      "occupation": "船舶機関士",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT037"
+    },
+    {
+      "id": "C073",
+      "card_name": "奉納晶の巫女 伊織",
+      "occupation": "巫女",
+      "old_attribute": "英知",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT002"
+    },
+    {
+      "id": "C074",
+      "card_name": "補給隊の騎士 明莉",
+      "occupation": "女騎士",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT041"
+    },
+    {
+      "id": "C075",
+      "card_name": "魔導屋敷のメイド 鈴乃",
+      "occupation": "メイド",
+      "old_attribute": "技巧",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT037"
+    },
+    {
+      "id": "C076",
+      "card_name": "翼ある修理士 ユリエ",
+      "occupation": "魔導具修理士",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": true,
+      "r2_template": "PT038"
+    },
+    {
+      "id": "C077",
+      "card_name": "晶花栽培の魔女 エミリア",
+      "occupation": "魔女",
+      "old_attribute": "英知",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT002"
+    },
+    {
+      "id": "C078",
+      "card_name": "研究広報の聞き手 エコラ",
+      "occupation": "科学広報員",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT039"
+    },
+    {
+      "id": "C079",
+      "card_name": "鉄道案内の乗務員 フレア",
+      "occupation": "鉄道乗務員",
+      "old_attribute": "魅力",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT040"
+    },
+    {
+      "id": "C080",
+      "card_name": "月灯の魔女 カーミラ",
+      "occupation": "魔女",
+      "old_attribute": "英知",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT003"
+    },
+    {
+      "id": "C081",
+      "card_name": "魔導鉄道の整備士 茉帆",
+      "occupation": "鉄道整備士",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT037"
+    },
+    {
+      "id": "C082",
+      "card_name": "飛行具の整備士 リディア",
+      "occupation": "飛行具整備士",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT003"
+    },
+    {
+      "id": "C083",
+      "card_name": "療養院の聖女 アンジェラ",
+      "occupation": "聖女",
+      "old_attribute": "献身",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT039"
+    },
+    {
+      "id": "C084",
+      "card_name": "空港案内の講習員 ルシェ",
+      "occupation": "空路案内講習員",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT009"
+    },
+    {
+      "id": "C085",
+      "card_name": "魔獣晶の採取士 ニーヴ",
+      "occupation": "使い魔訓練士",
+      "old_attribute": "勇気",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT002"
+    },
+    {
+      "id": "C086",
+      "card_name": "動力織機の職人 セイネ",
+      "occupation": "織物職人",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT003"
+    },
+    {
+      "id": "C087",
+      "card_name": "研究室の秘書 シルヴィ",
+      "occupation": "秘書",
+      "old_attribute": "献身",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT010"
+    },
+    {
+      "id": "C088",
+      "card_name": "魔導消防隊の機関員 梢",
+      "occupation": "消防士",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT037"
+    },
+    {
+      "id": "C089",
+      "card_name": "夜会のバニーガール リリカ",
+      "occupation": "バニーガール",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT040"
+    },
+    {
+      "id": "C090",
+      "card_name": "時計技術の講師 時雨",
+      "occupation": "技術講師",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT039"
+    },
+    {
+      "id": "C091",
+      "card_name": "舞台装置の技師 エルナ",
+      "occupation": "舞台技師",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT037"
+    },
+    {
+      "id": "C092",
+      "card_name": "劇場のバニーガール 桃香",
+      "occupation": "バニーガール",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT040"
+    },
+    {
+      "id": "C093",
+      "card_name": "衣装室のメイド ローネ",
+      "occupation": "メイド",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT045"
+    },
+    {
+      "id": "C094",
+      "card_name": "修理店の受付嬢 ユリア",
+      "occupation": "受付係",
+      "old_attribute": "魅力",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT040"
+    },
+    {
+      "id": "C095",
+      "card_name": "旅館の備品係 小夜",
+      "occupation": "宿泊施設管理員",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT045"
+    },
+    {
+      "id": "C096",
+      "card_name": "建材修繕の建築士 マリベル",
+      "occupation": "建築士",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT045"
+    },
+    {
+      "id": "C097",
+      "card_name": "晶鉱取引所の管理長 ガーネ",
+      "occupation": "取引所管理者",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT055"
+    },
+    {
+      "id": "C098",
+      "card_name": "星図解析官 オルカ",
+      "occupation": "観測データ研究員",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": true,
+      "r2_template": "PT047"
+    },
+    {
+      "id": "C099",
+      "card_name": "共鳴研究の主任 理緒",
+      "occupation": "共鳴研究者",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT048"
+    },
+    {
+      "id": "C100",
+      "card_name": "巡礼宿の案内人 ソレイユ",
+      "occupation": "巡礼案内人",
+      "old_attribute": "献身",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT086"
+    },
+    {
+      "id": "C101",
+      "card_name": "信用組合の秘書 ロザリン",
+      "occupation": "秘書",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT049"
+    },
+    {
+      "id": "C102",
+      "card_name": "鉱業商会の専属モデル 志帆",
+      "occupation": "モデル",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT060"
+    },
+    {
+      "id": "C103",
+      "card_name": "防犯技術の警察官 悠里",
+      "occupation": "女性警察官",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT050"
+    },
+    {
+      "id": "C104",
+      "card_name": "動力橋の設計士 エルミナ",
+      "occupation": "橋梁技師",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT056"
+    },
+    {
+      "id": "C105",
+      "card_name": "魔導装備の騎士 カリナ",
+      "occupation": "女騎士",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT088"
+    },
+    {
+      "id": "C106",
+      "card_name": "環都航路の運航主任 碧乃",
+      "occupation": "航路運航主任",
+      "old_attribute": "魅力",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT060"
+    },
+    {
+      "id": "C107",
+      "card_name": "工房網の設計者 アニカ",
+      "occupation": "生産網設計者",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT051"
+    },
+    {
+      "id": "C108",
+      "card_name": "星灯ラウンジのバニーガール ミモザ",
+      "occupation": "バニーガール",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT049"
+    },
+    {
+      "id": "C109",
+      "card_name": "食材市場の料理人 菜月",
+      "occupation": "料理人",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT052"
+    },
+    {
+      "id": "C110",
+      "card_name": "晶脈鉄道の開発総監 アルネ",
+      "occupation": "晶脈鉄道開発総監",
+      "old_attribute": "勇気",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT062"
+    },
+    {
+      "id": "C111",
+      "card_name": "礼装の仕立師 綾乃",
+      "occupation": "仕立師",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT053"
+    },
+    {
+      "id": "C112",
+      "card_name": "巡回劇団の歌姫 リラ",
+      "occupation": "歌姫",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT060"
+    },
+    {
+      "id": "C113",
+      "card_name": "港町の女性料理長 アガタ",
+      "occupation": "料理人",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT054"
+    },
+    {
+      "id": "C114",
+      "card_name": "資材共同購買の主任 美織",
+      "occupation": "資材共同購買主任",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT012"
+    },
+    {
+      "id": "C115",
+      "card_name": "薬草園の薬剤師 ハルネ",
+      "occupation": "薬剤師",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT084"
+    },
+    {
+      "id": "C116",
+      "card_name": "魔導機関の設計士 ティア",
+      "occupation": "機関設計士",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT057"
+    },
+    {
+      "id": "C117",
+      "card_name": "繊維農園の園芸家 イリス",
+      "occupation": "園芸家",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT012"
+    },
+    {
+      "id": "C118",
+      "card_name": "遺跡観光事業の統括者 エルシア",
+      "occupation": "遺跡観光事業統括者",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT087"
+    },
+    {
+      "id": "C119",
+      "card_name": "空路の魔導探査士 ルフナ",
+      "occupation": "飛行探査士",
+      "old_attribute": "勇気",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT055"
+    },
+    {
+      "id": "C120",
+      "card_name": "街路灯の整備主任 ラナ",
+      "occupation": "魔導設備整備士",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT056"
+    },
+    {
+      "id": "C121",
+      "card_name": "幻装工房の量産主任 ネヴァ",
+      "occupation": "幻装工房量産主任",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT018"
+    },
+    {
+      "id": "C122",
+      "card_name": "晶灯工房の錬金術師 セフィ",
+      "occupation": "錬金術師",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT055"
+    },
+    {
+      "id": "C123",
+      "card_name": "鉱脈調査の主任 ドリア",
+      "occupation": "地質調査員",
+      "old_attribute": "勇気",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT084"
+    },
+    {
+      "id": "C124",
+      "card_name": "共同食材庫の料理長 奏恵",
+      "occupation": "料理人",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT012"
+    },
+    {
+      "id": "C125",
+      "card_name": "街角を追う写真家 シエル",
+      "occupation": "地域記録写真家",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": true,
+      "r2_template": "PT058"
+    },
+    {
+      "id": "C126",
+      "card_name": "精霊契約の調停士 セレネ",
+      "occupation": "精霊通訳士",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT059"
+    },
+    {
+      "id": "C127",
+      "card_name": "百花市の花屋 花澄",
+      "occupation": "花屋",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT060"
+    },
+    {
+      "id": "C128",
+      "card_name": "交易夜会のバニーガール ルージュ",
+      "occupation": "バニーガール",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT061"
+    },
+    {
+      "id": "C129",
+      "card_name": "星晶探査隊の記録主任 リュネ",
+      "occupation": "星晶探査記録主任",
+      "old_attribute": "勇気",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT062"
+    },
+    {
+      "id": "C130",
+      "card_name": "古層文化の継承者 ヴァリス",
+      "occupation": "文化遺産継承者",
+      "old_attribute": "魅力",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT063"
+    },
+    {
+      "id": "C131",
+      "card_name": "時計塔の修復職人 ラフィ",
+      "occupation": "時計職人",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT064"
+    },
+    {
+      "id": "C132",
+      "card_name": "気象情報の編集者 ミスト",
+      "occupation": "気象広報員",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT071"
+    },
+    {
+      "id": "C133",
+      "card_name": "遺跡宿の女主人 リュカ",
+      "occupation": "遺産宿経営者",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT065"
+    },
+    {
+      "id": "C134",
+      "card_name": "幻樹保全区の総監 シェリカ",
+      "occupation": "幻樹保全総監",
+      "old_attribute": "勇気",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT066"
+    },
+    {
+      "id": "C135",
+      "card_name": "秘宝劇場の芸術監督 レイナ",
+      "occupation": "劇場芸術監督",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT067"
+    },
+    {
+      "id": "C136",
+      "card_name": "天空祭の巫女 天音",
+      "occupation": "巫女",
+      "old_attribute": "魅力",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT068"
+    },
+    {
+      "id": "C137",
+      "card_name": "古船探索の女船長 ドラセナ",
+      "occupation": "船長",
+      "old_attribute": "勇気",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT069"
+    },
+    {
+      "id": "C138",
+      "card_name": "百年種子庫の学者 若葉",
+      "occupation": "植物保存研究者",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": true,
+      "r2_template": "PT070"
+    },
+    {
+      "id": "C139",
+      "card_name": "地域予報の気象士 雫",
+      "occupation": "気象研究員",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT071"
+    },
+    {
+      "id": "C140",
+      "card_name": "古層回廊の冒険者 遥香",
+      "occupation": "冒険者",
+      "old_attribute": "勇気",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT072"
+    },
+    {
+      "id": "C141",
+      "card_name": "千年結界の修復総監 紫苑",
+      "occupation": "古層結界修復総監",
+      "old_attribute": "勇気",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT073"
+    },
+    {
+      "id": "C142",
+      "card_name": "環都大放送の制作総監 ノエリア",
+      "occupation": "公共放送制作総監",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT074"
+    },
+    {
+      "id": "C143",
+      "card_name": "都市事業の総監 レナータ",
+      "occupation": "事業統括者",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT075"
+    },
+    {
+      "id": "C144",
+      "card_name": "潮風の宿の女将 カトレア",
+      "occupation": "旅館経営者",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": true,
+      "r2_template": "PT076"
+    },
+    {
+      "id": "C145",
+      "card_name": "星晶鉱脈の女探検家 ドリュア",
+      "occupation": "探検家",
+      "old_attribute": "勇気",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT077"
+    },
+    {
+      "id": "C146",
+      "card_name": "気象観測網の事業総監 ヴェスナ",
+      "occupation": "気象観測事業総監",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT078"
+    },
+    {
+      "id": "C147",
+      "card_name": "環都遺産博の事業総監 瑛美",
+      "occupation": "遺産博事業総監",
+      "old_attribute": "魅力",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT079"
+    },
+    {
+      "id": "C148",
+      "card_name": "環都の結界主任 イレーネ",
+      "occupation": "都市結界保守主任",
+      "old_attribute": "勇気",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": true,
+      "r2_template": "PT080"
+    },
+    {
+      "id": "C149",
+      "card_name": "大交易航路の商会長 ゼルダ",
+      "occupation": "交易商会長",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT091"
+    },
+    {
+      "id": "C150",
+      "card_name": "臨床研究の看護師 美澄",
+      "occupation": "看護師",
+      "old_attribute": "英知",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT082"
+    },
+    {
+      "id": "C151",
+      "card_name": "橋材の修繕士 有紗",
+      "occupation": "橋梁技師",
+      "old_attribute": "勇気",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT001"
+    },
+    {
+      "id": "C152",
+      "card_name": "窯の動力技師 イザラ",
+      "occupation": "陶芸家",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT037"
+    },
+    {
+      "id": "C153",
+      "card_name": "建材回収の建築士 琴音",
+      "occupation": "建築士",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT001"
+    },
+    {
+      "id": "C154",
+      "card_name": "星晶の観測員 ソフィア",
+      "occupation": "天文観測員",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT002"
+    },
+    {
+      "id": "C155",
+      "card_name": "晶石店の鑑定士 実花",
+      "occupation": "晶石鑑定士",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT083"
+    },
+    {
+      "id": "C156",
+      "card_name": "街角の花屋 メリア",
+      "occupation": "花屋",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT040"
+    },
+    {
+      "id": "C157",
+      "card_name": "魔導ポンプの消防士 燈子",
+      "occupation": "消防士",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT037"
+    },
+    {
+      "id": "C158",
+      "card_name": "魔導具店の販売員 シェナ",
+      "occupation": "販売員",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT040"
+    },
+    {
+      "id": "C159",
+      "card_name": "晶石工房の技師 マルネ",
+      "occupation": "晶石工房技師",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT002"
+    },
+    {
+      "id": "C160",
+      "card_name": "工房の陶器職人 紬乃",
+      "occupation": "陶芸家",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT045"
+    },
+    {
+      "id": "C161",
+      "card_name": "駅の動力管理員 ユニカ",
+      "occupation": "交通設備管理員",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT037"
+    },
+    {
+      "id": "C162",
+      "card_name": "薬草園の植物学者 芽衣",
+      "occupation": "植物学者",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT039"
+    },
+    {
+      "id": "C163",
+      "card_name": "共同館のメイド 日和",
+      "occupation": "メイド",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT045"
+    },
+    {
+      "id": "C164",
+      "card_name": "飛行具の縫製職人 沙耶",
+      "occupation": "縫製職人",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT045"
+    },
+    {
+      "id": "C165",
+      "card_name": "市場調査の分析員 エミル",
+      "occupation": "市場分析員",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT010"
+    },
+    {
+      "id": "C166",
+      "card_name": "薬晶精製の魔女 ルナリア",
+      "occupation": "魔女",
+      "old_attribute": "英知",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT002"
+    },
+    {
+      "id": "C167",
+      "card_name": "観測器の修繕士 ノエミ",
+      "occupation": "観測機器整備士",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT045"
+    },
+    {
+      "id": "C168",
+      "card_name": "夜勤のメイド ノクタ",
+      "occupation": "メイド",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT045"
+    },
+    {
+      "id": "C169",
+      "card_name": "星晶窯の宝石職人 セラ",
+      "occupation": "宝石職人",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT083"
+    },
+    {
+      "id": "C170",
+      "card_name": "撮影灯の整備士 イリア",
+      "occupation": "撮影機材技師",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT003"
+    },
+    {
+      "id": "C171",
+      "card_name": "魔導薬草園の薬師 ユフィ",
+      "occupation": "薬師",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT055"
+    },
+    {
+      "id": "C172",
+      "card_name": "薬材再生工房の主任 アレシア",
+      "occupation": "薬材再生工房主任",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT084"
+    },
+    {
+      "id": "C173",
+      "card_name": "共同建材工場の主任 結乃",
+      "occupation": "建材工場主任",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT012"
+    },
+    {
+      "id": "C174",
+      "card_name": "晶材の錬金術師 ネリス",
+      "occupation": "錬金術師",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT084"
+    },
+    {
+      "id": "C175",
+      "card_name": "商業記録の編纂士 文乃",
+      "occupation": "商業資料編纂士",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT085"
+    },
+    {
+      "id": "C176",
+      "card_name": "港湾護衛の騎士 ネリナ",
+      "occupation": "女騎士",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT016"
+    },
+    {
+      "id": "C177",
+      "card_name": "晶材輸送網の補給長 フィオナ",
+      "occupation": "晶材輸送補給長",
+      "old_attribute": "勇気",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT084"
+    },
+    {
+      "id": "C178",
+      "card_name": "夜灯の錬金術師 リゼル",
+      "occupation": "錬金術師",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT088"
+    },
+    {
+      "id": "C179",
+      "card_name": "遺構調査の橋梁技師 由良",
+      "occupation": "遺構調査技師",
+      "old_attribute": "勇気",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT086"
+    },
+    {
+      "id": "C180",
+      "card_name": "事業財団の秘書 ヴェラーナ",
+      "occupation": "秘書",
+      "old_attribute": "献身",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT015"
+    },
+    {
+      "id": "C181",
+      "card_name": "幻影記録の演出家 美夜",
+      "occupation": "幻術演出家",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT086"
+    },
+    {
+      "id": "C182",
+      "card_name": "星晶宿場の探査主任 ルセラ",
+      "occupation": "宿場探査主任",
+      "old_attribute": "献身",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT062"
+    },
+    {
+      "id": "C183",
+      "card_name": "治癒術研究所の主任 アナベル",
+      "occupation": "治癒術研究主任",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT017"
+    },
+    {
+      "id": "C184",
+      "card_name": "火災調査の消防士 イリナ",
+      "occupation": "消防士",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT019"
+    },
+    {
+      "id": "C185",
+      "card_name": "時計祭の踊り子 カノン",
+      "occupation": "踊り子",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT054"
+    },
+    {
+      "id": "C186",
+      "card_name": "訪問看護の責任者 エリサ",
+      "occupation": "看護師",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT059"
+    },
+    {
+      "id": "C187",
+      "card_name": "環都放送の歌姫 晴乃",
+      "occupation": "歌姫",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT060"
+    },
+    {
+      "id": "C188",
+      "card_name": "古文書修復の聖女 アリーナ",
+      "occupation": "聖女",
+      "old_attribute": "英知",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT058"
+    },
+    {
+      "id": "C189",
+      "card_name": "環都防災予報の総監 オルティア",
+      "occupation": "防災予報事業総監",
+      "old_attribute": "勇気",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT089"
+    },
+    {
+      "id": "C190",
+      "card_name": "舞台芸術研究会の座長 真琴",
+      "occupation": "舞台芸術研究座長",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT090"
+    },
+    {
+      "id": "C191",
+      "card_name": "環都の照明魔術師 レオナ",
+      "occupation": "魔術師",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT091"
+    },
+    {
+      "id": "C192",
+      "card_name": "工房支援の財務総監 クラリス",
+      "occupation": "産業金融家",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT092"
+    },
+    {
+      "id": "C193",
+      "card_name": "星晶博覧会の総監 ミレイア",
+      "occupation": "遺産展示総監",
+      "old_attribute": "魅力",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT093"
+    },
+    {
+      "id": "C194",
+      "card_name": "中央市場再編の事業総監 柚葉",
+      "occupation": "中央市場事業総監",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT094"
+    },
+    {
+      "id": "C195",
+      "card_name": "古層鉄道の復元総監 クロエ",
+      "occupation": "歴史鉄道復元総監",
+      "old_attribute": "勇気",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT095"
+    },
+    {
+      "id": "C196",
+      "card_name": "学術院のメイド長 エレナ",
+      "occupation": "メイド",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT096"
+    },
+    {
+      "id": "C197",
+      "card_name": "星晶遺跡の女探偵 ミュラ",
+      "occupation": "探偵",
+      "old_attribute": "勇気",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT097"
+    },
+    {
+      "id": "C198",
+      "card_name": "古代遺産の鑑定総監 珠紀",
+      "occupation": "古代遺産鑑定士",
+      "old_attribute": "英知",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT098"
+    },
+    {
+      "id": "C199",
+      "card_name": "魔導具展示会の企画者 オリヴィア",
+      "occupation": "展示企画者",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT099"
+    },
+    {
+      "id": "C200",
+      "card_name": "共同館の菓子職人 優奈",
+      "occupation": "菓子職人",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT100"
+    }
+  ],
+  "stats": {
+    "献身": {
+      "cards": 40,
+      "cheap": 17,
+      "production": {
+        "MAT": 23,
+        "MANA": 12,
+        "KNOW": 7,
+        "REN": 4,
+        "REL": 2
+      },
+      "pure": 22,
+      "hybrid": 8,
+      "score": 10
+    },
+    "技巧": {
+      "cards": 57,
+      "cheap": 22,
+      "production": {
+        "MAT": 37,
+        "MANA": 34,
+        "KNOW": 3,
+        "REN": 8,
+        "REL": 16
+      },
+      "pure": 38,
+      "hybrid": 13,
+      "score": 6
+    },
+    "英知": {
+      "cards": 37,
+      "cheap": 15,
+      "production": {
+        "MAT": 3,
+        "MANA": 2,
+        "KNOW": 36,
+        "REN": 1,
+        "REL": 8
+      },
+      "pure": 15,
+      "hybrid": 13,
+      "score": 9
+    },
+    "社交": {
+      "cards": 35,
+      "cheap": 11,
+      "production": {
+        "MAT": 2,
+        "MANA": 2,
+        "KNOW": 6,
+        "REN": 27,
+        "REL": 1
+      },
+      "pure": 13,
+      "hybrid": 9,
+      "score": 13
+    },
+    "神秘": {
+      "cards": 31,
+      "cheap": 9,
+      "production": {
+        "MAT": 0,
+        "MANA": 5,
+        "KNOW": 7,
+        "REN": 0,
+        "REL": 16
+      },
+      "pure": 12,
+      "hybrid": 4,
+      "score": 15
+    }
+  },
+  "terminology_comparison": {
+    "T0": "資材/魔力/知識/資金/星晶を必須用語にする対照",
+    "T1": "白/黒/緑/黄/青のキューブをルール上の呼称にする。固有資源名は設定資料・初回説明の任意補足のみ。総称は資源またはキューブ。内部ID維持。",
+    "T2": "資源という総称も説明ではキューブに統一する比較。資源の仕組みは保持。",
+    "wild": "万能キューブ（透明候補）。既存の変換規則維持、万能は第六属性でない。",
+    "example": "白2・黒1で加入。緑2供給。短期協力で黄1。",
+    "visual": "属性は丸い紋章、資源は四角い同色記号。白黒には対照輪郭、色覚差には形・略字も使用。透明キューブは白と混同しないか試す。"
+  },
+  "fire_police": {
+    "current": {
+      "消防士": 4,
+      "女性警察官": 4
+    },
+    "reduction_candidate": {
+      "消防士": "1〜2",
+      "女性警察官": 2
+    },
+    "decision": "全員を白の比較候補として保持。職業入替は別試験。消防士や警察官の不足を社会の不足とみなさない。"
+  },
+  "checks": {
+    "ids": 200,
+    "exact_occupation_labels": 145,
+    "mixed_exact_occupation_labels": 0,
+    "protected_attribute_candidate_changes": [
+      "C007",
+      "C014",
+      "C015",
+      "C021",
+      "C035",
+      "C037",
+      "C058",
+      "C125",
+      "C148"
+    ],
+    "changed_label_rows": 101,
+    "mechanical_changes": 0
+  },
+  "caveats": "W2S1の職業表記完全一致を基準。同義職業（例：写真家、地域記録写真家、魔導写真家）は今回社交に統一したが全同義語の正規化は未検証。性能・名前・職業原本は変更なし。代表20の属性変更は比較メタデータのみ。W2S3数値は集計用仮適用、R3参照能力は合成禁止。目標50/45/40/40/25へ無理に寄せない。実寸、理解度、対戦未実施。"
+}

@@ -1,0 +1,407 @@
+{
+  "status": "leader_character_proposal_not_approved_not_for_runtime",
+  "source_commit": "277783ebd7f194b87c66ddd495468613c4271d5e",
+  "world_source_blob": "22075181363c3e6e4d71a89e17eea9d34fe5c7c5",
+  "scope": "210人構想の別枠10人。S000は変更しない。L01-L10は暫定ID。比較用S01-S07と独立。",
+  "approved_direction": "adult_harem",
+  "count": 10,
+  "attribute_counts": {
+    "産業": 2,
+    "魔導": 2,
+    "学術": 2,
+    "経済": 2,
+    "社会": 2
+  },
+  "leaders": [
+    {
+      "id": "L01",
+      "organization_candidate": "産業工房連盟",
+      "given_name": "千景",
+      "reading": "ちかげ",
+      "species_candidate": "狐系獣人",
+      "gender": "female",
+      "adult": true,
+      "appearance_age": 34,
+      "actual_age": null,
+      "impression": "包容・親しみ",
+      "relationship_tendency": "R05",
+      "goal": "小さな工房を守り、技術を次世代に残す",
+      "personality": "気さくで世話好き。無理な納期は断る。",
+      "private_contrast": "休日は自分で焼いた菓子を持って散歩する。",
+      "visual_direction": "赤茶のロングを低い位置で結ぶ、琥珀の切れ長の瞳、柔らかな輪郭、狐耳と尾、落ち着いた作業ジャケット。",
+      "scene_candidate": "工房の窓辺で図面を広げる。",
+      "relationship_candidate": "創業時から互いに支え合う。相手の努力をねぎらい、自分も頼る。",
+      "flavor_candidate": "お疲れさま。今日は一緒に、温かいものでも食べに行かない？",
+      "strategy_direction": "白黄・基盤拡大",
+      "attribute_candidate": "産業",
+      "side_b_candidate": {
+        "production": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 0,
+          "REL": 0
+        },
+        "bonus": null
+      },
+      "side_a": null,
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started",
+        "performance": "not_approved"
+      }
+    },
+    {
+      "id": "L02",
+      "organization_candidate": "先端重工財団",
+      "given_name": "グラナ",
+      "reading": "グラナ",
+      "species_candidate": "竜人",
+      "gender": "female",
+      "adult": true,
+      "appearance_age": 46,
+      "actual_age": null,
+      "impression": "威厳・成熟",
+      "relationship_tendency": "R01",
+      "goal": "都市の安全を支える大型設備を開発する",
+      "personality": "決断力があり誇り高い。反対意見も最後まで聞く。",
+      "private_contrast": "休日には古い機械時計を分解して楽しむ。",
+      "visual_direction": "赤銅色の短いウェーブ、金色の鋭い瞳、端正な骨格、後方へ伸びる角、濃紺の仕立て服。",
+      "scene_candidate": "整備された機関室の手すりに立つ。",
+      "relationship_candidate": "共同創設者として力量を認め合う。対等な約束を重んじる。",
+      "flavor_candidate": "あなたの判断を信じている。だからこそ、私の意見も聞いてほしい。",
+      "strategy_direction": "白黒・高出力",
+      "attribute_candidate": "産業",
+      "side_b_candidate": {
+        "production": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 0,
+          "REL": 0
+        },
+        "bonus": null
+      },
+      "side_a": null,
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started",
+        "performance": "not_approved"
+      }
+    },
+    {
+      "id": "L03",
+      "organization_candidate": "魔導技術機構",
+      "given_name": "アデル",
+      "reading": "アデル",
+      "species_candidate": "悪魔",
+      "gender": "female",
+      "adult": true,
+      "appearance_age": 29,
+      "actual_age": null,
+      "impression": "小悪魔・快活",
+      "relationship_tendency": "R06",
+      "goal": "誰でも使える魔導装置を普及させる",
+      "personality": "機知に富み、難題を楽しむ。実験の安全には厳しい。",
+      "private_contrast": "勝負事に弱く、負けるとすぐ再戦を申し込む。",
+      "visual_direction": "濃紫のボブ、紫がかった灰色の瞳、細い角、軽快な技術者コート。",
+      "scene_candidate": "魔導灯の試験台で得意げに振り返る。",
+      "relationship_candidate": "冗談と競争を通じて距離を縮める。相手の意思を尊重する。",
+      "flavor_candidate": "次の実験、成功したら私と夕食ね。失敗したら？　もう一度挑戦よ。",
+      "strategy_direction": "黒青・連鎖",
+      "attribute_candidate": "魔導",
+      "side_b_candidate": {
+        "production": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 0,
+          "REL": 0
+        },
+        "bonus": null
+      },
+      "side_a": null,
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started",
+        "performance": "not_approved"
+      }
+    },
+    {
+      "id": "L04",
+      "organization_candidate": "星晶魔術協会",
+      "given_name": "セレス",
+      "reading": "セレス",
+      "species_candidate": "精霊系",
+      "gender": "female",
+      "adult": true,
+      "appearance_age": 38,
+      "actual_age": null,
+      "impression": "神秘・幻想的",
+      "relationship_tendency": "R03",
+      "goal": "古い魔法の知識を安全に現代へ伝える",
+      "personality": "静かな好奇心。未知の現象にも慎重。",
+      "private_contrast": "近所の市場で新しい香辛料を探すのが好き。",
+      "visual_direction": "青銀の長い編髪、淡い緑の瞳、透明感のある髪先の意匠、深青の織物衣装。",
+      "scene_candidate": "星晶の保管室で小さな結晶を掲げる。",
+      "relationship_candidate": "長い対話から親愛が育つ。急がない関係を好む。",
+      "flavor_candidate": "今夜の空は綺麗ですよ。もしよければ、少しだけ一緒に。",
+      "strategy_direction": "青・秘宝活用",
+      "attribute_candidate": "魔導",
+      "side_b_candidate": {
+        "production": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 0,
+          "REL": 0
+        },
+        "bonus": null
+      },
+      "side_a": null,
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started",
+        "performance": "not_approved"
+      }
+    },
+    {
+      "id": "L05",
+      "organization_candidate": "中央学術院",
+      "given_name": "エルヴィナ",
+      "reading": "エルヴィナ",
+      "species_candidate": "エルフ",
+      "gender": "female",
+      "adult": true,
+      "appearance_age": 40,
+      "actual_age": null,
+      "impression": "知的・クール",
+      "relationship_tendency": "R07",
+      "goal": "研究成果を市民の暮らしへ還元する",
+      "personality": "論理的で率直。好奇心を持つ相手には熱心。",
+      "private_contrast": "推理小説の結末をいつも先に読んでしまう。",
+      "visual_direction": "深緑の肩までの髪、薄茶の瞳、長い耳、細い眼鏡、上品な研究者ジャケット。",
+      "scene_candidate": "資料室で本を開き、相手へ視線を向ける。",
+      "relationship_candidate": "知的な対話を楽しむ相棒。恋愛は互いの意思で深まる。",
+      "flavor_candidate": "あなたと話していると、つい時間を忘れるわ。もう一杯、紅茶を？",
+      "strategy_direction": "緑・研究特化",
+      "attribute_candidate": "学術",
+      "side_b_candidate": {
+        "production": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 0,
+          "REL": 0
+        },
+        "bonus": null
+      },
+      "side_a": null,
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started",
+        "performance": "not_approved"
+      }
+    },
+    {
+      "id": "L06",
+      "organization_candidate": "文明探究機関",
+      "given_name": "リュミエ",
+      "reading": "リュミエ",
+      "species_candidate": "人工生命体",
+      "gender": "female",
+      "adult": true,
+      "appearance_age": 32,
+      "actual_age": null,
+      "impression": "清楚・上品",
+      "relationship_tendency": "R07",
+      "goal": "古い記録を解読し異文化の知識をつなぐ",
+      "personality": "丁寧で観察力がある。自分なりの美意識を持つ。",
+      "private_contrast": "休日には手書きの旅日記をつける。",
+      "visual_direction": "淡金のショートヘア、青緑の瞳、耳元に微細な人工関節意匠、アイボリーの外套。",
+      "scene_candidate": "古層資料の展示室で記録帳を持つ。",
+      "relationship_candidate": "共同探究の相棒。互いの自由と未知の可能性を大切にする。",
+      "flavor_candidate": "次の調査が終わったら、記録のためではなく、私たちのために旅をしませんか。",
+      "strategy_direction": "緑黄・複合成果",
+      "attribute_candidate": "学術",
+      "side_b_candidate": {
+        "production": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 0,
+          "REL": 0
+        },
+        "bonus": null
+      },
+      "side_a": null,
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started",
+        "performance": "not_approved"
+      }
+    },
+    {
+      "id": "L07",
+      "organization_candidate": "環都商業連合",
+      "given_name": "香澄",
+      "reading": "かすみ",
+      "species_candidate": "人間",
+      "gender": "female",
+      "adult": true,
+      "appearance_age": 28,
+      "actual_age": null,
+      "impression": "可憐・愛らしい",
+      "relationship_tendency": "R02",
+      "goal": "小さな商店が持続的に繁栄できる市場を作る",
+      "personality": "社交的で行動が早い。約束と会計は厳密。",
+      "private_contrast": "贈り物の包装に凝りすぎる。",
+      "visual_direction": "栗色のミディアム、明るい茶の瞳、丸みのある成人らしい顔、淡い橙の上品なスーツ。",
+      "scene_candidate": "商店街のテラスで取引資料を閉じて笑う。",
+      "relationship_candidate": "率直に好意を示し、相手の返事を待てる。",
+      "flavor_candidate": "今日は商談じゃないの。あなたと出かけたくて、誘いに来たんだ。",
+      "strategy_direction": "黄・事業拡大",
+      "attribute_candidate": "経済",
+      "side_b_candidate": {
+        "production": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 0,
+          "REL": 0
+        },
+        "bonus": null
+      },
+      "side_a": null,
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started",
+        "performance": "not_approved"
+      }
+    },
+    {
+      "id": "L08",
+      "organization_candidate": "国際交易財団",
+      "given_name": "ヴィオラ",
+      "reading": "ヴィオラ",
+      "species_candidate": "吸血鬼",
+      "gender": "female",
+      "adult": true,
+      "appearance_age": 44,
+      "actual_age": null,
+      "impression": "妖艶・優雅",
+      "relationship_tendency": "R04",
+      "goal": "異文化の交易を公正な契約で結ぶ",
+      "personality": "洗練された交渉家。親しい相手には率直。",
+      "private_contrast": "夜食の新しい店を誰より詳しく調べている。",
+      "visual_direction": "黒髪の大きなウェーブ、深紅の瞳、控えめな牙、葡萄色の夜会服にジャケット。",
+      "scene_candidate": "港の夜景を望むラウンジで手紙を読む。",
+      "relationship_candidate": "対等な駆け引きの先にある親密さ。相互の信頼を優先する。",
+      "flavor_candidate": "契約の話はここまで。今夜は、あなた自身の話を聞かせて。",
+      "strategy_direction": "黄青・柔軟構築",
+      "attribute_candidate": "経済",
+      "side_b_candidate": {
+        "production": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 0,
+          "REL": 0
+        },
+        "bonus": null
+      },
+      "side_a": null,
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started",
+        "performance": "not_approved"
+      }
+    },
+    {
+      "id": "L09",
+      "organization_candidate": "都市文化協会",
+      "given_name": "エステラ",
+      "reading": "エステラ",
+      "species_candidate": "天使",
+      "gender": "female",
+      "adult": true,
+      "appearance_age": 36,
+      "actual_age": null,
+      "impression": "凛々しい・気高い",
+      "relationship_tendency": "R01",
+      "goal": "異種族の文化が尊重される公開の場を増やす",
+      "personality": "堂々とした調整役。少数意見も大切にする。",
+      "private_contrast": "舞台の裏方仕事が好きで自ら小道具を直す。",
+      "visual_direction": "白金の高いポニーテール、青灰の瞳、羽翼、青緑の端正な式典衣装。",
+      "scene_candidate": "公開会の舞台袖で進行表を持つ。",
+      "relationship_candidate": "理念を共有する伴侶候補。意見の違いも率直に話し合う。",
+      "flavor_candidate": "あなたと作ったこの場所が好きです。来年も、ここで会いましょう。",
+      "strategy_direction": "青・成果と文化",
+      "attribute_candidate": "社会",
+      "side_b_candidate": {
+        "production": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 0,
+          "REL": 0
+        },
+        "bonus": null
+      },
+      "side_a": null,
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started",
+        "performance": "not_approved"
+      }
+    },
+    {
+      "id": "L10",
+      "organization_candidate": "共創交流機構",
+      "given_name": "凛花",
+      "reading": "りんか",
+      "species_candidate": "人間",
+      "gender": "female",
+      "adult": true,
+      "appearance_age": 25,
+      "actual_age": null,
+      "impression": "快活・親近",
+      "relationship_tendency": "R02",
+      "goal": "分野を越えて挑戦できる共同事業の場を育てる",
+      "personality": "明るい実務家。仲間を結びつけるが自分の考えも譲らない。",
+      "private_contrast": "空いた時間に街のボードゲーム会へ顔を出す。",
+      "visual_direction": "藍色の短いハーフアップ、緑の瞳、活発な目元、明るい街着と短い外套。",
+      "scene_candidate": "談話室の大きな窓辺で仲間を迎える。",
+      "relationship_candidate": "創業の喜びを共有し、自ら親愛を伝える。",
+      "flavor_candidate": "今日は私たちの記念日。仕事が終わったら、みんなでお祝いしようね。",
+      "strategy_direction": "五色・柔軟構築",
+      "attribute_candidate": "社会",
+      "side_b_candidate": {
+        "production": {
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 0,
+          "REL": 0
+        },
+        "bonus": null
+      },
+      "side_a": null,
+      "approval": {
+        "name": "draft",
+        "character": "draft",
+        "art": "not_started",
+        "performance": "not_approved"
+      }
+    }
+  ]
+}

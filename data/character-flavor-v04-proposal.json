@@ -1,0 +1,415 @@
+{
+  "status": "draft",
+  "source_character_commit": "992d70c5f914dd0950ca17fe6a17629965665157",
+  "source_engine_commit": "b32f9da858e2840b108d2eb7960f31242fb49f17",
+  "characters": [
+    {
+      "id": "C003",
+      "art_id": "A003",
+      "given_name": "ミレナ",
+      "goal": "古い時計を修理しながら、町の記憶を残したい。",
+      "output": "再利用可能な部品",
+      "one_off": "修理用の予備部品",
+      "flavor": "この時計が止まった日にも、誰かの物語があったの。",
+      "approval": "draft",
+      "performance_reference": {
+        "profile": "C2",
+        "template": "PT001",
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "resource_rename_review": "not_required_for_outputs"
+    },
+    {
+      "id": "C007",
+      "art_id": "A007",
+      "given_name": "紬希",
+      "goal": "翼や尾を持つ人も着心地を諦めない服を作りたい。",
+      "output": "異種族向けの型紙・縫製知識",
+      "one_off": "布と端材",
+      "flavor": "翼を畳まなくても着られる服、できたよ。",
+      "approval": "draft",
+      "performance_reference": {
+        "profile": "C2",
+        "template": "PT004",
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "resource_rename_review": "not_required_for_outputs"
+    },
+    {
+      "id": "C036",
+      "art_id": "A036",
+      "given_name": "エルネ",
+      "goal": "市電を誰にとっても使いやすい交通にしたい。",
+      "output": "魔導動力の調整・供給",
+      "one_off": "整備用部材",
+      "flavor": "始発に間に合った。今日も街が動き出す。",
+      "approval": "draft",
+      "performance_reference": {
+        "profile": "C2",
+        "template": "PT016",
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "MAT",
+        "fixed_vp": 2,
+        "count_character": 0
+      },
+      "resource_rename_review": "not_required_for_outputs"
+    },
+    {
+      "id": "C060",
+      "art_id": "A060",
+      "given_name": "マルヴァ",
+      "goal": "小さな工房にも共同受注の機会を広げたい。",
+      "output": "協働する人数に応じた工房ネットワークの成果",
+      "one_off": "技術指導・手順書",
+      "flavor": "一人では無理でも、十人なら道が開ける。",
+      "approval": "draft",
+      "performance_reference": {
+        "profile": "C2",
+        "template": "PT034",
+        "production": {},
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 1
+      },
+      "resource_rename_review": "not_required_for_outputs"
+    },
+    {
+      "id": "C004",
+      "art_id": "A004",
+      "given_name": "フィーネ",
+      "goal": "帰り道の暗い路地をなくしたい。",
+      "output": "再生した希少発光結晶",
+      "one_off": "点灯実績の公表による信用",
+      "flavor": "ここまで灯せば、もう夜道を怖がらなくていい。",
+      "approval": "draft",
+      "performance_reference": {
+        "profile": "C2",
+        "template": "PT002",
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "resource_rename_review": "required_if_renamed"
+    },
+    {
+      "id": "C076",
+      "art_id": "A076",
+      "given_name": "ユリエ",
+      "goal": "古い魔導具も修理できる技術を伝えたい。",
+      "output": "復旧した魔導回路の動力",
+      "one_off": "再利用可能な部品",
+      "flavor": "壊れたのは回路だけ。まだ使えます。",
+      "approval": "draft",
+      "performance_reference": {
+        "profile": "C2",
+        "template": "PT038",
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "MAT",
+        "fixed_vp": 2,
+        "count_character": 0
+      },
+      "resource_rename_review": "not_required_for_outputs"
+    },
+    {
+      "id": "C033",
+      "art_id": "A033",
+      "given_name": "セラフィナ",
+      "goal": "見過ごされてきた夜晶の価値を正しく評価したい。",
+      "output": "鑑定・再生した希少結晶",
+      "one_off": "鑑定済み結晶の短期供給",
+      "flavor": "暗くして。光だけでは、この石の価値は分からない。",
+      "approval": "draft",
+      "performance_reference": {
+        "profile": "C2",
+        "template": "PT014",
+        "production": {
+          "REL": 2
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "resource_rename_review": "required_if_renamed"
+    },
+    {
+      "id": "C148",
+      "art_id": "A148",
+      "given_name": "イレーネ",
+      "goal": "事故のない街を次の世代に引き継ぎたい。",
+      "output": "専門家の協力規模に応じた防護網の成果",
+      "one_off": "結界の短期保守・魔力供給",
+      "flavor": "何も起きなかった。それが私たちの成果よ。",
+      "approval": "draft",
+      "performance_reference": {
+        "profile": "C2",
+        "template": "PT080",
+        "production": {},
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 1
+      },
+      "resource_rename_review": "not_required_for_outputs"
+    },
+    {
+      "id": "C066",
+      "art_id": "A066",
+      "given_name": "リシア",
+      "goal": "星空の観測を市民の身近な習慣にしたい。",
+      "output": "公開観測による名声・信用",
+      "one_off": "観測器具への短期魔力供給",
+      "flavor": "今夜は屋上へ。星が見える時間を教えてあげる。",
+      "approval": "draft",
+      "performance_reference": {
+        "profile": "C2",
+        "template": "PT036",
+        "production": {
+          "REN": 1
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "resource_rename_review": "required_if_renamed"
+    },
+    {
+      "id": "C014",
+      "art_id": "A014",
+      "given_name": "澪那",
+      "goal": "旧市街の地下に眠る技術を記録し、再利用につなげたい。",
+      "output": "調査で回収・整理した再利用資材",
+      "one_off": "調査報告の公開による信用",
+      "flavor": "地図の空白は、まだ誰も記録していないだけ。",
+      "approval": "draft",
+      "performance_reference": {
+        "profile": "C2",
+        "template": "PT006",
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "resource_rename_review": "required_if_renamed"
+    },
+    {
+      "id": "C098",
+      "art_id": "A098",
+      "given_name": "オルカ",
+      "goal": "観測データを誰もが再検証できる形にしたい。",
+      "output": "星図解析・観測手法の知識",
+      "one_off": "観測に用いる希少試料の提供",
+      "flavor": "美しい仮説ね。では、証拠を見せて。",
+      "approval": "draft",
+      "performance_reference": {
+        "profile": "C2",
+        "template": "PT047",
+        "production": {
+          "KNOW": 3
+        },
+        "recycle": "REL",
+        "fixed_vp": 4,
+        "count_character": 0
+      },
+      "resource_rename_review": "required_if_renamed"
+    },
+    {
+      "id": "C138",
+      "art_id": "A138",
+      "given_name": "若葉",
+      "goal": "百年先にも在来種の花が咲く仕組みを残したい。",
+      "output": "種子保存研究の社会的成果",
+      "one_off": "育苗設備・資材の提供",
+      "flavor": "今年咲かなくてもいい。未来に根を残しましょう。",
+      "approval": "draft",
+      "performance_reference": {
+        "profile": "C2",
+        "template": "PT070",
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 11,
+        "count_character": 0
+      },
+      "resource_rename_review": "not_required_for_outputs"
+    },
+    {
+      "id": "C015",
+      "art_id": "A015",
+      "given_name": "ベルナ",
+      "goal": "資金不足で諦める小さな工房を減らしたい。",
+      "output": "融資を通じた仕入れ・資材調達",
+      "one_off": "事業計画・融資相談の知識",
+      "flavor": "金額より先に、何を作りたいのか聞かせて。",
+      "approval": "draft",
+      "performance_reference": {
+        "profile": "C2",
+        "template": "PT007",
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "resource_rename_review": "not_required_for_outputs"
+    },
+    {
+      "id": "C035",
+      "art_id": "A035",
+      "given_name": "ノアリス",
+      "goal": "異なる規格の貨物を安全に扱える港にしたい。",
+      "output": "物流運営の実績・信用",
+      "one_off": "臨時の運航調整による信用",
+      "flavor": "遅れは取り戻せます。安全は取り戻せません。",
+      "approval": "draft",
+      "performance_reference": {
+        "profile": "C2",
+        "template": "PT015",
+        "production": {
+          "REN": 2
+        },
+        "recycle": "REN",
+        "fixed_vp": 2,
+        "count_character": 0
+      },
+      "resource_rename_review": "required_if_renamed"
+    },
+    {
+      "id": "C037",
+      "art_id": "A037",
+      "given_name": "ナミエ",
+      "goal": "商店の帳簿を理解しやすくし、事業を続けられるようにしたい。",
+      "output": "会計記録・分析手法の知識",
+      "one_off": "魔導会計機器の短期稼働支援",
+      "flavor": "帳簿が合えば、明日の仕入れが決められる。",
+      "approval": "draft",
+      "performance_reference": {
+        "profile": "C2",
+        "template": "PT017",
+        "production": {
+          "KNOW": 3
+        },
+        "recycle": "MANA",
+        "fixed_vp": 4,
+        "count_character": 0
+      },
+      "resource_rename_review": "not_required_for_outputs"
+    },
+    {
+      "id": "C144",
+      "art_id": "A144",
+      "given_name": "カトレア",
+      "goal": "旅人にも長く住む人にも居場所となる宿を守りたい。",
+      "output": "宿泊・地域交流を通じた公共的成果",
+      "one_off": "食材・宿の備品",
+      "flavor": "お帰り。今日の話は、食事のあとで聞こうか。",
+      "approval": "draft",
+      "performance_reference": {
+        "profile": "C2",
+        "template": "PT076",
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 10,
+        "count_character": 0
+      },
+      "resource_rename_review": "not_required_for_outputs"
+    },
+    {
+      "id": "C021",
+      "art_id": "A021",
+      "given_name": "陽菜乃",
+      "goal": "市民に必要な情報を毎朝届けたい。",
+      "output": "取材・放送で共有する生活情報",
+      "one_off": "広報用備品・消耗材",
+      "flavor": "おはよう、環都。今日の一番電車は定刻です。",
+      "approval": "draft",
+      "performance_reference": {
+        "profile": "C2",
+        "template": "PT009",
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 1,
+        "count_character": 0
+      },
+      "resource_rename_review": "not_required_for_outputs"
+    },
+    {
+      "id": "C045",
+      "art_id": "A045",
+      "given_name": "アメリア",
+      "goal": "翼や角などの違いで遊びを諦めない園を作りたい。",
+      "output": "地域の保育・福祉活動の成果",
+      "one_off": "希少な魔導教材の提供",
+      "flavor": "みんな違う遊び方でいい。いっしょに楽しめるなら。",
+      "approval": "draft",
+      "performance_reference": {
+        "profile": "C2",
+        "template": "PT022",
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 5,
+        "count_character": 0
+      },
+      "resource_rename_review": "required_if_renamed"
+    },
+    {
+      "id": "C125",
+      "art_id": "A125",
+      "given_name": "シエル",
+      "goal": "変わりゆく街の景色を後世に残したい。",
+      "output": "魔導撮影設備の動力供給",
+      "one_off": "希少な感光結晶の提供",
+      "flavor": "そのままでいて。明日には見られない景色かもしれない。",
+      "approval": "draft",
+      "performance_reference": {
+        "profile": "C2",
+        "template": "PT058",
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "REL",
+        "fixed_vp": 2,
+        "count_character": 0
+      },
+      "resource_rename_review": "required_if_renamed"
+    },
+    {
+      "id": "C058",
+      "art_id": "A058",
+      "given_name": "エヴァンジュ",
+      "goal": "異なる文化の人が互いの話を聞く場を作りたい。",
+      "output": "公開対話・文化活動の社会的成果",
+      "one_off": "催事の舞台設備・備品",
+      "flavor": "次は、まだ話していない方の声を聞きましょう。",
+      "approval": "draft",
+      "performance_reference": {
+        "profile": "C2",
+        "template": "PT032",
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 10,
+        "count_character": 0
+      },
+      "resource_rename_review": "not_required_for_outputs"
+    }
+  ]
+}

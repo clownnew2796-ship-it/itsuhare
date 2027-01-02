@@ -1,0 +1,946 @@
+{
+  "status": "draft_W2S3_isolated_semantic_correction",
+  "source_commit": "4987603cada97016dc174e20a26de72be6b08345",
+  "source_blobs": {
+    "w2s1": "3ec2ec9f7248979cd2b49006d13c0a0babd0fda6",
+    "audit": "45dccdbdc3a64fe11cc7ff7efc91ab2146588836",
+    "r2": "39870be6fa2618923169b3604a5c4fa3e1a239e7",
+    "r3": "d6bbf1a82392b996e2202021b736a2c48f822c96",
+    "romance": "88c13067503767fbe3b1ecc5461df76cc6780fd3"
+  },
+  "base": "W2S1 attributes and titles + R2 numbers",
+  "patches": [
+    {
+      "id": "C065",
+      "group": "A",
+      "template": "PT002",
+      "name": "夜晶撮影の観測士 イヴ",
+      "before": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "delta": {
+        "name": "夜晶探索の観測士 イヴ"
+      },
+      "reason": "撮影だけでなく現地採取を共同事業の主活動とする。"
+    },
+    {
+      "id": "C154",
+      "group": "A",
+      "template": "PT002",
+      "name": "星晶の観測員 ソフィア",
+      "before": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "delta": {
+        "name": "星晶採取の観測員 ソフィア"
+      },
+      "reason": "観測と採取を一体の調査活動として描く。"
+    },
+    {
+      "id": "C097",
+      "group": "A",
+      "template": "PT055",
+      "name": "晶鉱取引所の管理長 ガーネ",
+      "before": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 1,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2,
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "delta": {
+        "name": "晶鉱供給所の管理長 ガーネ"
+      },
+      "reason": "取引所ではなく魔力・星晶の供給設備を明示。"
+    },
+    {
+      "id": "C010",
+      "group": "B",
+      "template": "PT040",
+      "name": "巡回警らの警察官 夏帆",
+      "before": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "delta": {
+        "recycle": "KNOW"
+      },
+      "reason": "地域向け防犯講習。公務の私的流用を前提としない。"
+    },
+    {
+      "id": "C019",
+      "group": "B",
+      "template": "PT040",
+      "name": "交番の相談員 杏奈",
+      "before": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "delta": {
+        "recycle": "KNOW"
+      },
+      "reason": "防犯相談の知識提供。"
+    },
+    {
+      "id": "C023",
+      "group": "B",
+      "template": "PT035",
+      "name": "診療所のナース 紗良",
+      "before": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "MANA",
+        "fixed_vp": 1,
+        "count_character": 0
+      },
+      "delta": {
+        "recycle": "KNOW"
+      },
+      "reason": "看護技術の短期講習。"
+    },
+    {
+      "id": "C079",
+      "group": "B",
+      "template": "PT040",
+      "name": "鉄道案内の乗務員 フレア",
+      "before": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "delta": {
+        "recycle": "REN"
+      },
+      "reason": "交通案内の共同事業契約収入。"
+    },
+    {
+      "id": "C089",
+      "group": "B",
+      "template": "PT040",
+      "name": "夜会のバニーガール リリカ",
+      "before": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "delta": {
+        "recycle": "REN"
+      },
+      "reason": "会場運営による一時収益。"
+    },
+    {
+      "id": "C092",
+      "group": "B",
+      "template": "PT040",
+      "name": "劇場のバニーガール 桃香",
+      "before": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "delta": {
+        "recycle": "REN"
+      },
+      "reason": "劇場の接客事業収益。"
+    },
+    {
+      "id": "C128",
+      "group": "B",
+      "template": "PT061",
+      "name": "交易夜会のバニーガール ルージュ",
+      "before": {
+        "cost": {
+          "REN": 2,
+          "KNOW": 2,
+          "MAT": 1,
+          "MANA": 1
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 5,
+        "count_character": 0
+      },
+      "delta": {
+        "recycle": "REN"
+      },
+      "reason": "交易夜会の契約収益。"
+    },
+    {
+      "id": "C156",
+      "group": "B",
+      "template": "PT040",
+      "name": "街角の花屋 メリア",
+      "before": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "delta": {
+        "recycle": "MAT"
+      },
+      "reason": "花材・店舗備品の調達。"
+    },
+    {
+      "id": "C197",
+      "group": "B",
+      "template": "PT097",
+      "name": "星晶遺跡の女探偵 ミュラ",
+      "before": {
+        "cost": {
+          "REL": 7
+        },
+        "production": {},
+        "recycle": "MANA",
+        "fixed_vp": 12,
+        "count_character": 0
+      },
+      "delta": {
+        "recycle": "KNOW"
+      },
+      "reason": "遺跡調査の記録提供。"
+    },
+    {
+      "id": "C012",
+      "group": "C",
+      "template": "PT001",
+      "name": "工房写真の記録士 璃子",
+      "before": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "delta": {
+        "production": {
+          "KNOW": 1
+        }
+      },
+      "reason": "写真記録そのものを知識として提供。"
+    },
+    {
+      "id": "C018",
+      "group": "C",
+      "template": "PT008",
+      "name": "魔導救急のナース ミーナ",
+      "before": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 1,
+          "MANA": 2
+        },
+        "production": {
+          "REL": 2
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "delta": {
+        "production": {
+          "KNOW": 2
+        }
+      },
+      "reason": "救急医療の症例と研修知識。"
+    },
+    {
+      "id": "C022",
+      "group": "C",
+      "template": "PT083",
+      "name": "巡礼診療の聖女 聖良",
+      "before": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 2
+        },
+        "production": {
+          "REL": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 2,
+        "count_character": 0
+      },
+      "delta": {
+        "production": {
+          "KNOW": 2
+        }
+      },
+      "reason": "巡礼医療の症例記録と治療技術。固定2点維持。"
+    },
+    {
+      "id": "C070",
+      "group": "C",
+      "template": "PT044",
+      "name": "防災設備の消防士 セリス",
+      "before": {
+        "cost": {
+          "KNOW": 2
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "delta": {
+        "production": {
+          "KNOW": 1
+        }
+      },
+      "reason": "防災点検技術の共有。"
+    },
+    {
+      "id": "C188",
+      "group": "C",
+      "template": "PT058",
+      "name": "古文書修復の聖女 アリーナ",
+      "before": {
+        "cost": {
+          "REL": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "REL",
+        "fixed_vp": 2,
+        "count_character": 0
+      },
+      "delta": {
+        "production": {
+          "KNOW": 2
+        }
+      },
+      "reason": "修復された文書と保全技術の共有。"
+    },
+    {
+      "id": "C133",
+      "group": "D",
+      "template": "PT065",
+      "name": "遺跡宿の女主人 リュカ",
+      "before": {
+        "cost": {
+          "REL": 4
+        },
+        "production": {},
+        "recycle": "KNOW",
+        "fixed_vp": 6,
+        "count_character": 0
+      },
+      "delta": {
+        "cost": {
+          "MAT": 2,
+          "REN": 2
+        }
+      },
+      "reason": "宿の備品・運営費に置換。総費用4維持。"
+    },
+    {
+      "id": "C197",
+      "group": "D",
+      "template": "PT097",
+      "name": "星晶遺跡の女探偵 ミュラ",
+      "before": {
+        "cost": {
+          "REL": 7
+        },
+        "production": {},
+        "recycle": "MANA",
+        "fixed_vp": 12,
+        "count_character": 0
+      },
+      "delta": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 2,
+          "REN": 1,
+          "REL": 2
+        }
+      },
+      "reason": "調査機材・調査知識・運営費・保存晶材。総費用7維持。"
+    }
+  ],
+  "held": [
+    {
+      "id": "C004",
+      "name": "灯りの魔導職人 フィーネ",
+      "template": "PT002",
+      "before": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "delta": {
+        "production": {
+          "MANA": 1
+        }
+      },
+      "reason": "照明動力機器の供給。",
+      "status": "excluded_from_normal_variants_requires_explicit_review"
+    },
+    {
+      "id": "C015",
+      "name": "夜の融資相談員 ベルナ",
+      "template": "PT007",
+      "before": {
+        "cost": {
+          "MANA": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "delta": {
+        "production": {
+          "REN": 1
+        }
+      },
+      "reason": "融資・資金調達支援。",
+      "status": "excluded_from_normal_variants_requires_explicit_review"
+    },
+    {
+      "id": "C037",
+      "name": "潮路の会計士 ナミエ",
+      "template": "PT017",
+      "before": {
+        "cost": {
+          "MANA": 2,
+          "REL": 3,
+          "KNOW": 2
+        },
+        "production": {
+          "KNOW": 3
+        },
+        "recycle": "MANA",
+        "fixed_vp": 4,
+        "count_character": 0
+      },
+      "delta": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 2,
+          "REN": 3
+        },
+        "recycle": "KNOW"
+      },
+      "reason": "会計資料・事業費・執務環境。",
+      "status": "excluded_from_normal_variants_requires_explicit_review"
+    },
+    {
+      "id": "C045",
+      "name": "翼の園の先生 アメリア",
+      "template": "PT022",
+      "before": {
+        "cost": {
+          "MANA": 1,
+          "REN": 1,
+          "MAT": 3,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 5,
+        "count_character": 0
+      },
+      "delta": {
+        "recycle": "KNOW"
+      },
+      "reason": "保育技術の講習。",
+      "status": "excluded_from_normal_variants_requires_explicit_review"
+    },
+    {
+      "id": "C125",
+      "name": "街角を追う写真家 シエル",
+      "template": "PT058",
+      "before": {
+        "cost": {
+          "REL": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "REL",
+        "fixed_vp": 2,
+        "count_character": 0
+      },
+      "delta": {
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "KNOW"
+      },
+      "reason": "撮影記録と地域情報。",
+      "status": "excluded_from_normal_variants_requires_explicit_review"
+    },
+    {
+      "id": "C144",
+      "name": "潮風の宿の女将 カトレア",
+      "template": "PT076",
+      "before": {
+        "cost": {
+          "MAT": 2,
+          "REL": 1,
+          "MANA": 5
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 10,
+        "count_character": 0
+      },
+      "delta": {
+        "cost": {
+          "MAT": 3,
+          "MANA": 1,
+          "REN": 3,
+          "REL": 1
+        }
+      },
+      "reason": "宿の設備と運営費。",
+      "status": "excluded_from_normal_variants_requires_explicit_review"
+    },
+    {
+      "id": "C192",
+      "name": "工房支援の財務総監 クラリス",
+      "template": "PT092",
+      "before": {
+        "cost": {
+          "MANA": 2,
+          "REN": 2,
+          "MAT": 5,
+          "KNOW": 1
+        },
+        "production": {},
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 1
+      },
+      "delta": {
+        "recycle": "REN"
+      },
+      "reason": "金融事業の資金支援。R3/R3D/E側にも個別の互換検討が必要。",
+      "status": "excluded_from_normal_variants_requires_explicit_review"
+    }
+  ],
+  "variants": {
+    "S0": [],
+    "S3A": [
+      "A"
+    ],
+    "S3B": [
+      "B"
+    ],
+    "S3C": [
+      "C"
+    ],
+    "S3D": [
+      "D"
+    ],
+    "S3BCD": [
+      "B",
+      "C",
+      "D"
+    ],
+    "S3ALL": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ]
+  },
+  "stats": {
+    "S0": {
+      "cost": {
+        "MAT": 309,
+        "MANA": 206,
+        "KNOW": 207,
+        "REN": 170,
+        "REL": 122
+      },
+      "production": {
+        "MAT": 66,
+        "MANA": 58,
+        "KNOW": 51,
+        "REN": 40,
+        "REL": 47
+      },
+      "producer_count": {
+        "MAT": 37,
+        "MANA": 37,
+        "KNOW": 31,
+        "REN": 22,
+        "REL": 35
+      },
+      "recycle": {
+        "MAT": 53,
+        "MANA": 38,
+        "KNOW": 49,
+        "REN": 33,
+        "REL": 27
+      },
+      "changed_cards": 0,
+      "new_same_attribute_recycle_dominance_pairs": [],
+      "removed_same_attribute_recycle_dominance_pairs": []
+    },
+    "S3A": {
+      "cost": {
+        "MAT": 309,
+        "MANA": 206,
+        "KNOW": 207,
+        "REN": 170,
+        "REL": 122
+      },
+      "production": {
+        "MAT": 66,
+        "MANA": 58,
+        "KNOW": 51,
+        "REN": 40,
+        "REL": 47
+      },
+      "producer_count": {
+        "MAT": 37,
+        "MANA": 37,
+        "KNOW": 31,
+        "REN": 22,
+        "REL": 35
+      },
+      "recycle": {
+        "MAT": 53,
+        "MANA": 38,
+        "KNOW": 49,
+        "REN": 33,
+        "REL": 27
+      },
+      "changed_cards": 3,
+      "new_same_attribute_recycle_dominance_pairs": [],
+      "removed_same_attribute_recycle_dominance_pairs": []
+    },
+    "S3B": {
+      "cost": {
+        "MAT": 309,
+        "MANA": 206,
+        "KNOW": 207,
+        "REN": 170,
+        "REL": 122
+      },
+      "production": {
+        "MAT": 66,
+        "MANA": 58,
+        "KNOW": 51,
+        "REN": 40,
+        "REL": 47
+      },
+      "producer_count": {
+        "MAT": 37,
+        "MANA": 37,
+        "KNOW": 31,
+        "REN": 22,
+        "REL": 35
+      },
+      "recycle": {
+        "MAT": 54,
+        "MANA": 36,
+        "KNOW": 53,
+        "REN": 37,
+        "REL": 20
+      },
+      "changed_cards": 9,
+      "new_same_attribute_recycle_dominance_pairs": [],
+      "removed_same_attribute_recycle_dominance_pairs": []
+    },
+    "S3C": {
+      "cost": {
+        "MAT": 309,
+        "MANA": 206,
+        "KNOW": 207,
+        "REN": 170,
+        "REL": 122
+      },
+      "production": {
+        "MAT": 65,
+        "MANA": 55,
+        "KNOW": 59,
+        "REN": 40,
+        "REL": 43
+      },
+      "producer_count": {
+        "MAT": 36,
+        "MANA": 35,
+        "KNOW": 36,
+        "REN": 22,
+        "REL": 33
+      },
+      "recycle": {
+        "MAT": 53,
+        "MANA": 38,
+        "KNOW": 49,
+        "REN": 33,
+        "REL": 27
+      },
+      "changed_cards": 5,
+      "new_same_attribute_recycle_dominance_pairs": [],
+      "removed_same_attribute_recycle_dominance_pairs": []
+    },
+    "S3D": {
+      "cost": {
+        "MAT": 313,
+        "MANA": 206,
+        "KNOW": 209,
+        "REN": 173,
+        "REL": 113
+      },
+      "production": {
+        "MAT": 66,
+        "MANA": 58,
+        "KNOW": 51,
+        "REN": 40,
+        "REL": 47
+      },
+      "producer_count": {
+        "MAT": 37,
+        "MANA": 37,
+        "KNOW": 31,
+        "REN": 22,
+        "REL": 35
+      },
+      "recycle": {
+        "MAT": 53,
+        "MANA": 38,
+        "KNOW": 49,
+        "REN": 33,
+        "REL": 27
+      },
+      "changed_cards": 2,
+      "new_same_attribute_recycle_dominance_pairs": [],
+      "removed_same_attribute_recycle_dominance_pairs": []
+    },
+    "S3BCD": {
+      "cost": {
+        "MAT": 313,
+        "MANA": 206,
+        "KNOW": 209,
+        "REN": 173,
+        "REL": 113
+      },
+      "production": {
+        "MAT": 65,
+        "MANA": 55,
+        "KNOW": 59,
+        "REN": 40,
+        "REL": 43
+      },
+      "producer_count": {
+        "MAT": 36,
+        "MANA": 35,
+        "KNOW": 36,
+        "REN": 22,
+        "REL": 33
+      },
+      "recycle": {
+        "MAT": 54,
+        "MANA": 36,
+        "KNOW": 53,
+        "REN": 37,
+        "REL": 20
+      },
+      "changed_cards": 15,
+      "new_same_attribute_recycle_dominance_pairs": [],
+      "removed_same_attribute_recycle_dominance_pairs": []
+    },
+    "S3ALL": {
+      "cost": {
+        "MAT": 313,
+        "MANA": 206,
+        "KNOW": 209,
+        "REN": 173,
+        "REL": 113
+      },
+      "production": {
+        "MAT": 65,
+        "MANA": 55,
+        "KNOW": 59,
+        "REN": 40,
+        "REL": 43
+      },
+      "producer_count": {
+        "MAT": 36,
+        "MANA": 35,
+        "KNOW": 36,
+        "REN": 22,
+        "REL": 33
+      },
+      "recycle": {
+        "MAT": 54,
+        "MANA": 36,
+        "KNOW": 53,
+        "REN": 37,
+        "REL": 20
+      },
+      "changed_cards": 18,
+      "new_same_attribute_recycle_dominance_pairs": [],
+      "removed_same_attribute_recycle_dominance_pairs": []
+    }
+  },
+  "coverage": {
+    "new_priority_14": [
+      {
+        "id": "C012",
+        "status": "candidate"
+      },
+      {
+        "id": "C019",
+        "status": "candidate"
+      },
+      {
+        "id": "C022",
+        "status": "candidate"
+      },
+      {
+        "id": "C045",
+        "status": "held"
+      },
+      {
+        "id": "C065",
+        "status": "candidate"
+      },
+      {
+        "id": "C079",
+        "status": "candidate"
+      },
+      {
+        "id": "C128",
+        "status": "candidate"
+      },
+      {
+        "id": "C133",
+        "status": "candidate"
+      },
+      {
+        "id": "C144",
+        "status": "held"
+      },
+      {
+        "id": "C154",
+        "status": "candidate"
+      },
+      {
+        "id": "C156",
+        "status": "candidate"
+      },
+      {
+        "id": "C188",
+        "status": "candidate"
+      },
+      {
+        "id": "C192",
+        "status": "held"
+      },
+      {
+        "id": "C197",
+        "status": "candidate"
+      }
+    ],
+    "old21": "targeted corrections only; C057/C088/C157 etc remain context or review",
+    "distinct_normal_targets": 18,
+    "protected_targets": 7
+  },
+  "notes": "ID単位差分。共有テンプレートへの一括反映禁止。Aは名前のみで活動範囲の仮説明、B短期協力、C供給、D費用。各軸の総数は維持するが資源種・供給時期が変化。静的同属性同資源化優越はR2固定値のみ、実戦の強さではない。R3/R3D/Eと合成しない。保護対象の差分は独立候補、未承認。"
+}

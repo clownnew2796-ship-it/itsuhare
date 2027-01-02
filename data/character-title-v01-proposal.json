@@ -1,0 +1,3107 @@
+{
+  "status": "draft_title_strength_communication_overlay",
+  "base_commit": "5f0ba3ef0c581c44c9c54cde0079f92db2670f46",
+  "source_blobs": {
+    "pool": "f596011a497b11dc4eda61fae0cd0fea69191469",
+    "r2": "39870be6fa2618923169b3604a5c4fa3e1a239e7",
+    "r3": "d6bbf1a82392b996e2202021b736a2c48f822c96",
+    "occupation": "fd2fad18f4e014f15c06390516caf81d2ea3c195"
+  },
+  "policy": "肩書きは性能の役割・活動規模・条件を示す。強さランキング・レア度・勝率ではない。R2/R3差分は別表示。",
+  "records": [
+    {
+      "id": "C026",
+      "art_id": "A026",
+      "before": {
+        "name": "雪城 ユズキ",
+        "occupation": "陶芸家"
+      },
+      "proposal": {
+        "title": "晶器量産の工房長",
+        "given_name": "陶子",
+        "card_name": "晶器量産の工房長 陶子",
+        "occupation": "陶磁魔導具工房長",
+        "species": "人間",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT055",
+      "r2": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 1,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2,
+          "REL": 1
+        },
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "晶器を量産し魔力と秘宝を供給",
+      "approval": "draft"
+    },
+    {
+      "id": "C027",
+      "art_id": "A027",
+      "before": {
+        "name": "秋庭 リン",
+        "occupation": "数学講師"
+      },
+      "proposal": {
+        "title": "資材集積所の主任",
+        "given_name": "瑠羽",
+        "card_name": "資材集積所の主任 瑠羽",
+        "occupation": "資材集積所主任",
+        "species": "その他",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT012",
+      "r2": {
+        "cost": {
+          "REN": 2,
+          "MANA": 1,
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "集積所の仕分けと再配分で物資3",
+      "approval": "draft"
+    },
+    {
+      "id": "C029",
+      "art_id": "A029",
+      "before": {
+        "name": "水瀬 サラ",
+        "occupation": "飛行術講師"
+      },
+      "proposal": {
+        "title": "空輸資材の補給主任",
+        "given_name": "ルディア",
+        "card_name": "空輸資材の補給主任 ルディア",
+        "occupation": "空輸補給主任",
+        "species": "竜人",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT012",
+      "r2": {
+        "cost": {
+          "REN": 2,
+          "MANA": 1,
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "空輸便の資材調達で物資3",
+      "approval": "draft"
+    },
+    {
+      "id": "C031",
+      "art_id": "A031",
+      "before": {
+        "name": "白峰 リト",
+        "occupation": "使い魔訓練士"
+      },
+      "proposal": {
+        "title": "使い魔輸送隊の補給長",
+        "given_name": "フェルネ",
+        "card_name": "使い魔輸送隊の補給長 フェルネ",
+        "occupation": "使い魔輸送隊補給長",
+        "species": "エルフ",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT012",
+      "r2": {
+        "cost": {
+          "REN": 2,
+          "MANA": 1,
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "輸送隊の運用と物資の集約",
+      "approval": "draft"
+    },
+    {
+      "id": "C034",
+      "art_id": "A034",
+      "before": {
+        "name": "雪城 ミオ",
+        "occupation": "魔導灯職人"
+      },
+      "proposal": {
+        "title": "晶灯製造所の工房長",
+        "given_name": "灯里",
+        "card_name": "晶灯製造所の工房長 灯里",
+        "occupation": "魔導灯製造工房長",
+        "species": "人間",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT055",
+      "r2": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 1,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2,
+          "REL": 1
+        },
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "晶灯製造で魔力と余剰結晶を供給",
+      "approval": "draft"
+    },
+    {
+      "id": "C039",
+      "art_id": "A039",
+      "before": {
+        "name": "橘 リト",
+        "occupation": "船舶機関士"
+      },
+      "proposal": {
+        "title": "航路研究所の主任技師",
+        "given_name": "マリス",
+        "card_name": "航路研究所の主任技師 マリス",
+        "occupation": "航路研究技師",
+        "species": "天使",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT047",
+      "r2": {
+        "cost": {
+          "REN": 2,
+          "MAT": 4,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 3
+        },
+        "fixed_vp": 4,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "航路機関の研究と公開成果",
+      "approval": "draft"
+    },
+    {
+      "id": "C040",
+      "art_id": "A040",
+      "before": {
+        "name": "深海 アカリ",
+        "occupation": "交通案内員"
+      },
+      "proposal": {
+        "title": "環状物流網の整備総監",
+        "given_name": "紗綾",
+        "card_name": "環状物流網の整備総監 紗綾",
+        "occupation": "物流網整備総監",
+        "species": "人間",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT018",
+      "r2": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 1,
+          "REN": 2,
+          "KNOW": 2
+        },
+        "production": {
+          "MAT": 3
+        },
+        "fixed_vp": 4,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "物流の拡張で物資3と成果4点",
+      "approval": "draft"
+    },
+    {
+      "id": "C041",
+      "art_id": "A041",
+      "before": {
+        "name": "春原 カナデ",
+        "occupation": "時計職人"
+      },
+      "proposal": {
+        "title": "都市時報網の運営主任",
+        "given_name": "千歳",
+        "card_name": "都市時報網の運営主任 千歳",
+        "occupation": "時報網運営主任",
+        "species": "人間",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT087",
+      "r2": {
+        "cost": {
+          "KNOW": 4,
+          "MANA": 1,
+          "REN": 2
+        },
+        "production": {
+          "REN": 3
+        },
+        "fixed_vp": 4,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "都市の時報サービスで名声3と成果",
+      "approval": "draft"
+    },
+    {
+      "id": "C050",
+      "art_id": "A050",
+      "before": {
+        "name": "秋庭 カナデ",
+        "occupation": "舞台俳優"
+      },
+      "proposal": {
+        "title": "環都大劇場の座長",
+        "given_name": "ロゼッタ",
+        "card_name": "環都大劇場の座長 ロゼッタ",
+        "occupation": "劇場座長",
+        "species": "獣人",
+        "adult": true
+      },
+      "role_label": "固定成果",
+      "r2_template": "PT081",
+      "r2": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 2,
+          "MANA": 4,
+          "REN": 1,
+          "REL": 1
+        },
+        "production": {},
+        "fixed_vp": 11,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "大型公演の成果11点",
+      "approval": "draft"
+    },
+    {
+      "id": "C051",
+      "art_id": "A051",
+      "before": {
+        "name": "雨宮 ユズキ",
+        "occupation": "魔導灯職人"
+      },
+      "proposal": {
+        "title": "百灯祭の照明総監",
+        "given_name": "ユーネ",
+        "card_name": "百灯祭の照明総監 ユーネ",
+        "occupation": "祭典照明総監",
+        "species": "吸血鬼",
+        "adult": true
+      },
+      "role_label": "固定成果",
+      "r2_template": "PT026",
+      "r2": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 4,
+          "REN": 3,
+          "MANA": 1
+        },
+        "production": {},
+        "fixed_vp": 11,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "都市規模の灯りの祭典の成果",
+      "approval": "draft"
+    },
+    {
+      "id": "C053",
+      "art_id": "A053",
+      "before": {
+        "name": "藤波 リン",
+        "occupation": "船舶機関士"
+      },
+      "proposal": {
+        "title": "大航路開拓の総船長",
+        "given_name": "セレナ",
+        "card_name": "大航路開拓の総船長 セレナ",
+        "occupation": "航路開拓総船長",
+        "species": "吸血鬼",
+        "adult": true
+      },
+      "role_label": "固定成果",
+      "r2_template": "PT028",
+      "r2": {
+        "cost": {
+          "REN": 3,
+          "MANA": 3,
+          "MAT": 2,
+          "REL": 1
+        },
+        "production": {},
+        "fixed_vp": 11,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "新航路の開設による経済成果",
+      "approval": "draft"
+    },
+    {
+      "id": "C054",
+      "art_id": "A054",
+      "before": {
+        "name": "秋庭 アカリ",
+        "occupation": "使い魔訓練士"
+      },
+      "proposal": {
+        "title": "使い魔輸送網の総監",
+        "given_name": "瑠璃奈",
+        "card_name": "使い魔輸送網の総監 瑠璃奈",
+        "occupation": "使い魔輸送網総監",
+        "species": "人間",
+        "adult": true
+      },
+      "role_label": "固定成果",
+      "r2_template": "PT028",
+      "r2": {
+        "cost": {
+          "REN": 3,
+          "MANA": 3,
+          "MAT": 2,
+          "REL": 1
+        },
+        "production": {},
+        "fixed_vp": 11,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "都市規模の輸送網を整える成果",
+      "approval": "draft"
+    },
+    {
+      "id": "C056",
+      "art_id": "A056",
+      "before": {
+        "name": "橘 ユズキ",
+        "occupation": "生花店主"
+      },
+      "proposal": {
+        "title": "秘花庭園の主宰者",
+        "given_name": "フローラ",
+        "card_name": "秘花庭園の主宰者 フローラ",
+        "occupation": "秘花庭園主宰者",
+        "species": "悪魔",
+        "adult": true
+      },
+      "role_label": "固定成果",
+      "r2_template": "PT030",
+      "r2": {
+        "cost": {
+          "REL": 6
+        },
+        "production": {},
+        "fixed_vp": 10,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "秘宝6を希少植物保存と展示に投入",
+      "approval": "draft"
+    },
+    {
+      "id": "C097",
+      "art_id": "A097",
+      "before": {
+        "name": "夏目 リン",
+        "occupation": "市場仲買人"
+      },
+      "proposal": {
+        "title": "晶鉱取引所の管理長",
+        "given_name": "ガーネ",
+        "card_name": "晶鉱取引所の管理長 ガーネ",
+        "occupation": "晶鉱取引所管理長",
+        "species": "竜人",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT055",
+      "r2": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 1,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2,
+          "REL": 1
+        },
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "魔導燃料と結晶資源の供給拠点",
+      "approval": "draft"
+    },
+    {
+      "id": "C102",
+      "art_id": "A102",
+      "before": {
+        "name": "深海 サラ",
+        "occupation": "地質調査員"
+      },
+      "proposal": {
+        "title": "鉱業事業の広報主任",
+        "given_name": "志帆",
+        "card_name": "鉱業事業の広報主任 志帆",
+        "occupation": "鉱業広報主任",
+        "species": "人間",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT060",
+      "r2": {
+        "cost": {
+          "KNOW": 1,
+          "REN": 3,
+          "MAT": 1,
+          "MANA": 2
+        },
+        "production": {
+          "REN": 3
+        },
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "事業の信用と公開説明による名声",
+      "approval": "draft"
+    },
+    {
+      "id": "C106",
+      "art_id": "A106",
+      "before": {
+        "name": "月島 リン",
+        "occupation": "船舶機関士"
+      },
+      "proposal": {
+        "title": "環都航路の運航主任",
+        "given_name": "碧乃",
+        "card_name": "環都航路の運航主任 碧乃",
+        "occupation": "航路運航主任",
+        "species": "人間",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT060",
+      "r2": {
+        "cost": {
+          "KNOW": 1,
+          "REN": 3,
+          "MAT": 1,
+          "MANA": 2
+        },
+        "production": {
+          "REN": 3
+        },
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "安定した運航サービスの名声。産業所属",
+      "approval": "draft"
+    },
+    {
+      "id": "C110",
+      "art_id": "A110",
+      "before": {
+        "name": "白峰 シオン",
+        "occupation": "鉄道整備士"
+      },
+      "proposal": {
+        "title": "晶脈鉄道の開発総監",
+        "given_name": "アルネ",
+        "card_name": "晶脈鉄道の開発総監 アルネ",
+        "occupation": "晶脈鉄道開発総監",
+        "species": "エルフ",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT062",
+      "r2": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 3,
+          "REN": 1,
+          "REL": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REL": 3
+        },
+        "fixed_vp": 4,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "魔導鉄道で希少結晶を輸送し成果",
+      "approval": "draft"
+    },
+    {
+      "id": "C112",
+      "art_id": "A112",
+      "before": {
+        "name": "緑野 アカリ",
+        "occupation": "舞台俳優"
+      },
+      "proposal": {
+        "title": "巡回劇団の興行主任",
+        "given_name": "リラ",
+        "card_name": "巡回劇団の興行主任 リラ",
+        "occupation": "劇団興行主任",
+        "species": "人工生命体",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT060",
+      "r2": {
+        "cost": {
+          "KNOW": 1,
+          "REN": 3,
+          "MAT": 1,
+          "MANA": 2
+        },
+        "production": {
+          "REN": 3
+        },
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "継続的な公演による名声",
+      "approval": "draft"
+    },
+    {
+      "id": "C114",
+      "art_id": "A114",
+      "before": {
+        "name": "深海 ユズキ",
+        "occupation": "会計士"
+      },
+      "proposal": {
+        "title": "資材共同購買の主任",
+        "given_name": "美織",
+        "card_name": "資材共同購買の主任 美織",
+        "occupation": "資材共同購買主任",
+        "species": "獣人",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT012",
+      "r2": {
+        "cost": {
+          "REN": 2,
+          "MANA": 1,
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "工房の共同調達で物資を供給",
+      "approval": "draft"
+    },
+    {
+      "id": "C115",
+      "art_id": "A115",
+      "before": {
+        "name": "水瀬 カナデ",
+        "occupation": "生花店主"
+      },
+      "proposal": {
+        "title": "薬草資材園の管理長",
+        "given_name": "ハルネ",
+        "card_name": "薬草資材園の管理長 ハルネ",
+        "occupation": "薬草資材園管理長",
+        "species": "その他",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT084",
+      "r2": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 3,
+          "MANA": 2
+        },
+        "production": {
+          "MAT": 2,
+          "REL": 1
+        },
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "薬草と希少な魔導植物を供給",
+      "approval": "draft"
+    },
+    {
+      "id": "C117",
+      "art_id": "A117",
+      "before": {
+        "name": "水瀬 シオン",
+        "occupation": "植物学者"
+      },
+      "proposal": {
+        "title": "繊維植物園の育成主任",
+        "given_name": "イリス",
+        "card_name": "繊維植物園の育成主任 イリス",
+        "occupation": "繊維植物育成主任",
+        "species": "エルフ",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT012",
+      "r2": {
+        "cost": {
+          "REN": 2,
+          "MANA": 1,
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "繊維原料を大量に供給",
+      "approval": "draft"
+    },
+    {
+      "id": "C118",
+      "art_id": "A118",
+      "before": {
+        "name": "深海 ノエル",
+        "occupation": "考古学者"
+      },
+      "proposal": {
+        "title": "遺跡観光事業の統括者",
+        "given_name": "エルシア",
+        "card_name": "遺跡観光事業の統括者 エルシア",
+        "occupation": "遺跡観光事業統括者",
+        "species": "天使",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT087",
+      "r2": {
+        "cost": {
+          "KNOW": 4,
+          "MANA": 1,
+          "REN": 2
+        },
+        "production": {
+          "REN": 3
+        },
+        "fixed_vp": 4,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "調査知識を公開事業の名声と得点へ転換",
+      "approval": "draft"
+    },
+    {
+      "id": "C121",
+      "art_id": "A121",
+      "before": {
+        "name": "春原 ミオ",
+        "occupation": "幻術演出家"
+      },
+      "proposal": {
+        "title": "幻装工房の量産主任",
+        "given_name": "ネヴァ",
+        "card_name": "幻装工房の量産主任 ネヴァ",
+        "occupation": "幻装工房量産主任",
+        "species": "吸血鬼",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT018",
+      "r2": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 1,
+          "REN": 2,
+          "KNOW": 2
+        },
+        "production": {
+          "MAT": 3
+        },
+        "fixed_vp": 4,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "舞台・工房用具の供給と事業成果",
+      "approval": "draft"
+    },
+    {
+      "id": "C122",
+      "art_id": "A122",
+      "before": {
+        "name": "月島 ユズキ",
+        "occupation": "司書"
+      },
+      "proposal": {
+        "title": "魔導文庫の晶器管理長",
+        "given_name": "セフィ",
+        "card_name": "魔導文庫の晶器管理長 セフィ",
+        "occupation": "魔導文庫晶器管理長",
+        "species": "エルフ",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT055",
+      "r2": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 1,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2,
+          "REL": 1
+        },
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "文庫の晶器運用と結晶保全",
+      "approval": "draft"
+    },
+    {
+      "id": "C124",
+      "art_id": "A124",
+      "before": {
+        "name": "月島 アカリ",
+        "occupation": "銀行員"
+      },
+      "proposal": {
+        "title": "資材融通組合の主任",
+        "given_name": "奏恵",
+        "card_name": "資材融通組合の主任 奏恵",
+        "occupation": "資材融通組合主任",
+        "species": "人間",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT012",
+      "r2": {
+        "cost": {
+          "REN": 2,
+          "MANA": 1,
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "共同融通の運営で物資3",
+      "approval": "draft"
+    },
+    {
+      "id": "C127",
+      "art_id": "A127",
+      "before": {
+        "name": "白峰 アカリ",
+        "occupation": "生花店主"
+      },
+      "proposal": {
+        "title": "環都花市の運営主任",
+        "given_name": "花澄",
+        "card_name": "環都花市の運営主任 花澄",
+        "occupation": "花市運営主任",
+        "species": "竜人",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT060",
+      "r2": {
+        "cost": {
+          "KNOW": 1,
+          "REN": 3,
+          "MAT": 1,
+          "MANA": 2
+        },
+        "production": {
+          "REN": 3
+        },
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "市場規模の事業運営で名声3",
+      "approval": "draft"
+    },
+    {
+      "id": "C129",
+      "art_id": "A129",
+      "before": {
+        "name": "星川 リン",
+        "occupation": "写真家"
+      },
+      "proposal": {
+        "title": "星晶探査隊の記録主任",
+        "given_name": "リュネ",
+        "card_name": "星晶探査隊の記録主任 リュネ",
+        "occupation": "星晶探査記録主任",
+        "species": "獣人",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT062",
+      "r2": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 3,
+          "REN": 1,
+          "REL": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REL": 3
+        },
+        "fixed_vp": 4,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "探査記録に基づく結晶回収と公開成果",
+      "approval": "draft"
+    },
+    {
+      "id": "C134",
+      "art_id": "A134",
+      "before": {
+        "name": "春原 サラ",
+        "occupation": "植物学者"
+      },
+      "proposal": {
+        "title": "幻樹保全区の総監",
+        "given_name": "シェリカ",
+        "card_name": "幻樹保全区の総監 シェリカ",
+        "occupation": "幻樹保全総監",
+        "species": "獣人",
+        "adult": true
+      },
+      "role_label": "大型固定",
+      "r2_template": "PT066",
+      "r2": {
+        "cost": {
+          "REL": 7
+        },
+        "production": {},
+        "fixed_vp": 12,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "希少結晶を利用した保全区の完成12点",
+      "approval": "draft"
+    },
+    {
+      "id": "C135",
+      "art_id": "A135",
+      "before": {
+        "name": "遠山 ユズキ",
+        "occupation": "舞台俳優"
+      },
+      "proposal": {
+        "title": "秘宝劇場の芸術監督",
+        "given_name": "レイナ",
+        "card_name": "秘宝劇場の芸術監督 レイナ",
+        "occupation": "劇場芸術監督",
+        "species": "エルフ",
+        "adult": true
+      },
+      "role_label": "固定成果",
+      "r2_template": "PT067",
+      "r2": {
+        "cost": {
+          "REL": 6
+        },
+        "production": {},
+        "fixed_vp": 10,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "遺産を活用した公演・展示10点",
+      "approval": "draft"
+    },
+    {
+      "id": "C140",
+      "art_id": "A140",
+      "before": {
+        "name": "緑野 リン",
+        "occupation": "交通案内員"
+      },
+      "proposal": {
+        "title": "古層回廊の公開総監",
+        "given_name": "遥香",
+        "card_name": "古層回廊の公開総監 遥香",
+        "occupation": "遺跡回廊公開総監",
+        "species": "人間",
+        "adult": true
+      },
+      "role_label": "大型固定",
+      "r2_template": "PT072",
+      "r2": {
+        "cost": {
+          "REL": 7
+        },
+        "production": {},
+        "fixed_vp": 12,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "秘宝7を遺構公開に投入し12点",
+      "approval": "draft"
+    },
+    {
+      "id": "C141",
+      "art_id": "A141",
+      "before": {
+        "name": "秋庭 リト",
+        "occupation": "結界技師"
+      },
+      "proposal": {
+        "title": "千年結界の修復総監",
+        "given_name": "紫苑",
+        "card_name": "千年結界の修復総監 紫苑",
+        "occupation": "古層結界修復総監",
+        "species": "人間",
+        "adult": true
+      },
+      "role_label": "大型固定",
+      "r2_template": "PT073",
+      "r2": {
+        "cost": {
+          "REL": 7
+        },
+        "production": {},
+        "fixed_vp": 12,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "秘宝7による古層結界の保存12点",
+      "approval": "draft"
+    },
+    {
+      "id": "C142",
+      "art_id": "A142",
+      "before": {
+        "name": "雪城 リト",
+        "occupation": "放送司会者"
+      },
+      "proposal": {
+        "title": "環都大放送の制作総監",
+        "given_name": "ノエリア",
+        "card_name": "環都大放送の制作総監 ノエリア",
+        "occupation": "公共放送制作総監",
+        "species": "人工生命体",
+        "adult": true
+      },
+      "role_label": "固定成果",
+      "r2_template": "PT074",
+      "r2": {
+        "cost": {
+          "MAT": 5,
+          "MANA": 3,
+          "REN": 1
+        },
+        "production": {},
+        "fixed_vp": 11,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "都市全域の放送基盤完成11点",
+      "approval": "draft"
+    },
+    {
+      "id": "C145",
+      "art_id": "A145",
+      "before": {
+        "name": "花守 アンナ",
+        "occupation": "地質調査員"
+      },
+      "proposal": {
+        "title": "星晶鉱脈の保全主任",
+        "given_name": "ドリュア",
+        "card_name": "星晶鉱脈の保全主任 ドリュア",
+        "occupation": "星晶鉱脈保全主任",
+        "species": "竜人",
+        "adult": true
+      },
+      "role_label": "固定成果",
+      "r2_template": "PT077",
+      "r2": {
+        "cost": {
+          "REL": 6
+        },
+        "production": {},
+        "fixed_vp": 10,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "秘宝6を鉱脈保全に投入10点",
+      "approval": "draft"
+    },
+    {
+      "id": "C146",
+      "art_id": "A146",
+      "before": {
+        "name": "黒羽 ノエル",
+        "occupation": "気象研究員"
+      },
+      "proposal": {
+        "title": "気象観測網の事業総監",
+        "given_name": "ヴェスナ",
+        "card_name": "気象観測網の事業総監 ヴェスナ",
+        "occupation": "気象観測事業総監",
+        "species": "吸血鬼",
+        "adult": true
+      },
+      "role_label": "固定成果",
+      "r2_template": "PT078",
+      "r2": {
+        "cost": {
+          "MAT": 3,
+          "KNOW": 1,
+          "MANA": 1,
+          "REL": 1,
+          "REN": 2
+        },
+        "production": {},
+        "fixed_vp": 10,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "都市規模の予報サービス整備10点",
+      "approval": "draft"
+    },
+    {
+      "id": "C147",
+      "art_id": "A147",
+      "before": {
+        "name": "橘 シオン",
+        "occupation": "考古学者"
+      },
+      "proposal": {
+        "title": "環都遺産博の事業総監",
+        "given_name": "瑛美",
+        "card_name": "環都遺産博の事業総監 瑛美",
+        "occupation": "遺産博事業総監",
+        "species": "人間",
+        "adult": true
+      },
+      "role_label": "大型固定",
+      "r2_template": "PT079",
+      "r2": {
+        "cost": {
+          "REN": 4,
+          "MANA": 1,
+          "MAT": 5
+        },
+        "production": {},
+        "fixed_vp": 12,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "博覧事業の経済成果12点",
+      "approval": "draft"
+    },
+    {
+      "id": "C149",
+      "art_id": "A149",
+      "before": {
+        "name": "緑野 ノエル",
+        "occupation": "貿易商"
+      },
+      "proposal": {
+        "title": "大交易航路の商会長",
+        "given_name": "ゼルダ",
+        "card_name": "大交易航路の商会長 ゼルダ",
+        "occupation": "交易商会長",
+        "species": "竜人",
+        "adult": true
+      },
+      "role_label": "大型固定",
+      "r2_template": "PT091",
+      "r2": {
+        "cost": {
+          "MANA": 2,
+          "REN": 3,
+          "MAT": 2,
+          "KNOW": 2,
+          "REL": 1
+        },
+        "production": {},
+        "fixed_vp": 12,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "大規模交易網完成12点",
+      "approval": "draft"
+    },
+    {
+      "id": "C159",
+      "art_id": "A159",
+      "before": {
+        "name": "月島 アンナ",
+        "occupation": "財団総裁"
+      },
+      "proposal": {
+        "title": "晶石工房の技師",
+        "given_name": "マルネ",
+        "card_name": "晶石工房の技師 マルネ",
+        "occupation": "晶石工房技師",
+        "species": "竜人",
+        "adult": true
+      },
+      "role_label": "初動候補",
+      "r2_template": "PT002",
+      "r2": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 1
+        },
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "小規模の結晶加工で秘宝1。過大な財団総裁の肩書きを解消",
+      "approval": "draft"
+    },
+    {
+      "id": "C171",
+      "art_id": "A171",
+      "before": {
+        "name": "雪城 シオン",
+        "occupation": "生花店主"
+      },
+      "proposal": {
+        "title": "晶花栽培所の管理長",
+        "given_name": "ユフィ",
+        "card_name": "晶花栽培所の管理長 ユフィ",
+        "occupation": "晶花栽培所管理長",
+        "species": "その他",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT055",
+      "r2": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 1,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2,
+          "REL": 1
+        },
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "魔導栽培と結晶回収を行う供給拠点",
+      "approval": "draft"
+    },
+    {
+      "id": "C172",
+      "art_id": "A172",
+      "before": {
+        "name": "星川 シオン",
+        "occupation": "魔法薬師"
+      },
+      "proposal": {
+        "title": "薬材再生工房の主任",
+        "given_name": "アレシア",
+        "card_name": "薬材再生工房の主任 アレシア",
+        "occupation": "薬材再生工房主任",
+        "species": "天使",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT084",
+      "r2": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 3,
+          "MANA": 2
+        },
+        "production": {
+          "MAT": 2,
+          "REL": 1
+        },
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "薬材容器・原料再利用と結晶精製",
+      "approval": "draft"
+    },
+    {
+      "id": "C173",
+      "art_id": "A173",
+      "before": {
+        "name": "水瀬 アンナ",
+        "occupation": "建築士"
+      },
+      "proposal": {
+        "title": "共同建材工場の主任",
+        "given_name": "結乃",
+        "card_name": "共同建材工場の主任 結乃",
+        "occupation": "建材工場主任",
+        "species": "人間",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT012",
+      "r2": {
+        "cost": {
+          "REN": 2,
+          "MANA": 1,
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "建材生産を集約し物資3",
+      "approval": "draft"
+    },
+    {
+      "id": "C174",
+      "art_id": "A174",
+      "before": {
+        "name": "森崎 アカリ",
+        "occupation": "数学講師"
+      },
+      "proposal": {
+        "title": "晶材加工所の主任技師",
+        "given_name": "ネリス",
+        "card_name": "晶材加工所の主任技師 ネリス",
+        "occupation": "晶材加工主任技師",
+        "species": "人工生命体",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT084",
+      "r2": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 3,
+          "MANA": 2
+        },
+        "production": {
+          "MAT": 2,
+          "REL": 1
+        },
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "数理制御加工で物資と秘宝を供給",
+      "approval": "draft"
+    },
+    {
+      "id": "C177",
+      "art_id": "A177",
+      "before": {
+        "name": "日向 リト",
+        "occupation": "交通案内員"
+      },
+      "proposal": {
+        "title": "晶材輸送網の補給長",
+        "given_name": "フィオナ",
+        "card_name": "晶材輸送網の補給長 フィオナ",
+        "occupation": "晶材輸送補給長",
+        "species": "天使",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT084",
+      "r2": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 3,
+          "MANA": 2
+        },
+        "production": {
+          "MAT": 2,
+          "REL": 1
+        },
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "輸送網で物資と希少結晶を供給",
+      "approval": "draft"
+    },
+    {
+      "id": "C182",
+      "art_id": "A182",
+      "before": {
+        "name": "月島 サラ",
+        "occupation": "旅館経営者"
+      },
+      "proposal": {
+        "title": "星晶宿場の探査主任",
+        "given_name": "ルセラ",
+        "card_name": "星晶宿場の探査主任 ルセラ",
+        "occupation": "宿場探査主任",
+        "species": "天使",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT062",
+      "r2": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 3,
+          "REN": 1,
+          "REL": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REL": 3
+        },
+        "fixed_vp": 4,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "探査者の宿場を運用し結晶回収と成果",
+      "approval": "draft"
+    },
+    {
+      "id": "C183",
+      "art_id": "A183",
+      "before": {
+        "name": "橘 ノエル",
+        "occupation": "魔法薬師"
+      },
+      "proposal": {
+        "title": "治癒術研究所の主任",
+        "given_name": "アナベル",
+        "card_name": "治癒術研究所の主任 アナベル",
+        "occupation": "治癒術研究主任",
+        "species": "エルフ",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT017",
+      "r2": {
+        "cost": {
+          "MANA": 2,
+          "REL": 3,
+          "KNOW": 2
+        },
+        "production": {
+          "KNOW": 3
+        },
+        "fixed_vp": 4,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "薬学研究による知識3と成果4点",
+      "approval": "draft"
+    },
+    {
+      "id": "C187",
+      "art_id": "A187",
+      "before": {
+        "name": "朝凪 シオン",
+        "occupation": "放送司会者"
+      },
+      "proposal": {
+        "title": "環都広報局の番組主任",
+        "given_name": "晴乃",
+        "card_name": "環都広報局の番組主任 晴乃",
+        "occupation": "広報番組主任",
+        "species": "人間",
+        "adult": true
+      },
+      "role_label": "拡大型",
+      "r2_template": "PT060",
+      "r2": {
+        "cost": {
+          "KNOW": 1,
+          "REN": 3,
+          "MAT": 1,
+          "MANA": 2
+        },
+        "production": {
+          "REN": 3
+        },
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "継続放送による名声3",
+      "approval": "draft"
+    },
+    {
+      "id": "C189",
+      "art_id": "A189",
+      "before": {
+        "name": "水瀬 アカリ",
+        "occupation": "気象研究員"
+      },
+      "proposal": {
+        "title": "環都防災予報の総監",
+        "given_name": "オルティア",
+        "card_name": "環都防災予報の総監 オルティア",
+        "occupation": "防災予報事業総監",
+        "species": "人工生命体",
+        "adult": true
+      },
+      "role_label": "固定成果",
+      "r2_template": "PT089",
+      "r2": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 4,
+          "MANA": 1,
+          "REN": 2
+        },
+        "production": {},
+        "fixed_vp": 11,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "観測網整備の事業成果11点",
+      "approval": "draft"
+    },
+    {
+      "id": "C190",
+      "art_id": "A190",
+      "before": {
+        "name": "星川 サラ",
+        "occupation": "舞台俳優"
+      },
+      "proposal": {
+        "title": "舞台芸術研究会の座長",
+        "given_name": "真琴",
+        "card_name": "舞台芸術研究会の座長 真琴",
+        "occupation": "舞台芸術研究座長",
+        "species": "人間",
+        "adult": true
+      },
+      "role_label": "固定成果",
+      "r2_template": "PT090",
+      "r2": {
+        "cost": {
+          "MAT": 3,
+          "REN": 1,
+          "KNOW": 3,
+          "MANA": 1
+        },
+        "production": {},
+        "fixed_vp": 10,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "舞台技術を研究・公開した成果10点",
+      "approval": "draft"
+    },
+    {
+      "id": "C191",
+      "art_id": "A191",
+      "before": {
+        "name": "黒羽 アカリ",
+        "occupation": "魔導灯職人"
+      },
+      "proposal": {
+        "title": "環都照明事業の総監",
+        "given_name": "レオナ",
+        "card_name": "環都照明事業の総監 レオナ",
+        "occupation": "都市照明事業総監",
+        "species": "獣人",
+        "adult": true
+      },
+      "role_label": "大型固定",
+      "r2_template": "PT091",
+      "r2": {
+        "cost": {
+          "MANA": 2,
+          "REN": 3,
+          "MAT": 2,
+          "KNOW": 2,
+          "REL": 1
+        },
+        "production": {},
+        "fixed_vp": 12,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "都市規模の照明事業完成12点",
+      "approval": "draft"
+    },
+    {
+      "id": "C194",
+      "art_id": "A194",
+      "before": {
+        "name": "黒羽 リン",
+        "occupation": "市場仲買人"
+      },
+      "proposal": {
+        "title": "中央市場再編の事業総監",
+        "given_name": "柚葉",
+        "card_name": "中央市場再編の事業総監 柚葉",
+        "occupation": "中央市場事業総監",
+        "species": "人間",
+        "adult": true
+      },
+      "role_label": "固定成果",
+      "r2_template": "PT094",
+      "r2": {
+        "cost": {
+          "MAT": 1,
+          "REN": 3,
+          "MANA": 2,
+          "KNOW": 1,
+          "REL": 1
+        },
+        "production": {},
+        "fixed_vp": 10,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "大市場の再整備による成果10点",
+      "approval": "draft"
+    },
+    {
+      "id": "C195",
+      "art_id": "A195",
+      "before": {
+        "name": "秋庭 ユズキ",
+        "occupation": "鉄道整備士"
+      },
+      "proposal": {
+        "title": "古層鉄道の復元総監",
+        "given_name": "クロエ",
+        "card_name": "古層鉄道の復元総監 クロエ",
+        "occupation": "歴史鉄道復元総監",
+        "species": "竜人",
+        "adult": true
+      },
+      "role_label": "固定成果",
+      "r2_template": "PT095",
+      "r2": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 5,
+          "REL": 1
+        },
+        "production": {},
+        "fixed_vp": 10,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "歴史的路線を復元・公開する成果10点",
+      "approval": "draft"
+    },
+    {
+      "id": "C197",
+      "art_id": "A197",
+      "before": {
+        "name": "日向 サラ",
+        "occupation": "地質調査員"
+      },
+      "proposal": {
+        "title": "星晶遺跡の発掘総監",
+        "given_name": "ミュラ",
+        "card_name": "星晶遺跡の発掘総監 ミュラ",
+        "occupation": "星晶遺跡発掘総監",
+        "species": "獣人",
+        "adult": true
+      },
+      "role_label": "大型固定",
+      "r2_template": "PT097",
+      "r2": {
+        "cost": {
+          "REL": 7
+        },
+        "production": {},
+        "fixed_vp": 12,
+        "count_character": 0
+      },
+      "r3_effect": null,
+      "reason": "秘宝7を保存・公開に投入し12点",
+      "approval": "draft"
+    }
+  ],
+  "classification": [
+    {
+      "id": "C001",
+      "name": "日向 リン",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C002",
+      "name": "白峰 ミオ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C003",
+      "name": "思い出の時計職人 ミレナ",
+      "role_label": "初動候補",
+      "status": "prior_proposal",
+      "note": "既存代表の名称は保持"
+    },
+    {
+      "id": "C004",
+      "name": "灯りの魔導職人 フィーネ",
+      "role_label": "初動候補",
+      "status": "prior_proposal",
+      "note": "既存代表の名称は保持"
+    },
+    {
+      "id": "C005",
+      "name": "備品係のメイド こよみ",
+      "role_label": "初動候補",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C006",
+      "name": "黒羽 ユズキ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C007",
+      "name": "異種族の仕立師 紬希",
+      "role_label": "標準",
+      "status": "prior_proposal",
+      "note": "既存代表の名称は保持"
+    },
+    {
+      "id": "C008",
+      "name": "雨宮 リン",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C009",
+      "name": "花守 ノエル",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C010",
+      "name": "朝凪 アンナ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C011",
+      "name": "風車の魔導技師 風音",
+      "role_label": "初動候補",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C012",
+      "name": "雪城 アンナ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C013",
+      "name": "緑野 アンナ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C014",
+      "name": "古層の測量士 澪那",
+      "role_label": "初動候補",
+      "status": "prior_proposal",
+      "note": "既存代表の名称は保持"
+    },
+    {
+      "id": "C015",
+      "name": "夜の融資相談員 ベルナ",
+      "role_label": "初動候補",
+      "status": "prior_proposal",
+      "note": "既存代表の名称は保持"
+    },
+    {
+      "id": "C016",
+      "name": "緑野 カナデ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C017",
+      "name": "月島 カナデ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C018",
+      "name": "魔導救急のナース ミーナ",
+      "role_label": "標準",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C019",
+      "name": "夏目 ノエル",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C020",
+      "name": "雨宮 サラ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C021",
+      "name": "朝風のラジオ娘 陽菜乃",
+      "role_label": "初動候補",
+      "status": "prior_proposal",
+      "note": "既存代表の名称は保持"
+    },
+    {
+      "id": "C022",
+      "name": "森崎 シオン",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C023",
+      "name": "診療所のナース 紗良",
+      "role_label": "初動候補",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C024",
+      "name": "夏目 サラ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C025",
+      "name": "循環資材工場の主任 ブリナ",
+      "role_label": "高出力",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C026",
+      "name": "晶器量産の工房長 陶子",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C027",
+      "name": "資材集積所の主任 瑠羽",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C028",
+      "name": "深海 ミオ",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C029",
+      "name": "空輸資材の補給主任 ルディア",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C030",
+      "name": "大魔導炉の開発主任 ラウネ",
+      "role_label": "高出力",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C031",
+      "name": "使い魔輸送隊の補給長 フェルネ",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C032",
+      "name": "晶炉の研究技師 ネリア",
+      "role_label": "拡大型",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C033",
+      "name": "夜晶の鑑定士 セラフィナ",
+      "role_label": "標準",
+      "status": "prior_proposal",
+      "note": "既存代表の名称は保持"
+    },
+    {
+      "id": "C034",
+      "name": "晶灯製造所の工房長 灯里",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C035",
+      "name": "港湾管制官 ノアリス",
+      "role_label": "標準",
+      "status": "prior_proposal",
+      "note": "既存代表の名称は保持"
+    },
+    {
+      "id": "C036",
+      "name": "始発の機関技師 エルネ",
+      "role_label": "標準",
+      "status": "prior_proposal",
+      "note": "既存代表の名称は保持"
+    },
+    {
+      "id": "C037",
+      "name": "潮路の会計士 ナミエ",
+      "role_label": "拡大型",
+      "status": "prior_proposal",
+      "note": "既存代表の名称は保持"
+    },
+    {
+      "id": "C038",
+      "name": "夏目 シオン",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C039",
+      "name": "航路研究所の主任技師 マリス",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C040",
+      "name": "環状物流網の整備総監 紗綾",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C041",
+      "name": "都市時報網の運営主任 千歳",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C042",
+      "name": "花守 サラ",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C043",
+      "name": "風間 アカリ",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C044",
+      "name": "森崎 ノエル",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C045",
+      "name": "翼の園の先生 アメリア",
+      "role_label": "標準",
+      "status": "prior_proposal",
+      "note": "既存代表の名称は保持"
+    },
+    {
+      "id": "C046",
+      "name": "橘 アカリ",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C047",
+      "name": "遠山 サラ",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C048",
+      "name": "春原 アカリ",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C049",
+      "name": "小さな遺物館の案内人 穂乃",
+      "role_label": "標準",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C050",
+      "name": "環都大劇場の座長 ロゼッタ",
+      "role_label": "固定成果",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C051",
+      "name": "百灯祭の照明総監 ユーネ",
+      "role_label": "固定成果",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C052",
+      "name": "古層文庫の司書 ヴェリナ",
+      "role_label": "標準",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C053",
+      "name": "大航路開拓の総船長 セレナ",
+      "role_label": "固定成果",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C054",
+      "name": "使い魔輸送網の総監 瑠璃奈",
+      "role_label": "固定成果",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C055",
+      "name": "雪城 ノエル",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C056",
+      "name": "秘花庭園の主宰者 フローラ",
+      "role_label": "固定成果",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C057",
+      "name": "地域医療の総看護師長 フェリカ",
+      "role_label": "固定成果",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C058",
+      "name": "対話の司会者 エヴァンジュ",
+      "role_label": "固定成果",
+      "status": "prior_proposal",
+      "note": "既存代表の名称は保持"
+    },
+    {
+      "id": "C059",
+      "name": "環都研究会の議長 琴葉",
+      "role_label": "属性倍率",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C060",
+      "name": "工房連盟の代表 マルヴァ",
+      "role_label": "所属倍率",
+      "status": "prior_proposal",
+      "note": "既存代表の名称は保持"
+    },
+    {
+      "id": "C061",
+      "name": "深海 リト",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C062",
+      "name": "雪城 カナデ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C063",
+      "name": "花守 リト",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C064",
+      "name": "深海 アンナ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C065",
+      "name": "花守 アカリ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C066",
+      "name": "星待ちの観測員 リシア",
+      "role_label": "初動候補",
+      "status": "prior_proposal",
+      "note": "既存代表の名称は保持"
+    },
+    {
+      "id": "C067",
+      "name": "春原 アンナ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C068",
+      "name": "秋庭 ミオ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C069",
+      "name": "橘 リン",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C070",
+      "name": "防災設備の消防士 セリス",
+      "role_label": "初動候補",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C071",
+      "name": "森崎 サラ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C072",
+      "name": "花守 ユズキ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C073",
+      "name": "春原 ノエル",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C074",
+      "name": "藤波 カナデ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C075",
+      "name": "魔導屋敷のメイド 鈴乃",
+      "role_label": "初動候補",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C076",
+      "name": "翼ある修理士 ユリエ",
+      "role_label": "標準",
+      "status": "prior_proposal",
+      "note": "既存代表の名称は保持"
+    },
+    {
+      "id": "C077",
+      "name": "春原 シオン",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C078",
+      "name": "藤波 アカリ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C079",
+      "name": "風間 ミオ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C080",
+      "name": "朝凪 サラ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C081",
+      "name": "魔導鉄道の整備士 茉帆",
+      "role_label": "初動候補",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C082",
+      "name": "花守 ミオ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C083",
+      "name": "雪城 リン",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C084",
+      "name": "遠山 リン",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C085",
+      "name": "月島 リト",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C086",
+      "name": "藤波 リト",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C087",
+      "name": "星川 カナデ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C088",
+      "name": "魔導消防隊の機関員 梢",
+      "role_label": "初動候補",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C089",
+      "name": "緑野 ミオ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C090",
+      "name": "水瀬 ノエル",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C091",
+      "name": "雨宮 リト",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C092",
+      "name": "星川 アンナ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C093",
+      "name": "衣装室のメイド ローネ",
+      "role_label": "初動候補",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C094",
+      "name": "夏目 ユズキ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C095",
+      "name": "風間 ノエル",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C096",
+      "name": "藤波 ユズキ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C097",
+      "name": "晶鉱取引所の管理長 ガーネ",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C098",
+      "name": "星図解析官 オルカ",
+      "role_label": "拡大型",
+      "status": "prior_proposal",
+      "note": "既存代表の名称は保持"
+    },
+    {
+      "id": "C099",
+      "name": "共鳴研究の主任 理緒",
+      "role_label": "参照生産",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C100",
+      "name": "深海 リン",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C101",
+      "name": "月島 シオン",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C102",
+      "name": "鉱業事業の広報主任 志帆",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C103",
+      "name": "月島 ミオ",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C104",
+      "name": "風間 ユズキ",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C105",
+      "name": "黒羽 シオン",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C106",
+      "name": "環都航路の運航主任 碧乃",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C107",
+      "name": "工房網の設計者 アニカ",
+      "role_label": "参照生産",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C108",
+      "name": "秋庭 シオン",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C109",
+      "name": "黒羽 リト",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C110",
+      "name": "晶脈鉄道の開発総監 アルネ",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C111",
+      "name": "白峰 ノエル",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C112",
+      "name": "巡回劇団の興行主任 リラ",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C113",
+      "name": "日向 カナデ",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C114",
+      "name": "資材共同購買の主任 美織",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C115",
+      "name": "薬草資材園の管理長 ハルネ",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C116",
+      "name": "風間 サラ",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C117",
+      "name": "繊維植物園の育成主任 イリス",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C118",
+      "name": "遺跡観光事業の統括者 エルシア",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C119",
+      "name": "空路の魔導探査士 ルフナ",
+      "role_label": "拡大型",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C120",
+      "name": "藤波 アンナ",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C121",
+      "name": "幻装工房の量産主任 ネヴァ",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C122",
+      "name": "魔導文庫の晶器管理長 セフィ",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C123",
+      "name": "鉱脈調査の主任 ドリア",
+      "role_label": "拡大型",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C124",
+      "name": "資材融通組合の主任 奏恵",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C125",
+      "name": "街角を追う写真家 シエル",
+      "role_label": "標準",
+      "status": "prior_proposal",
+      "note": "既存代表の名称は保持"
+    },
+    {
+      "id": "C126",
+      "name": "緑野 ユズキ",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C127",
+      "name": "環都花市の運営主任 花澄",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C128",
+      "name": "雪城 アカリ",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C129",
+      "name": "星晶探査隊の記録主任 リュネ",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C130",
+      "name": "古層文化の継承者 ヴァリス",
+      "role_label": "属性倍率",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C131",
+      "name": "森崎 リト",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C132",
+      "name": "森崎 ミオ",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C133",
+      "name": "遺跡宿の女主人 リュカ",
+      "role_label": "標準",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C134",
+      "name": "幻樹保全区の総監 シェリカ",
+      "role_label": "大型固定",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C135",
+      "name": "秘宝劇場の芸術監督 レイナ",
+      "role_label": "固定成果",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C136",
+      "name": "白峰 アンナ",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C137",
+      "name": "風間 リン",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C138",
+      "name": "百年種子庫の学者 若葉",
+      "role_label": "固定成果",
+      "status": "prior_proposal",
+      "note": "既存代表の名称は保持"
+    },
+    {
+      "id": "C139",
+      "name": "春原 リト",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C140",
+      "name": "古層回廊の公開総監 遥香",
+      "role_label": "大型固定",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C141",
+      "name": "千年結界の修復総監 紫苑",
+      "role_label": "大型固定",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C142",
+      "name": "環都大放送の制作総監 ノエリア",
+      "role_label": "固定成果",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C143",
+      "name": "都市事業の総監 レナータ",
+      "role_label": "属性倍率",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C144",
+      "name": "潮風の宿の女将 カトレア",
+      "role_label": "固定成果",
+      "status": "prior_proposal",
+      "note": "既存代表の名称は保持"
+    },
+    {
+      "id": "C145",
+      "name": "星晶鉱脈の保全主任 ドリュア",
+      "role_label": "固定成果",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C146",
+      "name": "気象観測網の事業総監 ヴェスナ",
+      "role_label": "固定成果",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C147",
+      "name": "環都遺産博の事業総監 瑛美",
+      "role_label": "大型固定",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C148",
+      "name": "環都の結界主任 イレーネ",
+      "role_label": "所属倍率",
+      "status": "prior_proposal",
+      "note": "既存代表の名称は保持"
+    },
+    {
+      "id": "C149",
+      "name": "大交易航路の商会長 ゼルダ",
+      "role_label": "大型固定",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C150",
+      "name": "臨床研究の看護師 美澄",
+      "role_label": "固定成果",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C151",
+      "name": "黒羽 ミオ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C152",
+      "name": "雨宮 アンナ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C153",
+      "name": "日向 ユズキ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C154",
+      "name": "遠山 リト",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C155",
+      "name": "夏目 カナデ",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C156",
+      "name": "朝凪 ノエル",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C157",
+      "name": "魔導ポンプの消防士 燈子",
+      "role_label": "初動候補",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C158",
+      "name": "日向 アカリ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C159",
+      "name": "晶石工房の技師 マルネ",
+      "role_label": "初動候補",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C160",
+      "name": "日向 シオン",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C161",
+      "name": "白峰 リン",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C162",
+      "name": "森崎 アンナ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C163",
+      "name": "共同館のメイド 日和",
+      "role_label": "初動候補",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C164",
+      "name": "森崎 ユズキ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C165",
+      "name": "月島 ノエル",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C166",
+      "name": "夏目 アカリ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C167",
+      "name": "水瀬 ミオ",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C168",
+      "name": "夜勤のメイド ノクタ",
+      "role_label": "初動候補",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C169",
+      "name": "藤波 ミオ",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C170",
+      "name": "水瀬 リン",
+      "role_label": "初動候補",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C171",
+      "name": "晶花栽培所の管理長 ユフィ",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C172",
+      "name": "薬材再生工房の主任 アレシア",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C173",
+      "name": "共同建材工場の主任 結乃",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C174",
+      "name": "晶材加工所の主任技師 ネリス",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C175",
+      "name": "日向 ミオ",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C176",
+      "name": "森崎 リン",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C177",
+      "name": "晶材輸送網の補給長 フィオナ",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C178",
+      "name": "水瀬 ユズキ",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C179",
+      "name": "遺構調査の橋梁技師 由良",
+      "role_label": "標準",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C180",
+      "name": "白峰 カナデ",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C181",
+      "name": "深海 シオン",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C182",
+      "name": "星晶宿場の探査主任 ルセラ",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C183",
+      "name": "治癒術研究所の主任 アナベル",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C184",
+      "name": "火災調査の消防士 イリナ",
+      "role_label": "標準",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C185",
+      "name": "秋庭 ノエル",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C186",
+      "name": "訪問看護の責任者 エリサ",
+      "role_label": "標準",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C187",
+      "name": "環都広報局の番組主任 晴乃",
+      "role_label": "拡大型",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C188",
+      "name": "花守 カナデ",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C189",
+      "name": "環都防災予報の総監 オルティア",
+      "role_label": "固定成果",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C190",
+      "name": "舞台芸術研究会の座長 真琴",
+      "role_label": "固定成果",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C191",
+      "name": "環都照明事業の総監 レオナ",
+      "role_label": "大型固定",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C192",
+      "name": "工房支援の財務総監 クラリス",
+      "role_label": "属性倍率",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C193",
+      "name": "星晶博覧会の総監 ミレイア",
+      "role_label": "大型固定",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C194",
+      "name": "中央市場再編の事業総監 柚葉",
+      "role_label": "固定成果",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C195",
+      "name": "古層鉄道の復元総監 クロエ",
+      "role_label": "固定成果",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C196",
+      "name": "学術院のメイド長 エレナ",
+      "role_label": "所属倍率",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C197",
+      "name": "星晶遺跡の発掘総監 ミュラ",
+      "role_label": "大型固定",
+      "status": "new_title_proposal",
+      "note": null
+    },
+    {
+      "id": "C198",
+      "name": "古代遺産の鑑定総監 珠紀",
+      "role_label": "大型固定",
+      "status": "prior_proposal",
+      "note": null
+    },
+    {
+      "id": "C199",
+      "name": "朝凪 ユズキ",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    },
+    {
+      "id": "C200",
+      "name": "夏目 リト",
+      "role_label": "標準",
+      "status": "unreviewed_placeholder",
+      "note": null
+    }
+  ],
+  "checks": {
+    "records": 51,
+    "prior": 54,
+    "reviewed_proposal_ids": 105,
+    "remaining": 95,
+    "priority_cards": 73,
+    "priority_covered": 73,
+    "unique_candidate_given_names_including_leaders": 115,
+    "display_names_unique": 210,
+    "job_counts": {
+      "メイド": 6,
+      "消防士": 4,
+      "看護師": 5
+    }
+  }
+}

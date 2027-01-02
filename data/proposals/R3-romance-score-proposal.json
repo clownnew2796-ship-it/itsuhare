@@ -1,0 +1,569 @@
+{
+  "status": "draft_romance_score_experiment_not_for_runtime",
+  "base_commit": "2178b4f338343e0dda2554438cb955b538d37753",
+  "base_profile": "R3ABC",
+  "source_blobs": {
+    "r2": "39870be6fa2618923169b3604a5c4fa3e1a239e7",
+    "r3": "d6bbf1a82392b996e2202021b736a2c48f822c96",
+    "roster": "cbced80ca9858b4f0c71da0b984ce04360ac0570",
+    "pool": "f596011a497b11dc4eda61fae0cd0fea69191469"
+  },
+  "attribute_patches": [
+    {
+      "card_id": "C059",
+      "template_id": "PT033",
+      "attribute": "学術",
+      "before": {
+        "cost": {
+          "KNOW": 4,
+          "MANA": 2,
+          "REN": 1
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "after": {
+        "cost": {
+          "KNOW": 4,
+          "MANA": 2,
+          "REN": 1
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "baseline_effect": {
+        "kind": "attribute_score",
+        "attribute": "学術",
+        "per": 2,
+        "cap": 14
+      },
+      "cap21_effect": {
+        "kind": "attribute_score",
+        "attribute": "学術",
+        "per": 3,
+        "cap": 21
+      },
+      "uncapped_effect": {
+        "kind": "attribute_score",
+        "attribute": "学術",
+        "per": 3,
+        "cap": null
+      },
+      "current_name": "環都研究会の議長 琴葉",
+      "proposed_title": "環都の大賢者 琴葉"
+    },
+    {
+      "card_id": "C143",
+      "template_id": "PT075",
+      "attribute": "経済",
+      "before": {
+        "cost": {
+          "REN": 4,
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "after": {
+        "cost": {
+          "REN": 4,
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "baseline_effect": {
+        "kind": "attribute_score",
+        "attribute": "経済",
+        "per": 2,
+        "cap": 14
+      },
+      "cap21_effect": {
+        "kind": "attribute_score",
+        "attribute": "経済",
+        "per": 3,
+        "cap": 21
+      },
+      "uncapped_effect": {
+        "kind": "attribute_score",
+        "attribute": "経済",
+        "per": 3,
+        "cap": null
+      },
+      "current_name": "都市事業の総監 レナータ",
+      "proposed_title": "大交易圏の盟主 レナータ"
+    },
+    {
+      "card_id": "C130",
+      "template_id": "PT063",
+      "attribute": "社会",
+      "before": {
+        "cost": {
+          "REL": 6,
+          "KNOW": 1
+        },
+        "production": {},
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "after": {
+        "cost": {
+          "REL": 6,
+          "KNOW": 1
+        },
+        "production": {},
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "baseline_effect": {
+        "kind": "attribute_score",
+        "attribute": "社会",
+        "per": 2,
+        "cap": 14
+      },
+      "cap21_effect": {
+        "kind": "attribute_score",
+        "attribute": "社会",
+        "per": 3,
+        "cap": 21
+      },
+      "uncapped_effect": {
+        "kind": "attribute_score",
+        "attribute": "社会",
+        "per": 3,
+        "cap": null
+      },
+      "current_name": "古層文化の継承者 ヴァリス",
+      "proposed_title": "古層文明の継承姫 ヴァリス"
+    },
+    {
+      "card_id": "C192",
+      "template_id": "PT092",
+      "attribute": "経済",
+      "before": {
+        "cost": {
+          "MAT": 4,
+          "REN": 3
+        },
+        "production": {},
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "after": {
+        "cost": {
+          "MAT": 4,
+          "REN": 3
+        },
+        "production": {},
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "baseline_effect": {
+        "kind": "attribute_score",
+        "attribute": "産業",
+        "per": 2,
+        "cap": 14
+      },
+      "cap21_effect": {
+        "kind": "attribute_score",
+        "attribute": "産業",
+        "per": 3,
+        "cap": 21
+      },
+      "uncapped_effect": {
+        "kind": "attribute_score",
+        "attribute": "産業",
+        "per": 3,
+        "cap": null
+      },
+      "current_name": "工房支援の財務総監 クラリス",
+      "proposed_title": "万工房の財務盟主 クラリス"
+    }
+  ],
+  "additional_patches": [
+    {
+      "card_id": "C142",
+      "kind": "five_color_sets",
+      "effect": {
+        "kind": "complete_attribute_set_score",
+        "attributes": [
+          "産業",
+          "魔導",
+          "学術",
+          "経済",
+          "社会"
+        ],
+        "per": 10,
+        "cap": 30
+      },
+      "proposed_title": "五彩文化祭の主宰者 ノエリア",
+      "template_id": "PT074",
+      "attribute": "社会",
+      "current_name": "環都大放送の制作総監 ノエリア",
+      "before": {
+        "cost": {
+          "MAT": 5,
+          "MANA": 3,
+          "REN": 1
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed_vp": 11,
+        "count_character": 0
+      },
+      "after": {
+        "cost": {
+          "MAT": 5,
+          "MANA": 3,
+          "REN": 1
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "card_id": "C196",
+      "kind": "total_members",
+      "effect": {
+        "kind": "total_character_score",
+        "per": 2,
+        "cap": 24
+      },
+      "proposed_title": "学術院の大メイド長 エレナ",
+      "template_id": "PT096",
+      "attribute": "学術",
+      "current_name": "学術院のメイド長 エレナ",
+      "before": {
+        "cost": {
+          "KNOW": 4,
+          "MANA": 1,
+          "MAT": 2,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 1
+      },
+      "after": {
+        "cost": {
+          "KNOW": 4,
+          "MANA": 1,
+          "MAT": 2,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    }
+  ],
+  "variants": {
+    "R3ABC": {
+      "attribute_effect_mode": "baseline",
+      "attribute_targets": [],
+      "extra_targets": []
+    },
+    "R3D_G": {
+      "attribute_effect_mode": "cap21",
+      "attribute_targets": [
+        "C059"
+      ],
+      "extra_targets": []
+    },
+    "R3D_Y": {
+      "attribute_effect_mode": "cap21",
+      "attribute_targets": [
+        "C143"
+      ],
+      "extra_targets": []
+    },
+    "R3D_B": {
+      "attribute_effect_mode": "cap21",
+      "attribute_targets": [
+        "C130"
+      ],
+      "extra_targets": []
+    },
+    "R3D_W": {
+      "attribute_effect_mode": "cap21",
+      "attribute_targets": [
+        "C192"
+      ],
+      "extra_targets": []
+    },
+    "R3D_ALL": {
+      "attribute_effect_mode": "cap21",
+      "attribute_targets": [
+        "C059",
+        "C143",
+        "C130",
+        "C192"
+      ],
+      "extra_targets": []
+    },
+    "R3D_U": {
+      "attribute_effect_mode": "uncapped",
+      "attribute_targets": [
+        "C059",
+        "C143",
+        "C130",
+        "C192"
+      ],
+      "extra_targets": []
+    },
+    "R3E_SET": {
+      "attribute_effect_mode": "baseline",
+      "attribute_targets": [],
+      "extra_targets": [
+        "C142"
+      ]
+    },
+    "R3E_TOTAL": {
+      "attribute_effect_mode": "baseline",
+      "attribute_targets": [],
+      "extra_targets": [
+        "C196"
+      ]
+    },
+    "R3DE": {
+      "attribute_effect_mode": "cap21",
+      "attribute_targets": [
+        "C059",
+        "C143",
+        "C130",
+        "C192"
+      ],
+      "extra_targets": [
+        "C142",
+        "C196"
+      ]
+    }
+  },
+  "semantics": {
+    "score_time": "最終資源ステップ終了後。加入済み通常人物を数える。初期勢力・未加入・資源化済みカードを除外。自身は条件一致なら含む。",
+    "complete_sets": "各属性の人数の最小値。各組に5属性1人ずつ、同じ人物を複数組に使わない。",
+    "total": "加入済み通常人物の総数。自身を含む。",
+    "replacement": "得点は旧能力に加算しない。固定点または旧倍率を置き換える。必要資源・生産・資源化は各比較対照と同一。R3ABCの他の効果は維持。",
+    "uncapped": "cap:null は上限なし。対照試験限定。未知能力は無視せずエラー。",
+    "names": "称号比較案。人物名・種族は保持、正式採用なし。継承姫は文化称号候補であり血統王政は未設定。"
+  },
+  "static_checks": {
+    "ordinary_cards": 200,
+    "variants": {
+      "R3ABC": {
+        "changed_vs_R3ABC": 0,
+        "protected_20_unchanged": true,
+        "base_cost_recycle_production_unchanged": true
+      },
+      "R3D_G": {
+        "changed_vs_R3ABC": 1,
+        "protected_20_unchanged": true,
+        "base_cost_recycle_production_unchanged": true
+      },
+      "R3D_Y": {
+        "changed_vs_R3ABC": 1,
+        "protected_20_unchanged": true,
+        "base_cost_recycle_production_unchanged": true
+      },
+      "R3D_B": {
+        "changed_vs_R3ABC": 1,
+        "protected_20_unchanged": true,
+        "base_cost_recycle_production_unchanged": true
+      },
+      "R3D_W": {
+        "changed_vs_R3ABC": 1,
+        "protected_20_unchanged": true,
+        "base_cost_recycle_production_unchanged": true
+      },
+      "R3D_ALL": {
+        "changed_vs_R3ABC": 4,
+        "protected_20_unchanged": true,
+        "base_cost_recycle_production_unchanged": true
+      },
+      "R3D_U": {
+        "changed_vs_R3ABC": 4,
+        "protected_20_unchanged": true,
+        "base_cost_recycle_production_unchanged": true
+      },
+      "R3E_SET": {
+        "changed_vs_R3ABC": 1,
+        "protected_20_unchanged": true,
+        "base_cost_recycle_production_unchanged": true
+      },
+      "R3E_TOTAL": {
+        "changed_vs_R3ABC": 1,
+        "protected_20_unchanged": true,
+        "base_cost_recycle_production_unchanged": true
+      },
+      "R3DE": {
+        "changed_vs_R3ABC": 6,
+        "protected_20_unchanged": true,
+        "base_cost_recycle_production_unchanged": true
+      }
+    },
+    "count_by_attribute": {
+      "産業": 65,
+      "魔導": 40,
+      "学術": 30,
+      "経済": 40,
+      "社会": 25
+    },
+    "score_examples": {
+      "attribute": [
+        {
+          "count": 0,
+          "baseline": 0,
+          "cap21": 0,
+          "uncapped": 0
+        },
+        {
+          "count": 1,
+          "baseline": 2,
+          "cap21": 3,
+          "uncapped": 3
+        },
+        {
+          "count": 2,
+          "baseline": 4,
+          "cap21": 6,
+          "uncapped": 6
+        },
+        {
+          "count": 3,
+          "baseline": 6,
+          "cap21": 9,
+          "uncapped": 9
+        },
+        {
+          "count": 4,
+          "baseline": 8,
+          "cap21": 12,
+          "uncapped": 12
+        },
+        {
+          "count": 5,
+          "baseline": 10,
+          "cap21": 15,
+          "uncapped": 15
+        },
+        {
+          "count": 6,
+          "baseline": 12,
+          "cap21": 18,
+          "uncapped": 18
+        },
+        {
+          "count": 7,
+          "baseline": 14,
+          "cap21": 21,
+          "uncapped": 21
+        },
+        {
+          "count": 8,
+          "baseline": 14,
+          "cap21": 21,
+          "uncapped": 24
+        },
+        {
+          "count": 9,
+          "baseline": 14,
+          "cap21": 21,
+          "uncapped": 27
+        },
+        {
+          "count": 10,
+          "baseline": 14,
+          "cap21": 21,
+          "uncapped": 30
+        },
+        {
+          "count": 11,
+          "baseline": 14,
+          "cap21": 21,
+          "uncapped": 33
+        },
+        {
+          "count": 12,
+          "baseline": 14,
+          "cap21": 21,
+          "uncapped": 36
+        }
+      ],
+      "set": [
+        {
+          "sets": 0,
+          "minimum_members": 0,
+          "score": 0
+        },
+        {
+          "sets": 1,
+          "minimum_members": 5,
+          "score": 10
+        },
+        {
+          "sets": 2,
+          "minimum_members": 10,
+          "score": 20
+        },
+        {
+          "sets": 3,
+          "minimum_members": 15,
+          "score": 30
+        },
+        {
+          "sets": 4,
+          "minimum_members": 20,
+          "score": 30
+        }
+      ],
+      "total": [
+        {
+          "count": 1,
+          "score": 2
+        },
+        {
+          "count": 5,
+          "score": 10
+        },
+        {
+          "count": 7,
+          "score": 14
+        },
+        {
+          "count": 10,
+          "score": 20
+        },
+        {
+          "count": 12,
+          "score": 24
+        },
+        {
+          "count": 15,
+          "score": 24
+        },
+        {
+          "count": 28,
+          "score": 24
+        }
+      ]
+    }
+  }
+}

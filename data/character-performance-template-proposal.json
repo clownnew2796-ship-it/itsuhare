@@ -1,0 +1,122 @@
+{
+  "status": "proposal_not_playable_not_approved",
+  "source_commit": "242e08ea97285322d4ff57707158948bb3b9af0a",
+  "pool_blob": "f596011a497b11dc4eda61fae0cd0fea69191469",
+  "scope": "Character-side proposal for Codex to implement in separate test profiles; no performance assignment",
+  "character_count": 200,
+  "comparison_profiles": [
+    {
+      "id": "A",
+      "templates": 200,
+      "multiplicity": {
+        "1": 200
+      }
+    },
+    {
+      "id": "B",
+      "templates": 150,
+      "multiplicity": {
+        "1": 100,
+        "2": 50
+      }
+    },
+    {
+      "id": "C",
+      "templates": 100,
+      "multiplicity": {
+        "1": 60,
+        "3": 20,
+        "4": 20
+      }
+    },
+    {
+      "id": "D",
+      "templates": 70,
+      "multiplicity": {
+        "1": 20,
+        "3": 20,
+        "4": 30
+      }
+    }
+  ],
+  "profile_c_phase_role_allocations": [
+    {
+      "phase": "early",
+      "role": "producer",
+      "copies4": 15,
+      "copies3": 2,
+      "copies1": 1,
+      "templates": 18,
+      "cards": 67
+    },
+    {
+      "phase": "early",
+      "role": "hybrid",
+      "copies4": 0,
+      "copies3": 4,
+      "copies1": 1,
+      "templates": 5,
+      "cards": 13
+    },
+    {
+      "phase": "mid",
+      "role": "producer",
+      "copies4": 5,
+      "copies3": 4,
+      "copies1": 1,
+      "templates": 10,
+      "cards": 33
+    },
+    {
+      "phase": "mid",
+      "role": "hybrid",
+      "copies4": 0,
+      "copies3": 7,
+      "copies1": 6,
+      "templates": 13,
+      "cards": 27
+    },
+    {
+      "phase": "mid",
+      "role": "fixed",
+      "copies4": 0,
+      "copies3": 1,
+      "copies1": 10,
+      "templates": 11,
+      "cards": 13
+    },
+    {
+      "phase": "late",
+      "role": "hybrid",
+      "copies4": 0,
+      "copies3": 1,
+      "copies1": 4,
+      "templates": 5,
+      "cards": 7
+    },
+    {
+      "phase": "late",
+      "role": "fixed",
+      "copies4": 0,
+      "copies3": 1,
+      "copies1": 30,
+      "templates": 31,
+      "cards": 33
+    },
+    {
+      "phase": "late",
+      "role": "count_character",
+      "copies4": 0,
+      "copies3": 0,
+      "copies1": 7,
+      "templates": 7,
+      "cards": 7
+    }
+  ],
+  "notes": [
+    "Each C001–C200 and A001–A200 remains unique.",
+    "All seven count_character slots are singletons in C; never increase their count in a like-for-like test.",
+    "All multiplicities are candidate quotas; no actual template stats, membership or new gameplay rules are assigned.",
+    "If activity/species have mechanical meaning they must be included in the functional signature."
+  ]
+}

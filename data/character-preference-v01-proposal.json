@@ -1,0 +1,780 @@
+{
+  "status": "draft",
+  "source_commit": "8b47b34770976e8ed408c9e9fb93d6e3e22c1a45",
+  "notes": "未回答の評価テンプレート。公開リポジトリには個人情報・私的嗜好を登録しない。承認と評価は別。",
+  "types": [
+    {
+      "id": "A01",
+      "name": "清楚・上品",
+      "personality": "静かな気品、整った所作、誠実さ",
+      "visual": "柔らかな目元、端正な服、抑えた配色",
+      "contrast": "自分の専門には譲らない",
+      "guard": "清楚＝従順、白髪・白衣固定を避ける"
+    },
+    {
+      "id": "A02",
+      "name": "妖艶・優雅",
+      "personality": "余裕のある会話、洗練、自信",
+      "visual": "艶のある目元、深い色、優雅な姿勢",
+      "contrast": "仕事には几帳面",
+      "guard": "露出だけで魅力を表現しない"
+    },
+    {
+      "id": "A03",
+      "name": "凛々しい・気高い",
+      "personality": "決断力、矜持、責任感",
+      "visual": "明瞭な視線、端正な輪郭、姿勢",
+      "contrast": "身近な人への不器用な優しさ",
+      "guard": "役職・高得点と固定しない"
+    },
+    {
+      "id": "A04",
+      "name": "可憐・愛らしい",
+      "personality": "素直な好奇心、親しみ、豊かな反応",
+      "visual": "丸みのある表情、軽やかな配色",
+      "contrast": "意外な負けず嫌い",
+      "guard": "成人性を保ち、幼児化しない"
+    },
+    {
+      "id": "A05",
+      "name": "知的・クール",
+      "personality": "観察力、論理、静かなユーモア",
+      "visual": "落ち着いた視線、整理された髪や服",
+      "contrast": "好きな話題で熱くなる",
+      "guard": "眼鏡・白衣・無表情の固定を避ける"
+    },
+    {
+      "id": "A06",
+      "name": "神秘・幻想的",
+      "personality": "独自の感性、余韻、未知への関心",
+      "visual": "静かな光、特徴的な髪や装身具",
+      "contrast": "現実的な趣味や仕事",
+      "guard": "発光や種族だけに依存しない"
+    },
+    {
+      "id": "A07",
+      "name": "威厳・成熟",
+      "personality": "経験、判断、落ち着いた存在感",
+      "visual": "成熟したアニメ顔、堂々とした所作",
+      "contrast": "趣味では茶目っ気がある",
+      "guard": "若返らせず、写実化もしない"
+    },
+    {
+      "id": "A08",
+      "name": "包容・親しみ",
+      "personality": "聞く力、気遣い、温かな自立性",
+      "visual": "自然な微笑み、温かい配色",
+      "contrast": "自分の考えをはっきり述べる",
+      "guard": "母親役・体型・年齢を固定しない"
+    },
+    {
+      "id": "A09",
+      "name": "小悪魔・快活",
+      "personality": "機知、遊び心、挑戦する心",
+      "visual": "表情豊かな瞳、動きのある仕草",
+      "contrast": "大切な約束は守る",
+      "guard": "悪魔種族・幼さ・不誠実さと同一視しない"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "C003",
+      "art_id": "A003",
+      "name": "ミレナ",
+      "species": "獣人",
+      "appearance_age": 32,
+      "appeal_primary": "親近感",
+      "impression_primary_candidate": "A08",
+      "impression_secondary_candidate": "A01",
+      "reason": "聞き上手でお節介。修理を急かされると頑固になる。",
+      "approval": "draft"
+    },
+    {
+      "id": "C007",
+      "art_id": "A007",
+      "name": "紬希",
+      "species": "人間",
+      "appearance_age": 24,
+      "appeal_primary": "意外性",
+      "impression_primary_candidate": "A09",
+      "impression_secondary_candidate": "A04",
+      "reason": "勝ち気な若手職人。型紙の常識を疑い、試作を繰り返す。",
+      "approval": "draft"
+    },
+    {
+      "id": "C036",
+      "art_id": "A036",
+      "name": "エルネ",
+      "species": "エルフ",
+      "appearance_age": 38,
+      "appeal_primary": "専門性",
+      "impression_primary_candidate": "A05",
+      "impression_secondary_candidate": "A03",
+      "reason": "寡黙な完璧主義者。故障の音を聞くと口数が増える。",
+      "approval": "draft"
+    },
+    {
+      "id": "C060",
+      "art_id": "A060",
+      "name": "マルヴァ",
+      "species": "エルフ",
+      "appearance_age": 56,
+      "appeal_primary": "威厳",
+      "impression_primary_candidate": "A07",
+      "impression_secondary_candidate": "A08",
+      "reason": "交渉では一歩も引かない。若手の挑戦には寛容。",
+      "approval": "draft"
+    },
+    {
+      "id": "C004",
+      "art_id": "A004",
+      "name": "フィーネ",
+      "species": "竜人",
+      "appearance_age": 27,
+      "appeal_primary": "親近感",
+      "impression_primary_candidate": "A04",
+      "impression_secondary_candidate": "A09",
+      "reason": "陽気でせっかち。思いつきで作業を始めて後から手順を整える。",
+      "approval": "draft"
+    },
+    {
+      "id": "C076",
+      "art_id": "A076",
+      "name": "ユリエ",
+      "species": "天使",
+      "appearance_age": 29,
+      "appeal_primary": "専門性",
+      "impression_primary_candidate": "A01",
+      "impression_secondary_candidate": "A03",
+      "reason": "控えめな口調だが修理不能という判断には納得するまで食い下がる。",
+      "approval": "draft"
+    },
+    {
+      "id": "C033",
+      "art_id": "A033",
+      "name": "セラフィナ",
+      "species": "吸血鬼",
+      "appearance_age": 41,
+      "appeal_primary": "神秘",
+      "impression_primary_candidate": "A05",
+      "impression_secondary_candidate": "A06",
+      "reason": "無愛想で皮肉屋。鑑定に関しては一切の曖昧さを許さない。",
+      "approval": "draft"
+    },
+    {
+      "id": "C148",
+      "art_id": "A148",
+      "name": "イレーネ",
+      "species": "悪魔",
+      "appearance_age": 47,
+      "appeal_primary": "威厳",
+      "impression_primary_candidate": "A03",
+      "impression_secondary_candidate": "A07",
+      "reason": "厳格で決断が早い。部下の休息時間は自分以上に守る。",
+      "approval": "draft"
+    },
+    {
+      "id": "C066",
+      "art_id": "A066",
+      "name": "リシア",
+      "species": "悪魔",
+      "appearance_age": 25,
+      "appeal_primary": "神秘",
+      "impression_primary_candidate": "A06",
+      "impression_secondary_candidate": "A04",
+      "reason": "夢見がちで粘り強い。星の話になると早口になる。",
+      "approval": "draft"
+    },
+    {
+      "id": "C014",
+      "art_id": "A014",
+      "name": "澪那",
+      "species": "人間",
+      "appearance_age": 30,
+      "appeal_primary": "専門性",
+      "impression_primary_candidate": "A09",
+      "impression_secondary_candidate": "A03",
+      "reason": "大胆で負けず嫌い。測量記録だけは他人にも厳しい。",
+      "approval": "draft"
+    },
+    {
+      "id": "C098",
+      "art_id": "A098",
+      "name": "オルカ",
+      "species": "人間",
+      "appearance_age": 36,
+      "appeal_primary": "専門性",
+      "impression_primary_candidate": "A05",
+      "impression_secondary_candidate": "A08",
+      "reason": "論理的で辛口。根拠のない自信には厳しいが失敗は笑わない。",
+      "approval": "draft"
+    },
+    {
+      "id": "C138",
+      "art_id": "A138",
+      "name": "若葉",
+      "species": "人間",
+      "appearance_age": 52,
+      "appeal_primary": "伝説性",
+      "impression_primary_candidate": "A08",
+      "impression_secondary_candidate": "A07",
+      "reason": "おおらかで頑固。短期の成果を求められても保存を優先する。",
+      "approval": "draft"
+    },
+    {
+      "id": "C015",
+      "art_id": "A015",
+      "name": "ベルナ",
+      "species": "吸血鬼",
+      "appearance_age": 43,
+      "appeal_primary": "意外性",
+      "impression_primary_candidate": "A07",
+      "impression_secondary_candidate": "A05",
+      "reason": "数字に厳しい現実主義者。熱意のある相手には意外と弱い。",
+      "approval": "draft"
+    },
+    {
+      "id": "C035",
+      "art_id": "A035",
+      "name": "ノアリス",
+      "species": "人工生命体",
+      "appearance_age": 34,
+      "appeal_primary": "専門性",
+      "impression_primary_candidate": "A05",
+      "impression_secondary_candidate": "A03",
+      "reason": "規則を守る合理主義者。例外が必要なら即座に代案を探す。",
+      "approval": "draft"
+    },
+    {
+      "id": "C037",
+      "art_id": "A037",
+      "name": "ナミエ",
+      "species": "その他",
+      "appearance_age": 39,
+      "appeal_primary": "意外性",
+      "impression_primary_candidate": "A09",
+      "impression_secondary_candidate": "A05",
+      "reason": "現実的で毒舌気味の冗談好き。複雑な帳簿を解くことが趣味。",
+      "approval": "draft"
+    },
+    {
+      "id": "C144",
+      "art_id": "A144",
+      "name": "カトレア",
+      "species": "竜人",
+      "appearance_age": 58,
+      "appeal_primary": "親近感",
+      "impression_primary_candidate": "A08",
+      "impression_secondary_candidate": "A07",
+      "reason": "豪快で世話焼き。客の無理には遠慮なく小言を言う。",
+      "approval": "draft"
+    },
+    {
+      "id": "C021",
+      "art_id": "A021",
+      "name": "陽菜乃",
+      "species": "人間",
+      "appearance_age": 23,
+      "appeal_primary": "華やかさ",
+      "impression_primary_candidate": "A04",
+      "impression_secondary_candidate": "A09",
+      "reason": "好奇心旺盛で負けず嫌い。放送では明るいが本番前は緊張する。",
+      "approval": "draft"
+    },
+    {
+      "id": "C045",
+      "art_id": "A045",
+      "name": "アメリア",
+      "species": "天使",
+      "appearance_age": 35,
+      "appeal_primary": "親近感",
+      "impression_primary_candidate": "A01",
+      "impression_secondary_candidate": "A08",
+      "reason": "穏やかだが遊びの発明には熱中する。困った子には根気強い。",
+      "approval": "draft"
+    },
+    {
+      "id": "C125",
+      "art_id": "A125",
+      "name": "シエル",
+      "species": "獣人",
+      "appearance_age": 28,
+      "appeal_primary": "華やかさ",
+      "impression_primary_candidate": "A09",
+      "impression_secondary_candidate": "A04",
+      "reason": "自由奔放で行動が早い。気に入った景色には何時間でも粘る。",
+      "approval": "draft"
+    },
+    {
+      "id": "C058",
+      "art_id": "A058",
+      "name": "エヴァンジュ",
+      "species": "人工生命体",
+      "appearance_age": 46,
+      "appeal_primary": "威厳",
+      "impression_primary_candidate": "A07",
+      "impression_secondary_candidate": "A02",
+      "reason": "余裕があり聞き上手。誘導的な発言には容赦なく切り返す。",
+      "approval": "draft"
+    }
+  ],
+  "samples": [
+    {
+      "id": "S01",
+      "name": "小春",
+      "title": "雨宿り喫茶の店主",
+      "species": "人間",
+      "appeal": "親近感",
+      "primary": "A08",
+      "secondary": "A01",
+      "hook": "雨の日は入口に傘を並べる。常連にも無理な頼みは断る。",
+      "visual": "温かな目元、落ち着いた街着と前掛け",
+      "status": "comparison_only",
+      "card_id": null,
+      "art_id": null,
+      "adult": true
+    },
+    {
+      "id": "S02",
+      "name": "ルチア",
+      "title": "空路設計士",
+      "species": "天使",
+      "appeal": "専門性",
+      "primary": "A03",
+      "secondary": "A05",
+      "hook": "翼のない住民も使える空路を設計する。休日は景色を眺めて遠回りする。",
+      "visual": "意志のある目、翼用開口のある実用服",
+      "status": "comparison_only",
+      "card_id": null,
+      "art_id": null,
+      "adult": true
+    },
+    {
+      "id": "S03",
+      "name": "ロゼ",
+      "title": "夜会の歌姫",
+      "species": "吸血鬼",
+      "appeal": "華やかさ",
+      "primary": "A02",
+      "secondary": "A09",
+      "hook": "舞台では余裕のある歌姫。終演後は深夜食堂で率直に語る。",
+      "visual": "深い葡萄色の舞台衣装、艶やかな目元",
+      "status": "comparison_only",
+      "card_id": null,
+      "art_id": null,
+      "adult": true
+    },
+    {
+      "id": "S04",
+      "name": "ヴェロニカ",
+      "title": "魔導重工総帥",
+      "species": "獣人",
+      "appeal": "威厳",
+      "primary": "A07",
+      "secondary": "A03",
+      "hook": "大企業を率いながら新人の発明を自ら試す。",
+      "visual": "成熟した凛とした顔、仕立ての良いスーツ",
+      "status": "comparison_only",
+      "card_id": null,
+      "art_id": null,
+      "adult": true
+    },
+    {
+      "id": "S05",
+      "name": "ネムリ",
+      "title": "夢の調律師",
+      "species": "その他・精霊系候補",
+      "appeal": "神秘",
+      "primary": "A06",
+      "secondary": "A01",
+      "hook": "眠りにまつわる魔法を研究し、生活のリズムを整える相談も受ける。",
+      "visual": "静かな瞳、半透明感のある髪の意匠、顔は明瞭",
+      "status": "comparison_only",
+      "card_id": null,
+      "art_id": null,
+      "adult": true
+    },
+    {
+      "id": "S06",
+      "name": "キリエ",
+      "title": "からくり怪盗",
+      "species": "人工生命体",
+      "appeal": "意外性",
+      "primary": "A09",
+      "secondary": "A04",
+      "hook": "舞台では怪盗を演じる奇術師。裏では道具を丁寧に整備する。",
+      "visual": "快活な笑顔、遊び心のある舞台衣装",
+      "status": "comparison_only",
+      "card_id": null,
+      "art_id": null,
+      "adult": true
+    },
+    {
+      "id": "S07",
+      "name": "アウレリア",
+      "title": "古竜の古書店主",
+      "species": "竜人",
+      "appeal": "伝説性",
+      "primary": "A07",
+      "secondary": "A06",
+      "hook": "古い時代の記録を扱う古書店主。新しい出版技術にも関心を持つ。",
+      "visual": "年齢感を保った上品な顔、角と落ち着いた伝統衣装",
+      "status": "comparison_only",
+      "card_id": null,
+      "art_id": null,
+      "adult": true
+    }
+  ],
+  "pairs": [
+    {
+      "id": "P01",
+      "focus": "人物の会話・性格",
+      "anchor": "C076",
+      "hold": "職業・種族・年齢感・能力・容姿を固定、文章の長さを揃える",
+      "a": {
+        "label": "A01 清楚・上品",
+        "text": "控えめに話すが、修理の見通しは誠実に伝える。「順番に確かめましょう。きっと原因が見つかります。」"
+      },
+      "b": {
+        "label": "A03 凛々しい",
+        "text": "責任を持って引き受け、判断は迷わない。「原因は私が突き止めます。安心して任せてください。」"
+      }
+    },
+    {
+      "id": "P02",
+      "focus": "人物の会話・性格",
+      "anchor": "C033",
+      "hold": "鑑定士・種族・年齢感・能力・容姿を固定",
+      "a": {
+        "label": "A05 知的・クール",
+        "text": "証拠を優先し、必要な説明は簡潔。「光の強さと価値は別です。まず測定しましょう。」"
+      },
+      "b": {
+        "label": "A02 妖艶・優雅",
+        "text": "余裕を持って相手を導き、判断は厳密。「綺麗でしょう。でも本当の価値は、これから確かめるのよ。」"
+      }
+    },
+    {
+      "id": "P03",
+      "focus": "人物の会話・性格",
+      "anchor": "C021",
+      "hold": "放送司会・種族・成人の年齢感・容姿・能力を固定",
+      "a": {
+        "label": "A04 可憐・愛らしい",
+        "text": "新しい話題に目を輝かせる。「今日の知らせ、皆さんにも喜んでもらえるといいな。」"
+      },
+      "b": {
+        "label": "A09 小悪魔・快活",
+        "text": "機知を交えて明るく場を作る。「寝坊した方にも朗報です。次の市電にはまだ間に合いますよ。」"
+      }
+    },
+    {
+      "id": "P04",
+      "focus": "外見の年齢感（後続の画像比較候補）",
+      "anchor": "C060",
+      "hold": "成熟した成人女性・同じ職業、種族、顔形、髪型、衣装、構図、画風。年齢感の表現だけを比較。元年齢設定は変えない",
+      "a": {
+        "label": "成熟を穏やかに表す",
+        "text": "落ち着いた微笑みと目元、自然な年齢感。"
+      },
+      "b": {
+        "label": "成熟を明瞭に表す",
+        "text": "成熟した目元・輪郭と髪の自然な年齢表現。"
+      }
+    },
+    {
+      "id": "P05",
+      "focus": "衣装（後続の画像比較候補）",
+      "anchor": "S03",
+      "hold": "同一成人人物・顔・表情・画風・姿勢・背景・距離。服装の華やかさのみ比較。",
+      "a": {
+        "label": "端正な舞台衣装",
+        "text": "シンプルな深色ドレス、少数のアクセサリー。"
+      },
+      "b": {
+        "label": "華やかな舞台衣装",
+        "text": "同系色、舞台に合わせた装飾と素材の変化。"
+      }
+    },
+    {
+      "id": "P06",
+      "focus": "魔法演出（後続の画像比較候補）",
+      "anchor": "S05",
+      "hold": "同一成人人物・顔・衣装・構図・背景・画風。魔法の視覚強度のみ比較。",
+      "a": {
+        "label": "控えめな魔法",
+        "text": "机上の小さな魔導具に弱い光。"
+      },
+      "b": {
+        "label": "幻想的な魔法",
+        "text": "顔を覆わない範囲で光の軌跡を追加。"
+      }
+    }
+  ],
+  "character_evaluations": [
+    {
+      "id": "C003",
+      "name_evaluation": null,
+      "character_evaluation": null,
+      "visual_expectation": null,
+      "image_evaluation": null,
+      "reason": null
+    },
+    {
+      "id": "C007",
+      "name_evaluation": null,
+      "character_evaluation": null,
+      "visual_expectation": null,
+      "image_evaluation": null,
+      "reason": null
+    },
+    {
+      "id": "C036",
+      "name_evaluation": null,
+      "character_evaluation": null,
+      "visual_expectation": null,
+      "image_evaluation": null,
+      "reason": null
+    },
+    {
+      "id": "C060",
+      "name_evaluation": null,
+      "character_evaluation": null,
+      "visual_expectation": null,
+      "image_evaluation": null,
+      "reason": null
+    },
+    {
+      "id": "C004",
+      "name_evaluation": null,
+      "character_evaluation": null,
+      "visual_expectation": null,
+      "image_evaluation": null,
+      "reason": null
+    },
+    {
+      "id": "C076",
+      "name_evaluation": null,
+      "character_evaluation": null,
+      "visual_expectation": null,
+      "image_evaluation": null,
+      "reason": null
+    },
+    {
+      "id": "C033",
+      "name_evaluation": null,
+      "character_evaluation": null,
+      "visual_expectation": null,
+      "image_evaluation": null,
+      "reason": null
+    },
+    {
+      "id": "C148",
+      "name_evaluation": null,
+      "character_evaluation": null,
+      "visual_expectation": null,
+      "image_evaluation": null,
+      "reason": null
+    },
+    {
+      "id": "C066",
+      "name_evaluation": null,
+      "character_evaluation": null,
+      "visual_expectation": null,
+      "image_evaluation": null,
+      "reason": null
+    },
+    {
+      "id": "C014",
+      "name_evaluation": null,
+      "character_evaluation": null,
+      "visual_expectation": null,
+      "image_evaluation": null,
+      "reason": null
+    },
+    {
+      "id": "C098",
+      "name_evaluation": null,
+      "character_evaluation": null,
+      "visual_expectation": null,
+      "image_evaluation": null,
+      "reason": null
+    },
+    {
+      "id": "C138",
+      "name_evaluation": null,
+      "character_evaluation": null,
+      "visual_expectation": null,
+      "image_evaluation": null,
+      "reason": null
+    },
+    {
+      "id": "C015",
+      "name_evaluation": null,
+      "character_evaluation": null,
+      "visual_expectation": null,
+      "image_evaluation": null,
+      "reason": null
+    },
+    {
+      "id": "C035",
+      "name_evaluation": null,
+      "character_evaluation": null,
+      "visual_expectation": null,
+      "image_evaluation": null,
+      "reason": null
+    },
+    {
+      "id": "C037",
+      "name_evaluation": null,
+      "character_evaluation": null,
+      "visual_expectation": null,
+      "image_evaluation": null,
+      "reason": null
+    },
+    {
+      "id": "C144",
+      "name_evaluation": null,
+      "character_evaluation": null,
+      "visual_expectation": null,
+      "image_evaluation": null,
+      "reason": null
+    },
+    {
+      "id": "C021",
+      "name_evaluation": null,
+      "character_evaluation": null,
+      "visual_expectation": null,
+      "image_evaluation": null,
+      "reason": null
+    },
+    {
+      "id": "C045",
+      "name_evaluation": null,
+      "character_evaluation": null,
+      "visual_expectation": null,
+      "image_evaluation": null,
+      "reason": null
+    },
+    {
+      "id": "C125",
+      "name_evaluation": null,
+      "character_evaluation": null,
+      "visual_expectation": null,
+      "image_evaluation": null,
+      "reason": null
+    },
+    {
+      "id": "C058",
+      "name_evaluation": null,
+      "character_evaluation": null,
+      "visual_expectation": null,
+      "image_evaluation": null,
+      "reason": null
+    },
+    {
+      "id": "S01",
+      "name_evaluation": null,
+      "character_evaluation": null,
+      "visual_expectation": null,
+      "image_evaluation": null,
+      "reason": null
+    },
+    {
+      "id": "S02",
+      "name_evaluation": null,
+      "character_evaluation": null,
+      "visual_expectation": null,
+      "image_evaluation": null,
+      "reason": null
+    },
+    {
+      "id": "S03",
+      "name_evaluation": null,
+      "character_evaluation": null,
+      "visual_expectation": null,
+      "image_evaluation": null,
+      "reason": null
+    },
+    {
+      "id": "S04",
+      "name_evaluation": null,
+      "character_evaluation": null,
+      "visual_expectation": null,
+      "image_evaluation": null,
+      "reason": null
+    },
+    {
+      "id": "S05",
+      "name_evaluation": null,
+      "character_evaluation": null,
+      "visual_expectation": null,
+      "image_evaluation": null,
+      "reason": null
+    },
+    {
+      "id": "S06",
+      "name_evaluation": null,
+      "character_evaluation": null,
+      "visual_expectation": null,
+      "image_evaluation": null,
+      "reason": null
+    },
+    {
+      "id": "S07",
+      "name_evaluation": null,
+      "character_evaluation": null,
+      "visual_expectation": null,
+      "image_evaluation": null,
+      "reason": null
+    }
+  ],
+  "pair_evaluations": [
+    {
+      "id": "P01",
+      "choice": null,
+      "reason": null
+    },
+    {
+      "id": "P02",
+      "choice": null,
+      "reason": null
+    },
+    {
+      "id": "P03",
+      "choice": null,
+      "reason": null
+    },
+    {
+      "id": "P04",
+      "choice": null,
+      "reason": null
+    },
+    {
+      "id": "P05",
+      "choice": null,
+      "reason": null
+    },
+    {
+      "id": "P06",
+      "choice": null,
+      "reason": null
+    }
+  ],
+  "allowed_values": {
+    "evaluation": [
+      "adopt",
+      "hold",
+      "revise",
+      "reject",
+      null
+    ],
+    "pair": [
+      "A",
+      "B",
+      "both",
+      "neither",
+      null
+    ]
+  }
+}
