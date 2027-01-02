@@ -1,0 +1,59 @@
+{
+  "version": "0.9",
+  "status": "prototype_unvalidated_physical",
+  "coordinate_origin": "top-left",
+  "card_mm": {
+    "w": 63,
+    "h": 88
+  },
+  "cost": {
+    "slot_mm": 9,
+    "row_pitch_mm": 9.5,
+    "column_pitch_mm": 10,
+    "x": 3,
+    "y": 18.5,
+    "rows_per_column": 6,
+    "max_columns": 2,
+    "assumed_cube_edge_mm": 8,
+    "person_token_dimensions": "undecided"
+  },
+  "header": {
+    "name_job": {
+      "x": 3,
+      "y": 3,
+      "w": 46,
+      "h": 13
+    },
+    "recycle": {
+      "x": 51,
+      "y": 3,
+      "w": 9,
+      "h": 9
+    },
+    "count_or_id": {
+      "x": 51,
+      "y": 13,
+      "w": 9,
+      "h": 3
+    }
+  },
+  "art": {
+    "y": 17,
+    "bottom": 75,
+    "foreground_clear_x_one_column": 14,
+    "foreground_clear_x_two_columns": 24
+  },
+  "join_reward": {
+    "x": 25,
+    "y": 65,
+    "w": 35,
+    "h": 10,
+    "only_if_present": true
+  },
+  "bottom": {
+    "y": 76,
+    "h": 12,
+    "reference": "card_ui_geometry.json"
+  },
+  "note": "12 slots are a UI stress case, not an approved game cost ceiling. Token timing and size not adopted."
+}
