@@ -1,0 +1,7175 @@
+{
+  "status": "draft_W2S2_semantic_desk_review_not_runtime",
+  "base_commit": "cbda438a7157e69dea179fc7d4abd9de67ffefc6",
+  "source_blob": "3ec2ec9f7248979cd2b49006d13c0a0babd0fda6",
+  "resource_profile": "W1S",
+  "previous_audit": [
+    {
+      "id": "C004",
+      "name": "灯りの魔導職人 フィーネ",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "cost_reason": "資材・知識で灯具の修理工房を整備",
+      "production_reason": "星晶1：修理で使える晶材の選別、灯り職人の名称からは弱い",
+      "recycle_reason": "資金：修理代・受注",
+      "score_reason": "―",
+      "remaining_issue": "代表保護、星晶供給の意味を要再検討",
+      "review": "desk_review_provisional"
+    },
+    {
+      "id": "C005",
+      "name": "備品係のメイド こよみ",
+      "baseline": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "cost_reason": "資材2で備品棚・調達用品を準備",
+      "production_reason": "資材1：備品調達余剰",
+      "recycle_reason": "知識：在庫管理方法の共有",
+      "score_reason": "―",
+      "remaining_issue": "供給の意味は製造でなく調達",
+      "review": "desk_review_provisional"
+    },
+    {
+      "id": "C010",
+      "name": "巡回警らの警察官 夏帆",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "cost_reason": "資材と知識で巡回用品と地域防犯計画",
+      "production_reason": "資金1：防犯事業への公的支援金",
+      "recycle_reason": "星晶：防犯設備の晶材融通は説明が弱い",
+      "score_reason": "―",
+      "remaining_issue": "職務と共同体の私的利益を分離、短期協力見直し",
+      "review": "desk_review_provisional"
+    },
+    {
+      "id": "C015",
+      "name": "夜の融資相談員 ベルナ",
+      "baseline": {
+        "cost": {
+          "MANA": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "cost_reason": "魔力・知識で相談窓口と信用審査",
+      "production_reason": "資材1：融資先の共同購買支援、金融業として間接的",
+      "recycle_reason": "知識：予算相談",
+      "score_reason": "―",
+      "remaining_issue": "代表保護、資材供給の根拠要確認",
+      "review": "desk_review_provisional"
+    },
+    {
+      "id": "C018",
+      "name": "魔導救急のナース ミーナ",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 1,
+          "MANA": 2
+        },
+        "production": {
+          "REL": 2
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "cost_reason": "知識・資材・魔力で救急設備の整備",
+      "production_reason": "星晶2：治癒晶の再利用には追加設定が必要",
+      "recycle_reason": "知識：応急研修",
+      "score_reason": "―",
+      "remaining_issue": "高リスク。別性能案を検証",
+      "review": "desk_review_provisional"
+    },
+    {
+      "id": "C023",
+      "name": "診療所のナース 紗良",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "MANA",
+        "fixed_vp": 1,
+        "count_character": 0
+      },
+      "cost_reason": "資材・魔力で診療環境を整備",
+      "production_reason": "知識1：症例・看護手順の共有",
+      "recycle_reason": "魔力：診療設備の余剰動力は弱い",
+      "score_reason": "1点：診療活動成果",
+      "remaining_issue": "短期協力を要検討",
+      "review": "desk_review_provisional"
+    },
+    {
+      "id": "C033",
+      "name": "夜晶の鑑定士 セラフィナ",
+      "baseline": {
+        "cost": {
+          "REL": 1,
+          "MAT": 3,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 2
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "cost_reason": "星晶・資材・知識で鑑定設備",
+      "production_reason": "星晶2：鑑定・仕分けにより使用可能な晶材を調達",
+      "recycle_reason": "星晶：小口鑑定・調達",
+      "score_reason": "―",
+      "remaining_issue": "代表保護",
+      "review": "desk_review_provisional"
+    },
+    {
+      "id": "C037",
+      "name": "潮路の会計士 ナミエ",
+      "baseline": {
+        "cost": {
+          "MANA": 2,
+          "REL": 3,
+          "KNOW": 2
+        },
+        "production": {
+          "KNOW": 3
+        },
+        "recycle": "MANA",
+        "fixed_vp": 4,
+        "count_character": 0
+      },
+      "cost_reason": "魔力・星晶・知識で港湾の会計調査、星晶3の意味は弱い",
+      "production_reason": "知識3：会計分析・公開資料",
+      "recycle_reason": "魔力：港湾設備の短期融通、会計士の職能と間接的",
+      "score_reason": "4点：港湾事業の会計改善",
+      "remaining_issue": "代表保護、費用と短期協力を再考",
+      "review": "desk_review_provisional"
+    },
+    {
+      "id": "C057",
+      "name": "地域医療の総看護師長 フェリカ",
+      "baseline": {
+        "cost": {
+          "REN": 2,
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 3
+        },
+        "production": {},
+        "recycle": "MANA",
+        "fixed_vp": 10,
+        "count_character": 0
+      },
+      "cost_reason": "資金・資材・魔力・知識で医療網を整備",
+      "production_reason": "―",
+      "recycle_reason": "魔力：設備共同利用",
+      "score_reason": "10点：地域医療網の成果",
+      "remaining_issue": "短期供給は個別確認",
+      "review": "desk_review_provisional"
+    },
+    {
+      "id": "C070",
+      "name": "防災設備の消防士 セリス",
+      "baseline": {
+        "cost": {
+          "KNOW": 2
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "cost_reason": "知識2で防災設備の運用計画",
+      "production_reason": "魔力1：設備保守・余剰供給、消防そのものではない",
+      "recycle_reason": "魔力：設備協力",
+      "score_reason": "―",
+      "remaining_issue": "高リスク、職務の余剰資源として成立するか確認",
+      "review": "desk_review_provisional"
+    },
+    {
+      "id": "C075",
+      "name": "魔導屋敷のメイド 鈴乃",
+      "baseline": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "cost_reason": "資材2で屋敷の魔導設備を整備",
+      "production_reason": "魔力1：設備運用と供給",
+      "recycle_reason": "資材：備品調達",
+      "score_reason": "―",
+      "remaining_issue": "技巧への変更候補",
+      "review": "desk_review_provisional"
+    },
+    {
+      "id": "C088",
+      "name": "魔導消防隊の機関員 梢",
+      "baseline": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "cost_reason": "資材2で魔導消防車両の設備整備",
+      "production_reason": "魔力1：動力設備の共同利用",
+      "recycle_reason": "資材：整備部品融通",
+      "score_reason": "―",
+      "remaining_issue": "消防インフラは都市側に存在",
+      "review": "desk_review_provisional"
+    },
+    {
+      "id": "C089",
+      "name": "夜会のバニーガール リリカ",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "cost_reason": "知識・資材で接客研修と会場設備",
+      "production_reason": "資金1：会場売上の事業収入",
+      "recycle_reason": "星晶：会場の照明晶材融通、職業からは弱い",
+      "score_reason": "―",
+      "remaining_issue": "短期協力を別検討",
+      "review": "desk_review_provisional"
+    },
+    {
+      "id": "C092",
+      "name": "劇場のバニーガール 桃香",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "cost_reason": "知識・資材で接客研修と劇場案内設備",
+      "production_reason": "資金1：接客・公演事業収入",
+      "recycle_reason": "星晶：劇場の照明晶材融通、職業からは弱い",
+      "score_reason": "―",
+      "remaining_issue": "C089と性能同一、視覚・フレーバー差を要検証",
+      "review": "desk_review_provisional"
+    },
+    {
+      "id": "C097",
+      "name": "晶鉱取引所の管理長 ガーネ",
+      "baseline": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 1,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2,
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "cost_reason": "知識・資材・魔力・資金で取引設備",
+      "production_reason": "魔力2・星晶1：燃料と晶材の供給拠点",
+      "recycle_reason": "資金：取引収益",
+      "score_reason": "―",
+      "remaining_issue": "肩書きの供給設備との接続が必要",
+      "review": "desk_review_provisional"
+    },
+    {
+      "id": "C125",
+      "name": "街角を追う写真家 シエル",
+      "baseline": {
+        "cost": {
+          "REL": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "REL",
+        "fixed_vp": 2,
+        "count_character": 0
+      },
+      "cost_reason": "星晶2・魔力・知識・資材で魔導撮影企画",
+      "production_reason": "魔力2：撮影機材の共用動力は職能から弱い",
+      "recycle_reason": "星晶：撮影機材の晶材融通",
+      "score_reason": "2点：地域記録の公開成果",
+      "remaining_issue": "代表保護、高リスク",
+      "review": "desk_review_provisional"
+    },
+    {
+      "id": "C157",
+      "name": "魔導ポンプの消防士 燈子",
+      "baseline": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "cost_reason": "資材2で魔導ポンプ整備",
+      "production_reason": "魔力1：動力設備の共同利用",
+      "recycle_reason": "資材：保守部品",
+      "score_reason": "―",
+      "remaining_issue": "C088と機能・絵の違いを確認",
+      "review": "desk_review_provisional"
+    },
+    {
+      "id": "C184",
+      "name": "火災調査の消防士 イリナ",
+      "baseline": {
+        "cost": {
+          "MANA": 3,
+          "REN": 1,
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MAT",
+        "fixed_vp": 3,
+        "count_character": 0
+      },
+      "cost_reason": "魔力・資金・資材・知識で火災調査設備",
+      "production_reason": "知識2：火災原因と防災技術の分析",
+      "recycle_reason": "資材：調査機材・備品",
+      "score_reason": "3点：予防研究成果",
+      "remaining_issue": "消防士の知識供給型として有力",
+      "review": "desk_review_provisional"
+    },
+    {
+      "id": "C193",
+      "name": "星晶博覧会の総監 ミレイア",
+      "baseline": {
+        "cost": {
+          "REL": 8
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed_vp": 14,
+        "count_character": 0
+      },
+      "cost_reason": "星晶8で大規模遺産展示・保存設備",
+      "production_reason": "―",
+      "recycle_reason": "資金：催事協賛",
+      "score_reason": "14点：博覧会成功",
+      "remaining_issue": "星晶を展示物の購入だけでなく保全材と定義",
+      "review": "desk_review_provisional"
+    },
+    {
+      "id": "C198",
+      "name": "古代遺産の鑑定総監 珠紀",
+      "baseline": {
+        "cost": {
+          "REL": 8
+        },
+        "production": {},
+        "recycle": "KNOW",
+        "fixed_vp": 14,
+        "count_character": 0
+      },
+      "cost_reason": "星晶8で大規模鑑定・保存事業",
+      "production_reason": "―",
+      "recycle_reason": "知識：鑑定資料",
+      "score_reason": "14点：遺産保全の成果",
+      "remaining_issue": "C193との活動差を保持",
+      "review": "desk_review_provisional"
+    },
+    {
+      "id": "C196",
+      "name": "学術院のメイド長 エレナ",
+      "baseline": {
+        "cost": {
+          "KNOW": 4,
+          "MANA": 1,
+          "MAT": 2,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 1
+      },
+      "cost_reason": "知識・魔力・資材・星晶で学術院の運営環境",
+      "production_reason": "―",
+      "recycle_reason": "資材：学術院備品融通",
+      "score_reason": "加入人数×1：大規模組織の生活運営",
+      "remaining_issue": "旧倍率保持、ロマン砲は別試験",
+      "review": "desk_review_provisional"
+    }
+  ],
+  "additional_audit": [
+    {
+      "id": "C001",
+      "name": "遺物庫の巫女 澄香",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "遺物庫の棚と保管手順",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "奉納晶の選別・供給",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "保管容器の融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C002",
+      "name": "晶薬の魔女 リネット",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 1
+        },
+        "production": {
+          "REL": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "薬学と精製術式",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "晶薬用触媒の精製",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "薬材容器の調達",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C003",
+      "name": "思い出の時計職人 ミレナ",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "修理工具と時計の構造資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "交換部品の修繕・再利用",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "部品の融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C006",
+      "name": "動力馬車の騎士 アストラ",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "馬車の部品と動力",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "護送車両の動力設備を共同利用",
+          "assessment": "needs_context"
+        },
+        "recycle": {
+          "reason": "動力の臨時供給",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C007",
+      "name": "異種族の仕立師 紬希",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 1,
+          "MANA": 1
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "布地・型紙・魔導縫製設備",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "異種族向け服飾技術の共有",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "布地の融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C008",
+      "name": "灯術の魔女 メルヴィ",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MANA": 1,
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "灯具・術式・動力",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "灯術による魔力供給",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "灯具の部材提供",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C009",
+      "name": "発掘現場の修復士 セイラ",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MANA": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "復元術式と調査資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "遺構部材の回収・再利用",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "修復手順の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C011",
+      "name": "風車の魔導技師 風音",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "風車の設置部材",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "風力魔導機関の動力供給",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "機関部材の融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C012",
+      "name": "工房写真の記録士 璃子",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "撮影機材と記録技術",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "写真記録で部材を特定しても物品供給には直結しない",
+          "assessment": "reconsider"
+        },
+        "recycle": {
+          "reason": "撮影機材の融通",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C013",
+      "name": "魔導診療の女医 ラミア",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 1,
+          "MAT": 1
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "診療機器・術式・症例資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "診療・研究技術の共有",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "診療機器の余剰動力",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C014",
+      "name": "古層の測量士 澪那",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "測量機材と測量資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "測量により回収可能な建材を供給",
+          "assessment": "needs_context"
+        },
+        "recycle": {
+          "reason": "調査受託収入",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C016",
+      "name": "交易商会の秘書 オルネ",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "商会の執務備品・取引資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "商談支援による収入",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "取引先から晶材を融通",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C017",
+      "name": "数理教室の先生 史織",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 1,
+          "MAT": 1
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "教材・教室備品・魔導実習機材",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "数理教材と講習",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "教室設備の動力融通",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C019",
+      "name": "交番の相談員 杏奈",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "相談窓口・防犯資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "地域防犯活動への事業助成",
+          "assessment": "needs_context"
+        },
+        "recycle": {
+          "reason": "防災晶材を提供する根拠が弱い",
+          "assessment": "reconsider"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C020",
+      "name": "魔導時計の修理士 メリッサ",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "時計部品と動力",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "小型魔導時計の動力機器を供給",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "動力器の臨時利用",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C021",
+      "name": "朝風のラジオ娘 陽菜乃",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 1,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "放送機材と番組資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "取材情報・公開教材",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "放送備品の提供",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "地域広報の成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C022",
+      "name": "巡礼診療の聖女 聖良",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 2
+        },
+        "production": {
+          "REL": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 2,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "診療設備・術式・症例資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "治癒晶の精製・回収が診療職の通常活動として弱い",
+          "assessment": "reconsider"
+        },
+        "recycle": {
+          "reason": "診療設備の動力",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "巡礼医療成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C024",
+      "name": "演劇教室の先生 芹奈",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 1,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "教室備品・演技教材",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "演劇指導の知識",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "短期講座",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "教育成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C025",
+      "name": "循環資材工場の主任 ブリナ",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 1,
+          "REN": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "工場設備・動力・資金・工程資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "再生資材の量産",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "工場動力の共同利用",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C026",
+      "name": "晶器量産の工房長 陶子",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 1,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2,
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "工房設備・精製知識・動力・運転資金",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "晶器用動力と精製晶材",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "受注収入",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C027",
+      "name": "共同館の備品管理長 瑠羽",
+      "attribute": "献身",
+      "baseline": {
+        "cost": {
+          "REN": 2,
+          "MANA": 1,
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "共同館群の調達設備・動力・予算・管理資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "備品の共同調達",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "在庫管理研修",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C028",
+      "name": "星晶祭壇の巫女 ルチアナ",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "REL": 1,
+          "MAT": 3,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 2
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "祭壇素材・晶材・祭祀術式",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "祭壇で精製した晶材の供給",
+          "assessment": "needs_context"
+        },
+        "recycle": {
+          "reason": "奉納晶の小口提供",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C029",
+      "name": "空輸資材の補給主任 ルディア",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "REN": 2,
+          "MANA": 1,
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "輸送機材・動力・事業予算・運航資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "空輸による共同調達",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "輸送計画の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C030",
+      "name": "大魔導炉の開発主任 ラウネ",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "REN": 2,
+          "MAT": 2,
+          "MANA": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MANA": 3
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "炉設備・運転動力・資金・設計資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "大魔導炉の動力供給",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "炉用晶材の提供",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C031",
+      "name": "使い魔輸送隊の補給長 フェルネ",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "REN": 2,
+          "MANA": 1,
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "輸送設備・動力・予算・運用知識",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "使い魔輸送による物資の調達",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "輸送手順の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C032",
+      "name": "晶炉の研究技師 ネリア",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 1,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2,
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "実験装置・術式・動力・研究費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "研究炉の動力と精製晶材",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "研究受託費",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C034",
+      "name": "晶灯製造所の工房長 灯里",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 1,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2,
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "製造設備・設計資料・動力・資金",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "晶灯用動力器と精製晶材",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "製造受注収入",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C035",
+      "name": "港湾管制官 ノアリス",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 1,
+          "REN": 1,
+          "MANA": 1
+        },
+        "production": {
+          "REN": 2
+        },
+        "recycle": "REN",
+        "fixed_vp": 2,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "管制機材・運航資料・動力・予算",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "共同物流事業の収益",
+          "assessment": "needs_context"
+        },
+        "recycle": {
+          "reason": "港湾事業の受託費",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "運航改善",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C036",
+      "name": "始発の機関技師 エルネ",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "MAT",
+        "fixed_vp": 2,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "機関設計資料・動力・事業費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "交通機関の動力供給",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "整備部品の提供",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "交通設備改善",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C038",
+      "name": "魔導護衛隊の騎士 エリネ",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "MAT": 3,
+          "MANA": 3
+        },
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 3,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "護衛装備・動力",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "護衛隊の動力設備の共同利用",
+          "assessment": "needs_context"
+        },
+        "recycle": {
+          "reason": "魔導装備の臨時動力",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "護送安全成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C039",
+      "name": "航路研究所の主任技師 マリス",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "REN": 2,
+          "MAT": 4,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 3
+        },
+        "recycle": "REL",
+        "fixed_vp": 4,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "研究設備・航路資料・事業費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "航路技術の公開",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "研究用晶材の提供",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "研究成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C040",
+      "name": "環状物流網の整備総監 紗綾",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 1,
+          "REN": 2,
+          "KNOW": 2
+        },
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "REN",
+        "fixed_vp": 4,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "物流設備・動力・予算・運用資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "広域物流による資材調達",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "物流受託費",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "物流網整備成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C041",
+      "name": "都市時報網の運営主任 千歳",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "KNOW": 4,
+          "MANA": 1,
+          "REN": 2
+        },
+        "production": {
+          "REN": 3
+        },
+        "recycle": "MANA",
+        "fixed_vp": 4,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "時報術式・通信動力・運営費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "時報事業の契約収入",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "時計網の動力提供",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "都市時報整備",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C042",
+      "name": "魔導医工学の女医 佳乃",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MANA": 3,
+          "REN": 1,
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MAT",
+        "fixed_vp": 3,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "診療機器・実験動力・研究費・医工学資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "医工学知識の共有",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "試験機材の融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "医療技術成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C043",
+      "name": "夜市の照明演出家 莉央",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "MANA": 2,
+          "REN": 2,
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed_vp": 5,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "舞台装置・照明動力・演出資料・興行費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "演出契約費",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "夜市の公演成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C044",
+      "name": "古文書の解読士 アリゼ",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MANA": 2,
+          "KNOW": 1,
+          "REN": 1,
+          "MAT": 1
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 4,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "文書保全設備・解読術式・研究費・資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "解読用晶材の融通",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "古文書公開",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C045",
+      "name": "翼の園の先生 アメリア",
+      "attribute": "献身",
+      "baseline": {
+        "cost": {
+          "MANA": 1,
+          "REN": 1,
+          "MAT": 3,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 5,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "保育設備・動力・運営費・星晶を要する特殊設備",
+          "assessment": "needs_context"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "保育施設から晶材提供は弱い",
+          "assessment": "reconsider"
+        },
+        "score": {
+          "reason": "保育環境整備",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C046",
+      "name": "街史写真の編纂者 望実",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "REN": 1,
+          "MAT": 3,
+          "KNOW": 1,
+          "MANA": 1
+        },
+        "production": {},
+        "recycle": "KNOW",
+        "fixed_vp": 5,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "撮影・保存設備・記録技術・動力・編集費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "街史資料の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "街史公開",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C047",
+      "name": "異文化商談の通訳士 アリシア",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "REN": 2,
+          "MAT": 1,
+          "MANA": 3,
+          "KNOW": 2
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 6,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "通訳設備・翻訳術式・資料・商談費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "異文化商談の知識",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "通訳研修",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "商談成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C048",
+      "name": "共同資料庫の管理人 マティナ",
+      "attribute": "献身",
+      "baseline": {
+        "cost": {
+          "MAT": 3,
+          "KNOW": 1,
+          "MANA": 3,
+          "REN": 3
+        },
+        "production": {
+          "MAT": 2
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 8,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "共用庫設備・動力・運営費・管理資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "備品共同利用と調達",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "管理手順の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "共同資料庫整備",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C049",
+      "name": "小さな遺物館の案内人 穂乃",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "REL": 4
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 6,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "星晶を使う遺物展示設備のみで準備できる設定",
+          "assessment": "needs_context"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "展示備品の融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "小規模展示",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C050",
+      "name": "環都大劇場の座長 ロゼッタ",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 2,
+          "MANA": 4,
+          "REN": 1,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed_vp": 11,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "劇場設備・舞台動力・演出資料・費用・晶材",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "興行受託費",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "大劇場公演",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C051",
+      "name": "百灯祭の幻術師 ユーネ",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 4,
+          "REN": 3,
+          "MANA": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 11,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "祭典設備・照明術式・動力・運営資金",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "演出機材提供",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "都市祭典の照明成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C052",
+      "name": "古層文庫の司書 ヴェリナ",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "REL": 5
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed_vp": 8,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "古文書保存用晶材のみで全事業を準備する設定",
+          "assessment": "needs_context"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "文庫利用料・調査費",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "古文書保存",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C053",
+      "name": "大航路開拓の女船長 セレナ",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "REN": 3,
+          "MANA": 3,
+          "MAT": 2,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 11,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "船舶設備・動力・航路費・保全晶材",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "船舶部材の融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "新航路開拓",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C054",
+      "name": "使い魔航路の召喚術師 瑠璃奈",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "REN": 3,
+          "MANA": 3,
+          "MAT": 2,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 11,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "使い魔の輸送設備・術式動力・運営費・晶材",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "輸送用具の融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "新航路開拓",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C055",
+      "name": "遺物市の鑑定商 エルマ",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "REL": 5
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 8,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "遺物鑑定・展示用晶材のみで市場事業を整える設定",
+          "assessment": "needs_context"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "展示備品の提供",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "公開鑑定市",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C056",
+      "name": "秘花庭園の主宰者 フローラ",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "REL": 6
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed_vp": 10,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "希少植物の育成用晶材のみで庭園事業を整える設定",
+          "assessment": "needs_context"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "庭園利用・催事収入",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "希少植物園公開",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C058",
+      "name": "対話の司会者 エヴァンジュ",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "REL": 2,
+          "MANA": 4,
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 10,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "番組設備・放送術式・資料・晶材",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "放送備品の融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "異文化対話番組の成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C059",
+      "name": "環都研究会の議長 琴葉",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 3,
+          "KNOW": 2,
+          "REN": 2
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 1
+      },
+      "axes": {
+        "cost": {
+          "reason": "研究会設備・動力・研究資料・運営費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "研究用晶材の提供",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "加入総数×1：研究会の連携規模。研究者以外も対象なので説明補強",
+          "assessment": "needs_context"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C060",
+      "name": "工房連盟の代表 マルヴァ",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "KNOW": 4,
+          "MANA": 3,
+          "REN": 2,
+          "MAT": 1
+        },
+        "production": {},
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 1
+      },
+      "axes": {
+        "cost": {
+          "reason": "共同工房の設計資料・動力・運営費・設備",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "工房技術の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "加入総数×1：連盟の支援規模。非職人にも支援する設定",
+          "assessment": "needs_context"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C061",
+      "name": "機関実習の先生 ミリア",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MANA": 1,
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "実習設備・動力・機関教材",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "機関実習の技術資料",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "講習受託費",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C062",
+      "name": "鑑識課の警察官 怜奈",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 1,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "鑑識機材・鑑識資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "鑑識技術の共有",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "防犯講習",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "防犯活動成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C063",
+      "name": "備品管理の秘書 佳澄",
+      "attribute": "献身",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "執務備品・調達手順",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "備品の調達・再配分",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "備品融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C064",
+      "name": "精霊語の通訳士 ルミナ",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 1,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "通訳用具・言語資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "精霊語の知識",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "通訳用具の融通",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "異文化交流成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C065",
+      "name": "夜晶撮影の観測士 イヴ",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "観測機材・撮影資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "撮影で採取位置を特定しても晶材供給は間接的",
+          "assessment": "reconsider"
+        },
+        "recycle": {
+          "reason": "観測受託収入",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C066",
+      "name": "星待ちの観測員 リシア",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "KNOW": 2
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "観測資料・観測技術",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "観測報告の受託収入",
+          "assessment": "needs_context"
+        },
+        "recycle": {
+          "reason": "観測設備の余剰動力",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C067",
+      "name": "街の診療所の女医 エルザ",
+      "attribute": "献身",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 1,
+          "MAT": 1
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "診療設備・動力・症例資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "症例研究と医療知識",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "診療設備の臨時動力",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C068",
+      "name": "魔導燃料の商人 サビーネ",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "燃料搬送具・動力",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "調達した魔導燃料の供給",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "燃料融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C069",
+      "name": "星晶の宝石細工師 花梨",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "研磨工具・加工技術",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "星晶の選別・加工",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "宝飾の受注収入",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C071",
+      "name": "空路実習の先生 紗月",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 1,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "実習用具・飛行教材",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "飛行技術の共有",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "安全講習",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "教育成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C072",
+      "name": "港の動力機関士 莉緒奈",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "船舶部材",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "船舶動力設備の運用",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "整備部品の融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C073",
+      "name": "奉納晶の巫女 伊織",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "祭祀用具・保全資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "奉納晶の選別・供給",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "祭祀施設への協賛・受託費",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C074",
+      "name": "補給隊の騎士 明莉",
+      "attribute": "献身",
+      "baseline": {
+        "cost": {
+          "MANA": 2
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "輸送機関の動力",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "補給輸送による資材調達",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "護送事業の受託費",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C076",
+      "name": "翼ある修理士 ユリエ",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MANA": 2,
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "MAT",
+        "fixed_vp": 2,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "修理部材・魔導動力・技術資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "修理した動力器の供給",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "修理部品の提供",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "修理事業成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C077",
+      "name": "晶花栽培の魔女 エミリア",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "栽培設備・魔導植物の知識",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "晶花から触媒素材を精製する設定",
+          "assessment": "needs_context"
+        },
+        "recycle": {
+          "reason": "薬材販売収入",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C078",
+      "name": "研究広報の聞き手 エコラ",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 1,
+          "MAT": 1
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "広報機材・動力・研究資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "科学取材の教材化",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "広報設備の臨時動力",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C079",
+      "name": "鉄道案内の乗務員 フレア",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "案内機材・運行資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "運輸案内事業の収入",
+          "assessment": "needs_context"
+        },
+        "recycle": {
+          "reason": "案内係から晶材供給は弱い",
+          "assessment": "reconsider"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C080",
+      "name": "月灯の魔女 カーミラ",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "灯具と術式動力",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "月灯の術式動力供給",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "臨時術式供給",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C081",
+      "name": "魔導鉄道の整備士 茉帆",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "鉄道の整備部品",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "動力機関の共同利用",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "整備部材の融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C082",
+      "name": "飛行具の整備士 リディア",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "飛行具部材・動力",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "動力器の保守と供給",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "動力器の融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C083",
+      "name": "療養院の聖女 アンジェラ",
+      "attribute": "献身",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 1,
+          "MAT": 1
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "療養設備・動力・医療資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "療養技術の共有",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "療養設備の動力融通",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C084",
+      "name": "空港案内の講習員 ルシェ",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 1,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "案内用具・空路資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "利用案内教材",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "講習用備品",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "案内改善",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C085",
+      "name": "魔獣晶の採取士 ニーヴ",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "探索用具・魔獣の知識",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "使い魔探索による晶材採取",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "採取受託費",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C086",
+      "name": "動力織機の職人 セイネ",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "織機部品・動力",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "織機の動力設備を供給する副業的説明",
+          "assessment": "needs_context"
+        },
+        "recycle": {
+          "reason": "動力器融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C087",
+      "name": "研究室の秘書 シルヴィ",
+      "attribute": "献身",
+      "baseline": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 1,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "執務用品・研究資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "資料整理と共有",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "研究資料の提供",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "研究支援成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C090",
+      "name": "時計技術の講師 時雨",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 1,
+          "MAT": 1
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "実習機材・動力・時計教材",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "時計技術の講習",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "実習設備の余剰動力",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C091",
+      "name": "舞台装置の技師 エルナ",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "舞台装置の部品",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "舞台動力装置の運用・供給",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "舞台部材の提供",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C093",
+      "name": "衣装室のメイド ローネ",
+      "attribute": "献身",
+      "baseline": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "衣装庫備品",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "衣装・備品の調達",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "衣装管理手順の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C094",
+      "name": "修理店の受付嬢 ユリア",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "受付機材・修理業務資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "修理店の契約収入",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "修理用晶材の小口調達",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C095",
+      "name": "旅館の備品係 小夜",
+      "attribute": "献身",
+      "baseline": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "宿の備品",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "備品の共同調達",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "宿泊設備管理の知識",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C096",
+      "name": "建材修繕の建築士 マリベル",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "建材・修繕部品",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "再生建材の供給",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "建築技術の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C098",
+      "name": "星図解析官 オルカ",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "REN": 2,
+          "MAT": 4,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 3
+        },
+        "recycle": "REL",
+        "fixed_vp": 4,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "観測設備・事業費・星図資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "星図解析技術の共有",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "観測用晶材の融通",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "観測研究成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C099",
+      "name": "共鳴研究の主任 理緒",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 3,
+          "REN": 1
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "研究装置・共鳴術式資料・研究費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "共鳴技術の共有",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "研究設備の動力融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C100",
+      "name": "巡礼宿の案内人 ソレイユ",
+      "attribute": "献身",
+      "baseline": {
+        "cost": {
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 2,
+          "MAT": 1
+        },
+        "production": {
+          "KNOW": 1,
+          "REL": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "宿の設備・動力・案内資料・事業費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "巡礼案内情報と遺物調達の仲介",
+          "assessment": "needs_context"
+        },
+        "recycle": {
+          "reason": "宿備品の融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C101",
+      "name": "信用組合の秘書 ロザリン",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1,
+          "MANA": 2,
+          "REN": 1
+        },
+        "production": {
+          "REN": 2
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 2,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "執務設備・魔導事務機器・信用資料・運営費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "信用組合の事業収入",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "事務知識の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "信用事業成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C102",
+      "name": "鉱業商会の専属モデル 志帆",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "REN": 3,
+          "MAT": 1,
+          "MANA": 2
+        },
+        "production": {
+          "REN": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "撮影舞台・照明動力・商品資料・広告費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "広告契約収入",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "広告企画の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C103",
+      "name": "防犯技術の警察官 悠里",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "KNOW": 2,
+          "MANA": 1,
+          "MAT": 3,
+          "REN": 1
+        },
+        "production": {},
+        "recycle": "MANA",
+        "fixed_vp": 6,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "防犯設備・動力・防犯知識・事業費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "防犯設備の動力提供",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "防犯事業成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C104",
+      "name": "動力橋の設計士 エルミナ",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "REN": 3,
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 2,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "橋梁資材・設計資料・事業費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "動力橋の供給設備",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "橋梁技術の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "橋梁事業成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C105",
+      "name": "魔導装備の騎士 カリナ",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "MAT": 4,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "REL",
+        "fixed_vp": 3,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "装備素材・整備予算",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "魔導装備の動力設備を共同利用",
+          "assessment": "needs_context"
+        },
+        "recycle": {
+          "reason": "装備用晶材の提供",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "護衛成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C106",
+      "name": "環都航路の運航主任 碧乃",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "REN": 3,
+          "MAT": 1,
+          "MANA": 2
+        },
+        "production": {
+          "REN": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "航路運営設備・運航動力・資料・事業費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "運航事業収入",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "運航情報の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C107",
+      "name": "工房網の設計者 アニカ",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 4,
+          "MANA": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "工房の設備・設計資料・動力",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "工房網による資材調達",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "設計資料の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C108",
+      "name": "星灯ラウンジのバニーガール ミモザ",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1,
+          "MANA": 2,
+          "REN": 1
+        },
+        "production": {
+          "REN": 2
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 2,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "会場設備・照明動力・接客資料・事業費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "会場事業収入",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "接客運営知識の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "催事成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C109",
+      "name": "食材市場の料理人 菜月",
+      "attribute": "献身",
+      "baseline": {
+        "cost": {
+          "MAT": 3,
+          "REN": 1,
+          "MANA": 1,
+          "KNOW": 2
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 6,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "厨房設備・調理資料・動力・食材費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "食材・厨房備品の融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "食の催事成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C110",
+      "name": "晶脈鉄道の開発総監 アルネ",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 3,
+          "REN": 1,
+          "REL": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REL": 3
+        },
+        "recycle": "MANA",
+        "fixed_vp": 4,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "鉄道設備・動力・晶材・運行資料・費用",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "晶材輸送による供給",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "機関動力の融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "鉄道事業成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C111",
+      "name": "礼装の仕立師 綾乃",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 3,
+          "KNOW": 2,
+          "REN": 1
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed_vp": 5,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "礼装の素材・裁縫技術・制作費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "仕立て受託費",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "式典衣装完成",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C112",
+      "name": "巡回劇団の歌姫 リラ",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "REN": 3,
+          "MAT": 1,
+          "MANA": 2
+        },
+        "production": {
+          "REN": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "舞台設備・照明動力・演目資料・興行費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "公演契約収入",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "歌唱・舞台講習",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C113",
+      "name": "港町の女性料理長 アガタ",
+      "attribute": "献身",
+      "baseline": {
+        "cost": {
+          "MAT": 3,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 6,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "厨房設備・調理動力・宴席費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "食材・厨房用品融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "宴席運営成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C114",
+      "name": "資材共同購買の主任 美織",
+      "attribute": "献身",
+      "baseline": {
+        "cost": {
+          "REN": 2,
+          "MANA": 1,
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "共同購買設備・動力・予算・管理資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "物資の共同調達",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "購買手順の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C115",
+      "name": "薬草園の薬剤師 ハルネ",
+      "attribute": "献身",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 3,
+          "MANA": 2
+        },
+        "production": {
+          "MAT": 2,
+          "REL": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "薬園設備・栽培動力・薬学資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "薬材と触媒用晶材の供給",
+          "assessment": "needs_context"
+        },
+        "recycle": {
+          "reason": "薬学知識の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C116",
+      "name": "魔導機関の設計士 ティア",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 3,
+          "MANA": 3
+        },
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 3,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "機関素材と試運転動力",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "設計した動力器の供給",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "動力器提供",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "機関開発成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C117",
+      "name": "繊維農園の園芸家 イリス",
+      "attribute": "献身",
+      "baseline": {
+        "cost": {
+          "REN": 2,
+          "MANA": 1,
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "農園設備・栽培動力・運営費・栽培資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "繊維原料の共同調達",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "栽培知識の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C118",
+      "name": "遺跡観光事業の統括者 エルシア",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "KNOW": 4,
+          "MANA": 1,
+          "REN": 2
+        },
+        "production": {
+          "REN": 3
+        },
+        "recycle": "MANA",
+        "fixed_vp": 4,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "遺跡観光資料・運営動力・事業費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "観光事業収入",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "観光設備の動力融通",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "観光事業成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C119",
+      "name": "空路の魔導探査士 ルフナ",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 1,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2,
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "飛行設備・探査資料・動力・事業費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "探査艇の動力と採取晶材",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "調査受託費",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C120",
+      "name": "街路灯の整備主任 ラナ",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "REN": 3,
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 2,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "街灯資材・設計資料・事業費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "街灯用動力設備の供給",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "整備技術の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "街路灯整備",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C121",
+      "name": "幻装工房の量産主任 ネヴァ",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 1,
+          "REN": 2,
+          "KNOW": 2
+        },
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "REN",
+        "fixed_vp": 4,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "工房設備・動力・制作資料・運営費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "幻装具の量産",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "制作受託費",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "量産事業成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C122",
+      "name": "晶灯工房の錬金術師 セフィ",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 1,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2,
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "精製設備・錬金術資料・動力・運営費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "晶灯用動力器と精製晶材",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "工房受託費",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C123",
+      "name": "鉱脈調査の主任 ドリア",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 3,
+          "MANA": 2
+        },
+        "production": {
+          "MAT": 2,
+          "REL": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "調査機材・動力・地質資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "鉱材・星晶の採取",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "地質知識の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C124",
+      "name": "共同食材庫の料理長 奏恵",
+      "attribute": "献身",
+      "baseline": {
+        "cost": {
+          "REN": 2,
+          "MANA": 1,
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "共同食材庫設備・保管動力・事業費・調達資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "食材と厨房備品の共同調達",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "調達手順の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C126",
+      "name": "精霊契約の調停士 セレネ",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MANA": 1,
+          "MAT": 3,
+          "KNOW": 1,
+          "REN": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 5,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "調停場所・契約資料・通訳動力・費用",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "会議用品の提供",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "精霊間の調停成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C127",
+      "name": "百花市の花屋 花澄",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "REN": 3,
+          "MAT": 1,
+          "MANA": 2
+        },
+        "production": {
+          "REN": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "花市設備・栽培動力・販売資料・運営費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "花市の事業収入",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "園芸・販売知識の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C128",
+      "name": "交易夜会のバニーガール ルージュ",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "REN": 2,
+          "KNOW": 2,
+          "MAT": 1,
+          "MANA": 1
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 5,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "夜会設備・照明動力・商談資料・運営費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "夜会接客から晶材提供は弱い",
+          "assessment": "reconsider"
+        },
+        "score": {
+          "reason": "交易夜会成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C129",
+      "name": "星晶探査隊の記録主任 リュネ",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 3,
+          "REN": 1,
+          "REL": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REL": 3
+        },
+        "recycle": "MANA",
+        "fixed_vp": 4,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "探査設備・晶材・動力・調査資料・費用",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "探査隊による晶材回収",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "探査機関の動力提供",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "探査公開成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C130",
+      "name": "古層文化の継承者 ヴァリス",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "MANA": 2,
+          "MAT": 3,
+          "REN": 2,
+          "REL": 2,
+          "KNOW": 1
+        },
+        "production": {},
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 1
+      },
+      "axes": {
+        "cost": {
+          "reason": "文化保全設備・動力・資料・事業費・晶材",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "文化資料の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "加入総数×1：文化継承への協力者。全職業との関係は要補強",
+          "assessment": "needs_context"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C131",
+      "name": "時計塔の修復職人 ラフィ",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 3,
+          "KNOW": 1,
+          "MANA": 3,
+          "REN": 3
+        },
+        "production": {
+          "MAT": 2
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 8,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "時計塔修復資材・動力・設計資料・予算",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "修復部材の再利用",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "時計技術の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "時計塔復元成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C132",
+      "name": "気象情報の編集者 ミスト",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MAT": 2,
+          "REN": 3,
+          "MANA": 3,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 7,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "観測機材・情報処理動力・編集費・資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "予報情報の共有",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "編集機材の融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "予報公開成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C133",
+      "name": "遺跡宿の女主人 リュカ",
+      "attribute": "献身",
+      "baseline": {
+        "cost": {
+          "REL": 4
+        },
+        "production": {},
+        "recycle": "KNOW",
+        "fixed_vp": 6,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "宿の運営に星晶だけを大量投入する根拠が弱い",
+          "assessment": "reconsider"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "宿・遺跡案内の情報共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "遺跡宿事業成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C134",
+      "name": "幻樹保全区の総監 シェリカ",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "REL": 7
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed_vp": 12,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "保全区の晶材による環境維持設備。星晶のみの費用は要確認",
+          "assessment": "needs_context"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "保全事業受託費",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "幻樹保全成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C135",
+      "name": "秘宝劇場の芸術監督 レイナ",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "REL": 6
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 10,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "舞台演出用晶材のみで劇場企画を整える設定",
+          "assessment": "needs_context"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "舞台備品の融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "文化公演成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C136",
+      "name": "天空祭の巫女 天音",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "REL": 5
+        },
+        "production": {},
+        "recycle": "MANA",
+        "fixed_vp": 8,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "天空祭の祭壇・演出用晶材のみで準備する設定",
+          "assessment": "needs_context"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "祭壇の動力提供",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "祭典成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C137",
+      "name": "古船探索の女船長 ドラセナ",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "REL": 4
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 6,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "古船の保存処理用晶材のみを投入する設定",
+          "assessment": "needs_context"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "回収晶材の提供",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "古船探索・保存",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C138",
+      "name": "百年種子庫の学者 若葉",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "REN": 1,
+          "MANA": 2,
+          "KNOW": 3,
+          "REL": 1,
+          "MAT": 2
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 11,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "種子保全設備・動力・研究資料・資金・晶材",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "保存用資材の提供",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "種子庫完成",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C139",
+      "name": "地域予報の気象士 雫",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MAT": 2,
+          "REN": 3,
+          "MANA": 3,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 7,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "観測設備・予報動力・運営費・資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "気象情報の共有",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "観測機材の融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "地域予報成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C140",
+      "name": "古層回廊の冒険者 遥香",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "REL": 7
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 12,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "回廊の保全用晶材のみで公開整備する設定",
+          "assessment": "needs_context"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "遺構の晶材提供",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "安全な回廊公開",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C141",
+      "name": "千年結界の修復総監 紫苑",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "REL": 7
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 12,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "結界修復用晶材のみで事業を整える設定",
+          "assessment": "needs_context"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "修復部材の融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "千年結界復元",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C142",
+      "name": "環都大放送の制作総監 ノエリア",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "MAT": 5,
+          "MANA": 3,
+          "REN": 1
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed_vp": 11,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "放送設備・放送動力・運営費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "放送受託費",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "都市放送網完成",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C143",
+      "name": "都市事業の総監 レナータ",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "REN": 3,
+          "MANA": 2,
+          "KNOW": 2,
+          "MAT": 2,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 1
+      },
+      "axes": {
+        "cost": {
+          "reason": "事業設備・動力・運営費・企画資料・晶材",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "事業用備品の融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "加入総数×1：共同事業の連携規模",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C144",
+      "name": "潮風の宿の女将 カトレア",
+      "attribute": "献身",
+      "baseline": {
+        "cost": {
+          "MAT": 2,
+          "REL": 1,
+          "MANA": 5
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 10,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "宿の整備資材と大量の魔力・晶材。魔力5は宿事業から想像しにくい",
+          "assessment": "reconsider"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "宿の備品提供",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "旅館事業成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C145",
+      "name": "星晶鉱脈の女探検家 ドリュア",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "REL": 6
+        },
+        "production": {},
+        "recycle": "KNOW",
+        "fixed_vp": 10,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "鉱脈保全用晶材のみで事業を整える設定",
+          "assessment": "needs_context"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "鉱脈調査知識",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "鉱脈保全成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C146",
+      "name": "気象観測網の事業総監 ヴェスナ",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "MAT": 3,
+          "KNOW": 1,
+          "MANA": 1,
+          "REL": 1,
+          "REN": 2
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 10,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "予報設備・動力・資料・事業費・晶材",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "観測機材の提供",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "気象観測網完成",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C147",
+      "name": "環都遺産博の事業総監 瑛美",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "REN": 4,
+          "MANA": 1,
+          "MAT": 5
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed_vp": 12,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "展示会設備・照明動力・運営費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "博覧会受託費",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "遺産博成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C148",
+      "name": "環都の結界主任 イレーネ",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "REN": 2,
+          "MANA": 2,
+          "KNOW": 3,
+          "REL": 1,
+          "MAT": 2
+        },
+        "production": {},
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 1
+      },
+      "axes": {
+        "cost": {
+          "reason": "結界設備・動力・術式資料・資金・晶材",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "結界動力の臨時供給",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "加入総数×1：保護対象となる活動規模。人数と成果の関係要確認",
+          "assessment": "needs_context"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C149",
+      "name": "大交易航路の商会長 ゼルダ",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "MANA": 2,
+          "REN": 3,
+          "MAT": 2,
+          "KNOW": 2,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 12,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "交易設備・動力・事業費・航路資料・晶材",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "交易晶材の融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "交易網完成",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C150",
+      "name": "臨床研究の看護師 美澄",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MAT": 3,
+          "KNOW": 3,
+          "REN": 1,
+          "MANA": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 10,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "臨床設備・動力・研究資料・費用",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "研究機材融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "臨床研究成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C151",
+      "name": "橋材の修繕士 有紗",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "橋材と修繕資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "修繕した橋材の供給",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "橋材融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C152",
+      "name": "窯の動力技師 イザラ",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "窯の部材",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "窯の動力器の共同利用",
+          "assessment": "needs_context"
+        },
+        "recycle": {
+          "reason": "窯の部材提供",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C153",
+      "name": "建材回収の建築士 琴音",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "建築工具と解体・回収技術",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "再利用建材の調達",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "建材の融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C154",
+      "name": "星晶の観測員 ソフィア",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "観測機材・星晶観測資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "観測で採取位置を特定しても晶材供給は間接的",
+          "assessment": "reconsider"
+        },
+        "recycle": {
+          "reason": "観測受託費",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C155",
+      "name": "晶石店の鑑定士 実花",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 2
+        },
+        "production": {
+          "REL": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 2,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "鑑定機器・動力・晶材知識",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "鑑定済み星晶の調達",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "鑑定設備の動力",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "晶石鑑定成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C156",
+      "name": "街角の花屋 メリア",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "店舗備品・販売資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "花の販売収入",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "普通の花屋から星晶提供は弱い",
+          "assessment": "reconsider"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C158",
+      "name": "魔導具店の販売員 シェナ",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "店舗備品・販売資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "魔導具の販売収入",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "取扱商品の晶材提供",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C159",
+      "name": "晶石工房の技師 マルネ",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "加工工具・晶材知識",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "星晶加工・供給",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "加工受託費",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C160",
+      "name": "工房の陶器職人 紬乃",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "陶工の原材料と工具",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "陶器・備品の供給",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "陶芸技術の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C161",
+      "name": "駅の動力管理員 ユニカ",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "駅の動力設備用部材",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "駅の動力設備を共同利用",
+          "assessment": "needs_context"
+        },
+        "recycle": {
+          "reason": "設備部材融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C162",
+      "name": "薬草園の植物学者 芽衣",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 1,
+          "MAT": 1
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "薬草園設備・動力・栽培資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "植物研究知識",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "栽培設備の余剰動力",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C163",
+      "name": "共同館のメイド 日和",
+      "attribute": "献身",
+      "baseline": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "共同館の備品",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "備品調達・再配分",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "備品管理の知識",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C164",
+      "name": "飛行具の縫製職人 沙耶",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "縫製資材",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "飛行具の布部品供給",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "縫製技術の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C165",
+      "name": "市場調査の分析員 エミル",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 1,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "調査機材と市場資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "市場分析資料の共有",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "市場調査の知識",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "市場分析成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C166",
+      "name": "薬晶精製の魔女 ルナリア",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "精製用具・薬学知識",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "薬用晶材の精製",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "薬材販売収入",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C167",
+      "name": "観測器の修繕士 ノエミ",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "観測器の部材",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "交換部材の修繕・再利用",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "整備技術の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C168",
+      "name": "夜勤のメイド ノクタ",
+      "attribute": "献身",
+      "baseline": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "夜勤備品",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "備品の補充・調達",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "夜間管理の知識",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C169",
+      "name": "星晶窯の宝石職人 セラ",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 2
+        },
+        "production": {
+          "REL": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 2,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "研磨・焼成機材・術式・動力",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "加工した星晶の供給",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "窯の動力利用",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "宝飾工芸成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C170",
+      "name": "撮影灯の整備士 イリア",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "撮影照明部材・動力",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "撮影灯の動力器供給",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "動力器融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C171",
+      "name": "魔導薬草園の薬師 ユフィ",
+      "attribute": "献身",
+      "baseline": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 1,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2,
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "栽培設備・薬学資料・動力・費用",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "栽培設備の魔力と薬用晶材。薬師の直接供給としては説明補強",
+          "assessment": "needs_context"
+        },
+        "recycle": {
+          "reason": "薬材販売収入",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C172",
+      "name": "薬材再生工房の主任 アレシア",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 3,
+          "MANA": 2
+        },
+        "production": {
+          "MAT": 2,
+          "REL": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "薬材再生設備・動力・加工資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "再生資材と晶薬触媒",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "薬材再生知識",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C173",
+      "name": "共同建材工場の主任 結乃",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "REN": 2,
+          "MANA": 1,
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "建材工場設備・動力・工程資料・予算",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "建材の共同生産",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "製造知識の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C174",
+      "name": "晶材の錬金術師 ネリス",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 3,
+          "MANA": 2
+        },
+        "production": {
+          "MAT": 2,
+          "REL": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "錬金設備・動力・精製資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "資材と星晶の精製",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "錬金術資料",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C175",
+      "name": "商業記録の編纂士 文乃",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 3,
+          "KNOW": 1,
+          "REN": 2
+        },
+        "production": {},
+        "recycle": "KNOW",
+        "fixed_vp": 6,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "記録整理設備・保全動力・編集資料・事業費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "商業資料の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "商業記録公開",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C176",
+      "name": "港湾護衛の騎士 ネリナ",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "MAT",
+        "fixed_vp": 2,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "護衛船動力・運航資料・事業費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "護衛船動力の共同利用",
+          "assessment": "needs_context"
+        },
+        "recycle": {
+          "reason": "船舶部材の融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "港湾護衛成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C177",
+      "name": "晶材輸送網の補給長 フィオナ",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 3,
+          "MANA": 2
+        },
+        "production": {
+          "MAT": 2,
+          "REL": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "輸送設備・動力・運行資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "資材と晶材の運搬・調達",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "輸送手順の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C178",
+      "name": "夜灯の錬金術師 リゼル",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MAT": 4,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "REL",
+        "fixed_vp": 3,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "照明工房設備・事業費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "照明用動力器の精製",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "晶材の提供",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "夜間照明事業成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C179",
+      "name": "遺構調査の橋梁技師 由良",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 2,
+          "MAT": 1
+        },
+        "production": {
+          "KNOW": 1,
+          "REL": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "調査機材・動力・資料・事業費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "遺構資料と晶材の調達",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "調査用具融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C180",
+      "name": "事業財団の秘書 ヴェラーナ",
+      "attribute": "献身",
+      "baseline": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 1,
+          "REN": 1,
+          "MANA": 1
+        },
+        "production": {
+          "REN": 2
+        },
+        "recycle": "REN",
+        "fixed_vp": 2,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "財団の執務設備・動力・事業資料・予算",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "財団の契約・事業収入",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "事業受託費",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "財団運営成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C181",
+      "name": "幻影記録の演出家 美夜",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 2,
+          "MAT": 1
+        },
+        "production": {
+          "KNOW": 1,
+          "REL": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "記録装置・動力・術式資料・事業費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "幻影資料と記録用晶材の精製",
+          "assessment": "needs_context"
+        },
+        "recycle": {
+          "reason": "撮影用具融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C182",
+      "name": "星晶宿場の探査主任 ルセラ",
+      "attribute": "献身",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 3,
+          "REN": 1,
+          "REL": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REL": 3
+        },
+        "recycle": "MANA",
+        "fixed_vp": 4,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "宿場探査設備・動力・晶材・資料・運営費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "宿場の探査隊経由の晶材調達",
+          "assessment": "needs_context"
+        },
+        "recycle": {
+          "reason": "探査機関の動力提供",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "宿場探査成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C183",
+      "name": "治癒術研究所の主任 アナベル",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MANA": 2,
+          "REL": 3,
+          "KNOW": 2
+        },
+        "production": {
+          "KNOW": 3
+        },
+        "recycle": "MANA",
+        "fixed_vp": 4,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "治癒術の研究に用いる星晶・動力・資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "治癒術知識の共有",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "研究設備の動力提供",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "治癒術研究成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C185",
+      "name": "時計祭の踊り子 カノン",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "MAT": 3,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 6,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "舞台設備・演出動力・興行費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "舞台用具の融通",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "時計祭公演成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C186",
+      "name": "訪問看護の責任者 エリサ",
+      "attribute": "献身",
+      "baseline": {
+        "cost": {
+          "MANA": 1,
+          "MAT": 3,
+          "KNOW": 1,
+          "REN": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 5,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "訪問看護設備・動力・医療資料・費用",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "訪問看護用備品の提供",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "訪問医療事業成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C187",
+      "name": "環都放送の歌姫 晴乃",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "KNOW": 1,
+          "REN": 3,
+          "MAT": 1,
+          "MANA": 2
+        },
+        "production": {
+          "REN": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "放送設備・照明動力・番組資料・運営費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "公演・放送契約収入",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "歌唱・放送知識の共有",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C188",
+      "name": "古文書修復の聖女 アリーナ",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "REL": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "REL",
+        "fixed_vp": 2,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "修復設備・晶材・動力・文書資料",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "文書の修復から魔力2を得る根拠が弱い",
+          "assessment": "reconsider"
+        },
+        "recycle": {
+          "reason": "保存用晶材の提供",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "古文書修復成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C189",
+      "name": "環都防災予報の総監 オルティア",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 4,
+          "MANA": 1,
+          "REN": 2
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 11,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "防災観測設備・動力・予報資料・事業費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "防災機材の融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "防災予報網完成",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C190",
+      "name": "舞台芸術研究会の座長 真琴",
+      "attribute": "英知",
+      "baseline": {
+        "cost": {
+          "MAT": 3,
+          "REN": 1,
+          "KNOW": 3,
+          "MANA": 1
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 10,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "舞台研究設備・動力・研究資料・費用",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "舞台研究用晶材の提供",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "舞台技術公開",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C191",
+      "name": "環都の照明魔術師 レオナ",
+      "attribute": "技巧",
+      "baseline": {
+        "cost": {
+          "MANA": 2,
+          "REN": 3,
+          "MAT": 2,
+          "KNOW": 2,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 12,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "照明設備・動力・術式資料・事業費・晶材",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "照明用晶材の提供",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "都市照明網完成",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C192",
+      "name": "工房支援の財務総監 クラリス",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "MANA": 2,
+          "REN": 2,
+          "MAT": 5,
+          "KNOW": 1
+        },
+        "production": {},
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 1
+      },
+      "axes": {
+        "cost": {
+          "reason": "金融事業設備・動力・資料・予算",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "金融家から魔力提供は間接的",
+          "assessment": "reconsider"
+        },
+        "score": {
+          "reason": "加入総数×1：工房支援の広がり、非工房にも適用する根拠要確認",
+          "assessment": "needs_context"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C194",
+      "name": "中央市場再編の事業総監 柚葉",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "MAT": 1,
+          "REN": 3,
+          "MANA": 2,
+          "KNOW": 1,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 10,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "市場設備・動力・取引資料・事業費・晶材",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "市場備品提供",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "市場再編成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C195",
+      "name": "古層鉄道の復元総監 クロエ",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 5,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed_vp": 10,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "鉄道復元資材・設計資料・晶材",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "復元事業受託費",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "歴史鉄道復元",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C197",
+      "name": "星晶遺跡の女探偵 ミュラ",
+      "attribute": "勇気",
+      "baseline": {
+        "cost": {
+          "REL": 7
+        },
+        "production": {},
+        "recycle": "MANA",
+        "fixed_vp": 12,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "遺跡調査・保全用晶材のみで探偵の活動を整える根拠が弱い",
+          "assessment": "reconsider"
+        },
+        "production": {
+          "reason": "―",
+          "assessment": "not_applicable"
+        },
+        "recycle": {
+          "reason": "探偵の調査活動から魔力提供は弱い",
+          "assessment": "reconsider"
+        },
+        "score": {
+          "reason": "遺跡調査・公開",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C199",
+      "name": "魔導具展示会の企画者 オリヴィア",
+      "attribute": "魅力",
+      "baseline": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 5,
+          "REN": 1,
+          "MANA": 1
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 7,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "展示設備・動力・技術資料・事業費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "展示会受託収入",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "展示備品の融通",
+          "assessment": "plausible"
+        },
+        "score": {
+          "reason": "展示会開催成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    },
+    {
+      "id": "C200",
+      "name": "共同館の菓子職人 優奈",
+      "attribute": "献身",
+      "baseline": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 3,
+          "REN": 2,
+          "MANA": 1
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "MANA",
+        "fixed_vp": 6,
+        "count_character": 0
+      },
+      "axes": {
+        "cost": {
+          "reason": "菓子工房設備・動力・調理資料・事業費",
+          "assessment": "plausible"
+        },
+        "production": {
+          "reason": "食材・厨房用品の共同調達",
+          "assessment": "plausible"
+        },
+        "recycle": {
+          "reason": "厨房動力設備の共同利用",
+          "assessment": "needs_context"
+        },
+        "score": {
+          "reason": "菓子祭運営成果",
+          "assessment": "plausible"
+        }
+      },
+      "status": "desk_review_only"
+    }
+  ],
+  "checks": {
+    "previous": 21,
+    "additional": 179,
+    "total": 200,
+    "distinct_ids": 200,
+    "axis_assessments": {
+      "cost": {
+        "plausible": 164,
+        "needs_context": 12,
+        "reconsider": 3,
+        "not_applicable": 0
+      },
+      "production": {
+        "plausible": 106,
+        "needs_context": 19,
+        "reconsider": 5,
+        "not_applicable": 49
+      },
+      "recycle": {
+        "plausible": 138,
+        "needs_context": 34,
+        "reconsider": 7,
+        "not_applicable": 0
+      },
+      "score": {
+        "plausible": 87,
+        "needs_context": 5,
+        "reconsider": 0,
+        "not_applicable": 87
+      }
+    },
+    "new_rows_reconsider": 14,
+    "new_rows_needs_context_only": 57,
+    "new_rows_no_flag": 108,
+    "mechanical_changes": 0
+  },
+  "priority": [
+    {
+      "id": "C012",
+      "name": "工房写真の記録士 璃子",
+      "issues": [
+        {
+          "axis": "production",
+          "reason": "写真記録で部材を特定しても物品供給には直結しない"
+        }
+      ]
+    },
+    {
+      "id": "C019",
+      "name": "交番の相談員 杏奈",
+      "issues": [
+        {
+          "axis": "recycle",
+          "reason": "防災晶材を提供する根拠が弱い"
+        }
+      ]
+    },
+    {
+      "id": "C022",
+      "name": "巡礼診療の聖女 聖良",
+      "issues": [
+        {
+          "axis": "production",
+          "reason": "治癒晶の精製・回収が診療職の通常活動として弱い"
+        }
+      ]
+    },
+    {
+      "id": "C045",
+      "name": "翼の園の先生 アメリア",
+      "issues": [
+        {
+          "axis": "recycle",
+          "reason": "保育施設から晶材提供は弱い"
+        }
+      ]
+    },
+    {
+      "id": "C065",
+      "name": "夜晶撮影の観測士 イヴ",
+      "issues": [
+        {
+          "axis": "production",
+          "reason": "撮影で採取位置を特定しても晶材供給は間接的"
+        }
+      ]
+    },
+    {
+      "id": "C079",
+      "name": "鉄道案内の乗務員 フレア",
+      "issues": [
+        {
+          "axis": "recycle",
+          "reason": "案内係から晶材供給は弱い"
+        }
+      ]
+    },
+    {
+      "id": "C128",
+      "name": "交易夜会のバニーガール ルージュ",
+      "issues": [
+        {
+          "axis": "recycle",
+          "reason": "夜会接客から晶材提供は弱い"
+        }
+      ]
+    },
+    {
+      "id": "C133",
+      "name": "遺跡宿の女主人 リュカ",
+      "issues": [
+        {
+          "axis": "cost",
+          "reason": "宿の運営に星晶だけを大量投入する根拠が弱い"
+        }
+      ]
+    },
+    {
+      "id": "C144",
+      "name": "潮風の宿の女将 カトレア",
+      "issues": [
+        {
+          "axis": "cost",
+          "reason": "宿の整備資材と大量の魔力・晶材。魔力5は宿事業から想像しにくい"
+        }
+      ]
+    },
+    {
+      "id": "C154",
+      "name": "星晶の観測員 ソフィア",
+      "issues": [
+        {
+          "axis": "production",
+          "reason": "観測で採取位置を特定しても晶材供給は間接的"
+        }
+      ]
+    },
+    {
+      "id": "C156",
+      "name": "街角の花屋 メリア",
+      "issues": [
+        {
+          "axis": "recycle",
+          "reason": "普通の花屋から星晶提供は弱い"
+        }
+      ]
+    },
+    {
+      "id": "C188",
+      "name": "古文書修復の聖女 アリーナ",
+      "issues": [
+        {
+          "axis": "production",
+          "reason": "文書の修復から魔力2を得る根拠が弱い"
+        }
+      ]
+    },
+    {
+      "id": "C192",
+      "name": "工房支援の財務総監 クラリス",
+      "issues": [
+        {
+          "axis": "recycle",
+          "reason": "金融家から魔力提供は間接的"
+        }
+      ]
+    },
+    {
+      "id": "C197",
+      "name": "星晶遺跡の女探偵 ミュラ",
+      "issues": [
+        {
+          "axis": "cost",
+          "reason": "遺跡調査・保全用晶材のみで探偵の活動を整える根拠が弱い"
+        },
+        {
+          "axis": "recycle",
+          "reason": "探偵の調査活動から魔力提供は弱い"
+        }
+      ]
+    }
+  ],
+  "limitations": "机上の意味整合性一次レビュー。plausibleは世界観上の仮説明でありユーザー理解度・バランス・実装の合格ではない。旧21件は文章監査で同一評価尺度未付与。R2のみ、R3差分は別監査。星晶単独費用は仮説明の妥当性を別試験。"
+}
