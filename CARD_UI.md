@@ -30,3 +30,6 @@
 
 ## V1.0 ドラフト比較追補
 [CARD_UI_V10.md](CARD_UI_V10.md) と [独立HTML試作](docs/draft_ui_v10.html) を参照。7枚横重ね14/24mmと全体表示、4+3卓上配置を比較。所属後の下端配置とルールは変更しない。
+
+## V1.1 アイコン意匠追補
+[CARD_UI_V11.md](CARD_UI_V11.md)、[SVG素材](assets/ui/icons_v11.svg)、[比較用HTML](docs/icon_proof_v11.html) を参照。資源四角・属性円・パトロン八角冠・エース盾階級章・本人固有肖像を区別。名称と色対応は候補、人物ルールは未変更。
