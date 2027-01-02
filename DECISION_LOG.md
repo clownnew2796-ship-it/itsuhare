@@ -54,3 +54,5 @@
 - D036 CP-M01 統括案。docs/CP-M01.md、DEVELOPMENT_STATUS.md、TASK_QUEUE.md、本履歴を更新。主系列と草稿の重複を分離し、試遊C2・対照B2、意匠Bは暫定。37件通過。AI比較は計画のみ。仕様採否・人物・実装・main変更なし。
 
 - D037 CP-003.7　src/engine.pyの閾値を盤面別に分離。src/audit37.py・report37.py・tables37.py、tests/test_audit37.py・check_audit37.py、docs/CP0037.mdとcp0037配下、進捗と課題を更新。加入・資源化の排他性と得点転換を3,360試合で再監査。43件通過。試験限定、採否変更なし。
+
+- D038 CP-M02監査提案（採否変更なし）。#21/#10/#20の固定コミットを照合、200ID・代表20・W2S3 B/C/D・W4ABC・B1Cの差分を独立静的検査。実効性能100/100/106/111。docs/CP-M02_PROFILE_GATE.md に比較ゲートと保留条件を記録。新規対戦・正式採用・main統合なし。
