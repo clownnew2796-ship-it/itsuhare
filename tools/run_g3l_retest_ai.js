@@ -1,0 +1,124 @@
+// G3i bounded production and final achievement alternatives. No changes to canonical card data.
+// git fetch origin characters/cp-char-001-002
+// node tools/run_g3l_retest_ai.js [start] [count] > result.json
+const {execFileSync}=require("node:child_process");
+const ref="eeace423fce41b099e2749d549d113ea1d240959";
+const read=p=>execFileSync("git",["show",ref+":"+p],{encoding:"utf8"});
+const lines=read("scripts/b2_full_round_diagnostic.js").split("\n");
+if(!lines[1].startsWith("const profiles="))throw Error("pinned format");
+const base=JSON.parse(lines[1].slice(15).replace(/;$/,"")).B10;
+const w=JSON.parse(read("data/proposals/W6-score-exit-redundancy.json"));
+const w5=JSON.parse(read("data/proposals/W5-five-color-strategy-comparison.json"));
+const overlay=JSON.parse(read("data/proposals/W4B-occupation-balance-overlay.json"));
+const res=["MAT","MANA","KNOW","REN","REL"],vec=o=>res.map(k=>o[k]||0),eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b),clone=x=>JSON.parse(JSON.stringify(x));
+for(const c of base){let x=overlay.rows.find(r=>r.id===c.id);if(!x||c.attr!==x.attribute||!eq(c.cost,vec(x.performance.cost))||!eq(c.out,vec(x.performance.production))||res[c.rec]!==x.performance.recycle||c.vp!==x.performance.fixed_vp||c.co!==x.performance.count_character)throw Error(c.id);}
+const variants={};
+for(const key of ["MPLUS"]){
+ const cards=clone(base);
+ if(true)for(const [id,k] of [["C013",4],["C017",3],["C061",3],["C067",4],["C078",3],["C090",4]]){const c=cards.find(x=>x.id===id);if(c.out[2]!==2)throw Error(id);c.out[2]--;c.out[k]++;}
+ if(key==="BASE"||key==="G3E"){variants[key]=cards;continue;}
+ for(const q of w.patches.filter(x=>x.attribute!=="神秘")){
+  const c=cards.find(x=>x.id===q.id);
+  if(!eq(c.cost,vec(q.before.cost))||!eq(c.out,vec(q.before.production))||c.vp!==q.before.fixed_vp||c.co!==q.before.count_character||res[c.rec]!==q.before.recycle)throw Error(q.id);
+  if(q.id==="C128"&&key!=="YTRI")continue;
+  c.vp=Math.floor(q.before.fixed_vp/2);c.effect=clone(q.effect);
+  c.effect.cap=Math.min(q.effect.cap,q.before.fixed_vp+(Object.keys(q.before.production).length?2:3))-c.vp;
+  if(q.id==="C046"&&key!=="YTRI")c.effect={kind:"attribute_score",attribute:"社交",per:2,cap:6};
+  if(q.id==="C043"&&key!=="YTRI")c.effect={kind:"complete_attribute_set_score",attributes:["社交",{"C043":"技巧","C046":"英知","C128":"神秘"}[q.id]],per:3,cap:6};
+ }
+ if(key!=="COMBO"){
+  for(const q of w5.patches.filter(x=>["M","W","S"].includes(x.group))){
+   const c=cards.find(x=>x.id===q.id);
+   if(!eq(c.cost,vec(q.before.cost))||!eq(c.out,vec(q.before.production))||c.vp!==q.before.fixed_vp||c.co!==q.before.count_character||res[c.rec]!==q.before.recycle)throw Error(q.id);
+   c.co=0;c.vp=q.id==="C142"?6:4;c.effect=clone(q.effect);
+   c.effect.per=q.id==="C142"?(key!=="COMBO"?12:9):(key!=="COMBO"?4:3);
+   c.effect.cap=(key!=="COMBO"?32:24)-c.vp;
+  }
+  if(key==="H24P")for(const q of w5.patches.filter(x=>x.group==="P")){
+   const c=cards.find(x=>x.id===q.id);
+   if(!eq(c.out,vec(q.before.production))||!eq(c.cost,vec(q.before.cost)))throw Error(q.id);
+   c.out=vec(q.delta.production);
+  }
+ }
+ if(true)for(const [id,attr,old,baseVP] of [["C057","献身",10,6],["C191","技巧",12,6],["C051","英知",11,6],["C147","社交",12,6],["C193","神秘",14,8]]){
+  const c=cards.find(x=>x.id===id);if(c.attr!==attr||c.vp!==old||c.co!==0||c.effect||c.out.some(Boolean))throw Error(id);
+  c.vp=baseVP;c.effect={kind:"attribute_score",attribute:attr,per:3,cap:26-baseVP};
+ }
+ if(key==="JOIN"||true)for(const [id,vp,n] of [["C128",5,1],["C133",6,2],["C137",6,2],["C113",6,1]]){
+  const c=cards.find(x=>x.id===id);if(c.vp!==vp||c.co||c.effect||c.out.some(Boolean))throw Error(id);
+  c.vp-=n;c.joinMerit=n;
+ }
+ if(key==="MERIT"||true)for(const [id,vp] of [["C050",11],["C053",11],["C195",10]]){
+  const c=cards.find(x=>x.id===id);if(c.vp!==vp||c.co||c.effect||c.out.some(Boolean))throw Error(id);
+  c.vp=5;c.effect={kind:"merit_score",per:2,cap:19};
+ }
+ if(key==="PROD"||true)for(const q of w5.patches.filter(x=>x.group==="D")){
+  const c=cards.find(x=>x.id===q.id);if(!eq(c.cost,vec(q.before.cost))||!eq(c.out,vec(q.before.production))||c.effect)throw Error(q.id);
+  c.out=vec(q.delta.production);c.prodEffect=clone(q.effect);
+ }
+ if(true){
+  for(const id of ["C128","C133","C137","C113"]){let c=cards.find(x=>x.id===id);c.vp+=c.joinMerit;}
+  for(const [id,attr] of [["C075","献身"],["C151","技巧"],["C071","英知"],["C092","社交"],["C085","神秘"]]){
+   const c=cards.find(x=>x.id===id);if(c.attr!==attr||c.effect||c.joinMerit||c.co||c.cost.reduce((a,b)=>a+b,0)>3)throw Error(id);c.joinMerit=1;
+  }
+ }
+ if(true)for(const id of ["C050","C053","C195"]){let c=cards.find(x=>x.id===id);if(c.effect.kind!=="merit_score")throw Error(id);c.effect.per=3;c.effect.cap=27;}
+ if(key==="UNCAP")for(const id of ["C059","C143","C130","C192","C196","C142","C057","C191","C051","C147","C193"]){let c=cards.find(x=>x.id===id);if(!c.effect)throw Error(id);c.effect.cap=1000000;}
+ variants[key]=cards;
+}
+let source=lines.slice(2).join("\n").split(" // small hand-crafted regression")[0];function rep(a,b){if(source.split(a).length!==2)throw Error(a);source=source.replace(a,b)}
+rep("const score=b=>b.joined.reduce((s,c)=>s+c.vp+c.co*b.joined.length,0);",`const count=(b,a)=>b.joined.filter(c=>c.attr===a).length;
+ function effectScore(b,c){const e=c.effect;if(!e)return 0;let n;if(e.kind==="attribute_score")n=count(b,e.attribute);else if(e.kind==="total_character_score")n=b.joined.length;else if(e.kind==="merit_score")n=(b.award||0)+(b.joinMerit||0);else if(e.kind==="complete_attribute_set_score")n=Math.min(...e.attributes.map(a=>count(b,a)));else throw Error(e.kind);return Math.min(e.cap,e.per*n)}
+ const score=b=>b.joined.reduce((s,c)=>s+c.vp+c.co*b.joined.length+effectScore(b,c),0);
+ function forecast(b,t,c){const e=c.effect;if(!e)return 0;const n=b.joined.length,remaining=2*(5-t),project=a=>count(b,a)+(c.attr===a?1:0)+Math.max(0,remaining-1)*(count(b,a)+1)/(n+5);let v;if(e.kind==="attribute_score")v=project(e.attribute);else if(e.kind==="total_character_score")v=n+remaining;else if(e.kind==="merit_score")v=(b.award||0)+(b.joinMerit||0)+(4-t)*1.2;else if(e.kind==="complete_attribute_set_score")v=Math.min(...e.attributes.map(project));else throw Error(e.kind);return Math.min(e.cap,e.per*v)}
+ const collectorBonus=(b,c)=>{let n=count(b,c.attr),bonus=.3*Math.min(n,4);for(const q of b.joined){let e=q.effect;if(e&&e.kind==="attribute_score"&&e.attribute===c.attr&&effectScore(b,q)<e.cap)bonus+=e.per*.7;if(e&&e.kind==="complete_attribute_set_score"&&e.attributes.includes(c.attr)&&n===Math.min(...e.attributes.map(a=>count(b,a)))&&effectScore(b,q)<e.cap)bonus+=e.per*.5;}return bonus;};
+ if(effectScore({joined:[{attr:"英知"},{attr:"英知"}]},{effect:{kind:"attribute_score",attribute:"英知",per:2,cap:3}})!==3)throw Error("cap");
+ if(effectScore({joined:[{attr:"英知"},{attr:"技巧"}]},{effect:{kind:"complete_attribute_set_score",attributes:["英知","技巧","献身"],per:4,cap:12}})!==0)throw Error("set");`);
+rep("x.c.vp||x.c.co","x.c.vp||x.c.co||x.c.effect");
+rep('const value=(b,t,c,s)=>(c.vp+(s==="growth"?1:.5)*c.co*(b.joined.length+2*(5-t))+c.income*(4-t)*(s==="growth"?1.7:.65)+.2)/c.price;',`const value=(b,t,c,s)=>{const a=(s==="collector"||s==="combo"||s==="wide")?styleFor("dynamic",b,t):s;return (c.vp+(a==="growth"?1:.5)*forecast(b,t,c)+(a==="growth"?1:.5)*c.co*(b.joined.length+2*(5-t))+c.income*(4-t)*(a==="growth"?1.7:.65)+.2+(c.joinMerit||0)+((s==="collector"||s==="combo"||s==="wide")?collectorBonus(b,c):0))/c.price;};`);
+rep("picked:0,discard:0","picked:0,discard:0,events:{}");
+rep("ts[j].picked+=7;ts[j].discard+=7-bits(m);","ts[j].picked+=7;ts[j].discard+=7-bits(m);owned[j].forEach((c,i)=>{ts[j].events[c.id]={kept:!!(m>>i&1),joined:false,points:0,bonus:0}});");
+rep("return {...s,gap,score:score(b)","const counts={};for(const c of b.joined){let e=s.events[c.id];e.joined=true;e.points=c.vp+c.co*b.joined.length+effectScore(b,c);e.bonus=effectScore(b,c);e.fixed=c.vp;e.multiplier=c.co*b.joined.length;e.attr=c.attr;counts[c.attr]=(counts[c.attr]||0)+1;}return {...s,counts,gap,score:score(b)");
+rep("out:[2,1,1,0,0],surplus:0,wild:0","out:[2,1,1,0,0],surplus:0,wild:0,award:0,joinMerit:0,unit:0,roundProd:zero()");
+rep("out:b.out.slice(),surplus:b.surplus,wild:b.wild","out:b.out.slice(),surplus:b.surplus,wild:b.wild,award:b.award,joinMerit:b.joinMerit,unit:b.unit,roundProd:b.roundProd.slice()");
+rep("const score=b=>b.joined.reduce((s,c)=>s+c.vp+c.co*b.joined.length+effectScore(b,c),0);","const score=b=>b.award+b.joinMerit+achievement(b)+b.joined.reduce((s,c)=>s+c.vp+c.co*b.joined.length+effectScore(b,c),0); function achievement(b){if(b.unit<2)return 0;const colors=['献身','技巧','英知','社交','神秘'];return (b.unit===6?0:3)*colors.filter(a=>count(b,a)>=3).length+(b.unit===7?0:4)*Math.min(...colors.map(a=>count(b,a)))+(b.unit===5?0:1)*b.joined.filter(c=>c.price>=8).length;}");
+rep("const n=b.out[k];if(track)","const n=b.out[k];b.roundProd[k]=n;if(track)");
+rep("return [v,-z.pending.length]","if(z.unit>=4)v+=Math.min(2,z.roundProd.filter(n=>n>=3).length);if(t<4&&z.unit>=2)v+=.7*(achievement(z)-achievement(b));return [v,-z.pending.length]");
+rep("function game(cards,ord,mode,styles){const bs=[newBoard(),newBoard()],ts=bs.map","function game(cards,ord,mode,styles,unit){const bs=[newBoard(),newBoard()];bs.forEach(b=>b.unit=unit);const ts=bs.map");
+rep("runRound(bs[j],owned[j],m,ts[j],t)}","runRound(bs[j],owned[j],m,ts[j],t)}if(unit>=4){const won=[0,0];for(let k=0;k<5;k++){const a=bs[0].roundProd[k],b=bs[1].roundProd[k];if(Math.max(a,b)>=3&&a!==b)won[a>b?0:1]++;}for(let j=0;j<2;j++)bs[j].award+=Math.min(2,won[j]);}");
+rep("return {...s,counts,gap,score:score(b)","return {...s,counts,gap,award:b.award,achievement:achievement(b),score:score(b)");
+rep("const styleFor=(s,b,t)=>",`function output(b,k){return b.out[k]+b.joined.reduce((s,c)=>{let e=c.prodEffect;return s+(e&&["MAT","MANA","KNOW","REN","REL"][k]===e.resource?Math.min(e.cap,e.per*count(b,e.attribute)):0)},0);}
+function projectedIncome(b,c){let e=c.prodEffect;return c.income+(e?Math.min(e.cap,e.per*(count(b,e.attribute)+(c.attr===e.attribute?1:0))):0);}
+function finish(b,c){b.joined.push(c);b.joinMerit+=c.joinMerit||0;for(let j=0;j<5;j++)b.out[j]+=c.out[j];}
+const styleFor=(s,b,t)=>`);
+if(source.split("b.joined.push(p.c);for(let j=0;j<5;j++)b.out[j]+=p.c.out[j];").length!==3)throw Error("join anchors");
+source=source.replaceAll("b.joined.push(p.c);for(let j=0;j<5;j++)b.out[j]+=p.c.out[j];","finish(b,p.c);");
+rep("const initial=b.out.slice();","const initial=[0,1,2,3,4].map(k=>output(b,k));");
+rep("const n=b.out[k];b.roundProd[k]=n;","const n=output(b,k);b.roundProd[k]=n;");
+rep("p.n[h]-b.out[h]>=p.n[r]-b.out[r]","p.n[h]-output(b,h)>=p.n[r]-output(b,r)");
+source=source.replaceAll("sum(b.out)","sum([0,1,2,3,4].map(k=>output(b,k)))");
+rep("c.income*(4-t)","projectedIncome(b,c)*(4-t)");
+rep("award:b.award,achievement:achievement(b)","award:b.award,joinMerit:b.joinMerit,achievement:achievement(b)");
+rep("return [v,-z.pending.length]","if((s==='combo'||s==='wide')&&t<4){for(const c of b.joined)v+=.9*(effectScore(z,c)-effectScore(b,c));for(const c of z.joined.slice(b.joined.length)){const without={...z,joined:z.joined.filter(q=>q.id!==c.id)};v+=.7*(forecast(without,t,c)-forecast(b,t,c));}}return [v,-z.pending.length]");
+
+rep("award:0,joinMerit:0,unit:0,roundProd:zero()","award:0,joinMerit:0,unit:0,policy:'combo',t:1,phase:-1,roundProd:zero()");
+rep("joinMerit:b.joinMerit,unit:b.unit,roundProd:b.roundProd.slice()","joinMerit:b.joinMerit,unit:b.unit,policy:b.policy,t:b.t,phase:b.phase,roundProd:b.roundProd.slice()");
+rep("bs.forEach(b=>b.unit=unit)","bs.forEach((b,i)=>{b.unit=unit;b.policy=styles[i]})");
+rep("const old=b.joined.length;","b.t=t;b.phase=-1;const old=b.joined.length;");
+rep("const n=output(b,k);b.roundProd[k]=n;","b.phase=k;const n=output(b,k);b.roundProd[k]=n;");
+rep("if(best<0||p.left<b.pending[best].left||p.left===b.pending[best].left&&p.c.id<b.pending[best].c.id)best=i","if(best<0||betterTarget(b,p,b.pending[best]))best=i");
+rep("if(p.n[k]&&(best<0||p.left<b.pending[best].left||p.left===b.pending[best].left&&p.c.id<b.pending[best].c.id))best=j","if(p.n[k]&&(best<0||betterTarget(b,p,b.pending[best])))best=j");
+rep("function evalPlan(b,t,hand,mask,s){",`function targetPriority(b,p){const c=p.c;let later=0;for(let k=b.phase+1;k<5;k++)later+=c.out[k];return (1.5*later+(4-b.t)*.6*projectedIncome(b,c)+.18*(c.vp+effectScore(b,c))+1.2*(c.joinMerit||0))/(p.left+.5);}
+ function betterTarget(b,p,q){if(b.policy==='priority'){let d=targetPriority(b,p)-targetPriority(b,q);if(d)return d>0;}return p.left<q.left||p.left===q.left&&p.c.id<q.c.id;}
+ const advanced=s=>s==='planner'||s==='priority';
+ const expanded=s=>s==='wide'||advanced(s);
+ function futureExtra(b,t){const remaining=2.5*(4-t),n=b.joined.length,project=a=>count(b,a)+remaining*(count(b,a)+1)/(n+5);let v=0;for(const c of b.joined){const e=c.effect;if(e){let x;if(e.kind==='attribute_score')x=project(e.attribute);else if(e.kind==='total_character_score')x=n+remaining;else if(e.kind==='merit_score')x=b.award+b.joinMerit+(4-t)*1.3;else if(e.kind==='complete_attribute_set_score')x=Math.min(...e.attributes.map(project));else throw Error(e.kind);v+=Math.min(e.cap,e.per*x)-effectScore(b,c);}v+=c.co*remaining;}return v;}
+ function boardPotential(b,z,t){let v=score(z)-score(b)+.7*(futureExtra(z,t)-futureExtra(b,t));const rem=4-t;for(let k=0;k<5;k++){const out=output(z,k);v+=rem*1.5*(Math.min(out,4)+.45*Math.max(0,out-4));}for(const p of z.pending){const c=p.c;const progress=(c.price-p.left)/c.price;let feasible=1;for(let k=0;k<5;k++)if(p.n[k]>rem*(output(z,k)+.5))feasible*=.5;v+=.6*progress*feasible*(c.vp+forecast(z,t,c)+rem*projectedIncome(z,c)+(c.joinMerit||0));}return v+.4*z.wild+Math.min(2,z.roundProd.filter(n=>n>=3).length);}
+ function evalPlan(b,t,hand,mask,s){`);
+rep("let v=0;if(t===4)","if(advanced(s)&&t<4)return [boardPotential(b,z,t),-z.pending.length];let v=0;if(t===4)");
+rep("if(bits(m)<=4)masks.push(m)","if(expanded(s)||bits(m)<=4)masks.push(m)");
+rep("function keep(b,t,hand,s){let beam=",`function keep(b,t,hand,s){if(expanded(s)){let best=0,sc=evalPlan(b,t,hand,0,s);for(let m=1;m<1<<hand.length;m++){const v=evalPlan(b,t,hand,m,s);if(cmp(v,sc)>0){sc=v;best=m;}}return best;}let beam=`);
+source+="\nconst checks=[];function check(n,x){if(!x)throw Error(n);checks.push(n)};let b=newBoard();const j={id:'J',attr:'献身',cost:[1,0,0,0,0],price:1,out:zero(),rec:0,vp:0,co:0,joinMerit:2};let z=runRound(copy(b),[j],1,null,1);check('join reward once',z.joinMerit===2);check('preview isolated',b.joinMerit===0);runRound(z,[],0,null,2);check('no repeat',z.joinMerit===2);check('scrap no reward',runRound(copy(b),[j],0,null,1).joinMerit===0);let m={effect:{kind:'merit_score',per:2,cap:19}};check('merit multiplier',effectScore({...z,award:3},m)===10);check('merit cap',effectScore({...z,award:10},m)===19);let p={id:'P',attr:'献身',out:zero(),prodEffect:{attribute:'献身',resource:'MAT',per:1,cap:4}};finish(b,p);check('attribute self counts',output(b,0)===3);check('dynamic production snapshot',runRound(copy(b),[j],1,null,1).roundProd[0]===3);check('later snapshot updates',output(runRound(copy(b),[j],1,null,1),0)===4);const hand=[j,{...j,id:'K'},{...j,id:'L'}];let full=newBoard();let chosen=keep(full,1,hand,'wide');check('full mask optimal',Array.from({length:8},(_,i)=>i).every(i=>cmp(evalPlan(full,1,hand,chosen,'wide'),evalPlan(full,1,hand,i,'wide'))>=0));let q1={c:{...j,id:'A',out:zero(),income:0},left:1},q2={c:{...j,id:'B',out:[0,0,0,2,0],income:2},left:1};check('default target stable',betterTarget(newBoard(),q1,q2));check('priority favors later production',betterTarget({...newBoard(),policy:'priority'},q2,q1));const rows=[];for(const [profile,cards] of Object.entries(profiles))for(const pair of [['planner','combo'],['priority','combo'],['planner','growth'],['priority','growth'],['planner','fixed'],['priority','fixed'],['planner','dynamic'],['priority','dynamic'],['priority','planner']])for(const seed of seeds){const ord=shuffle(seed);for(const seat of [0,1]){const styles=seat===0?pair:pair.slice().reverse();const z=game(cards,ord,10,styles,profile==='NOCOST'?5:profile==='NOMONO'?6:profile==='NOSET'?7:4);rows.push({profile,seed,pair:pair.join('/'),seat,a:z[seat],b:z[1-seat]})}}return {rows,checks};}\nreturn simulate(profiles,seeds);";
+const start=Number(process.argv[2]||771000),n=Number(process.argv[3]||16);if(!Number.isSafeInteger(start)||!Number.isSafeInteger(n)||n<2)throw Error("args");const seeds=Array.from({length:n},(_,i)=>start+i);
+const result=new Function("profiles","seeds",source)(variants,seeds);
+console.log(JSON.stringify({ref,seeds,...result},null,2));
