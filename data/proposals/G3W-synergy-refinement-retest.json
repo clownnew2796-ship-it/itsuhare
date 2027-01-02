@@ -1,0 +1,2036 @@
+{
+  "ref": "eeace423fce41b099e2749d549d113ea1d240959",
+  "seeds": [
+    791000,
+    791001,
+    791002,
+    791003,
+    791004,
+    791005,
+    791006,
+    791007,
+    791008,
+    791009,
+    791010,
+    791011
+  ],
+  "checks": [
+    "join reward once",
+    "preview isolated",
+    "no repeat",
+    "scrap no reward",
+    "merit multiplier",
+    "merit cap",
+    "attribute self counts",
+    "dynamic production snapshot",
+    "later snapshot updates",
+    "full mask optimal",
+    "default target stable",
+    "priority favors later production",
+    "equal choice patron",
+    "balance choice ace",
+    "separate multiplier",
+    "choice follows marginal score",
+    "capped multiplier chooses other",
+    "join token once",
+    "no token repeat",
+    "scrap grants no token",
+    "token preview isolated",
+    "award tie",
+    "award zero",
+    "threshold3 blocks two",
+    "threshold1 white patron",
+    "black ace",
+    "cap2 blocks third",
+    "cap5 permits third",
+    "green gives one",
+    "yellow patron blue ace",
+    "special paid once",
+    "spend removes base point",
+    "spend preview isolated",
+    "wild or ace cannot pay patron",
+    "later token completes",
+    "no repeat payment",
+    "spending reduces multiplier",
+    "two tokens atomic shortage",
+    "two tokens exact payment",
+    "no double spending two",
+    "two tokens removes ten points before new card",
+    "two ace payment",
+    "wild join reward completes next card",
+    "immediate resource chain",
+    "instant and wild no recurring reward",
+    "instant surplus converts",
+    "wild fee not paid by people",
+    "wild fee exact payment",
+    "same color not repeated and later color participates",
+    "reward preview isolated",
+    "scrap grants no resource reward",
+    "variable base floor",
+    "variable one matching",
+    "variable total max four",
+    "cross excludes own attribute",
+    "person multiplier cap and separate token"
+  ],
+  "synergyChanges": {
+    "FULL15": [],
+    "DYN15": [
+      {
+        "id": "C030",
+        "before": {
+          "id": "C030",
+          "cost": [
+            1,
+            1,
+            1,
+            2,
+            0
+          ],
+          "out": [
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          "rec": 4,
+          "vp": 0,
+          "co": 0,
+          "attr": "技巧",
+          "price": 5,
+          "income": 3
+        },
+        "after": {
+          "id": "C030",
+          "cost": [
+            1,
+            1,
+            1,
+            2,
+            0
+          ],
+          "out": [
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          "rec": 4,
+          "vp": 0,
+          "co": 0,
+          "attr": "技巧",
+          "price": 5,
+          "income": 3,
+          "prodEffect": {
+            "kind": "attribute_production",
+            "attribute": "技巧",
+            "resource": "MANA",
+            "per": 1,
+            "cap": 2
+          }
+        }
+      },
+      {
+        "id": "C039",
+        "before": {
+          "id": "C039",
+          "cost": [
+            3,
+            0,
+            1,
+            2,
+            0
+          ],
+          "out": [
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          "rec": 4,
+          "vp": 3,
+          "co": 0,
+          "attr": "英知",
+          "price": 6,
+          "income": 3,
+          "joinResource": 2,
+          "joinResourceN": 1
+        },
+        "after": {
+          "id": "C039",
+          "cost": [
+            3,
+            0,
+            1,
+            2,
+            0
+          ],
+          "out": [
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          "rec": 4,
+          "vp": 3,
+          "co": 0,
+          "attr": "英知",
+          "price": 6,
+          "income": 3,
+          "joinResource": 2,
+          "joinResourceN": 1,
+          "prodEffect": {
+            "kind": "attribute_production",
+            "attribute": "神秘",
+            "resource": "KNOW",
+            "per": 1,
+            "cap": 2
+          }
+        }
+      },
+      {
+        "id": "C106",
+        "before": {
+          "id": "C106",
+          "cost": [
+            1,
+            2,
+            0,
+            3,
+            0
+          ],
+          "out": [
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          "rec": 2,
+          "vp": 0,
+          "co": 0,
+          "attr": "社交",
+          "price": 6,
+          "income": 3
+        },
+        "after": {
+          "id": "C106",
+          "cost": [
+            1,
+            2,
+            0,
+            3,
+            0
+          ],
+          "out": [
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          "rec": 2,
+          "vp": 0,
+          "co": 0,
+          "attr": "社交",
+          "price": 6,
+          "income": 3,
+          "prodEffect": {
+            "kind": "attribute_production",
+            "attribute": "神秘",
+            "resource": "REN",
+            "per": 1,
+            "cap": 2
+          }
+        }
+      },
+      {
+        "id": "C114",
+        "before": {
+          "id": "C114",
+          "cost": [
+            2,
+            1,
+            1,
+            1,
+            0
+          ],
+          "out": [
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rec": 2,
+          "vp": 0,
+          "co": 0,
+          "attr": "献身",
+          "price": 5,
+          "income": 3
+        },
+        "after": {
+          "id": "C114",
+          "cost": [
+            2,
+            1,
+            1,
+            1,
+            0
+          ],
+          "out": [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rec": 2,
+          "vp": 0,
+          "co": 0,
+          "attr": "献身",
+          "price": 5,
+          "income": 3,
+          "prodEffect": {
+            "kind": "attribute_production",
+            "attribute": "献身",
+            "resource": "MAT",
+            "per": 1,
+            "cap": 2
+          }
+        }
+      }
+    ],
+    "CROSS15": [
+      {
+        "id": "C044",
+        "before": {
+          "id": "C044",
+          "cost": [
+            0,
+            2,
+            1,
+            1,
+            0
+          ],
+          "out": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rec": 4,
+          "vp": 0,
+          "co": 0,
+          "attr": "英知",
+          "price": 4,
+          "income": 0,
+          "effect": {
+            "kind": "attribute_score",
+            "attribute": "英知",
+            "per": 2,
+            "cap": 7
+          }
+        },
+        "after": {
+          "id": "C044",
+          "cost": [
+            0,
+            2,
+            1,
+            1,
+            0
+          ],
+          "out": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rec": 4,
+          "vp": 0,
+          "co": 0,
+          "attr": "英知",
+          "price": 4,
+          "income": 0,
+          "effect": {
+            "kind": "attribute_score",
+            "attribute": "神秘",
+            "per": 2,
+            "cap": 7
+          }
+        }
+      },
+      {
+        "id": "C120",
+        "before": {
+          "id": "C120",
+          "cost": [
+            1,
+            0,
+            1,
+            2,
+            0
+          ],
+          "out": [
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          "rec": 2,
+          "vp": 0,
+          "co": 0,
+          "attr": "技巧",
+          "price": 4,
+          "income": 2,
+          "effect": {
+            "kind": "attribute_score",
+            "attribute": "技巧",
+            "per": 1,
+            "cap": 4
+          }
+        },
+        "after": {
+          "id": "C120",
+          "cost": [
+            1,
+            0,
+            1,
+            2,
+            0
+          ],
+          "out": [
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          "rec": 2,
+          "vp": 0,
+          "co": 0,
+          "attr": "技巧",
+          "price": 4,
+          "income": 2,
+          "effect": {
+            "kind": "attribute_score",
+            "attribute": "社交",
+            "per": 1,
+            "cap": 4
+          }
+        }
+      },
+      {
+        "id": "C175",
+        "before": {
+          "id": "C175",
+          "cost": [
+            1,
+            3,
+            0,
+            2,
+            0
+          ],
+          "out": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rec": 2,
+          "vp": 0,
+          "co": 0,
+          "attr": "英知",
+          "price": 6,
+          "income": 0,
+          "effect": {
+            "kind": "attribute_score",
+            "attribute": "英知",
+            "per": 3,
+            "cap": 9
+          }
+        },
+        "after": {
+          "id": "C175",
+          "cost": [
+            1,
+            3,
+            0,
+            2,
+            0
+          ],
+          "out": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rec": 2,
+          "vp": 0,
+          "co": 0,
+          "attr": "英知",
+          "price": 6,
+          "income": 0,
+          "effect": {
+            "kind": "attribute_score",
+            "attribute": "社交",
+            "per": 3,
+            "cap": 9
+          }
+        }
+      },
+      {
+        "id": "C196",
+        "before": {
+          "id": "C196",
+          "cost": [
+            1,
+            1,
+            4,
+            0,
+            1
+          ],
+          "out": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rec": 0,
+          "vp": 0,
+          "co": 0,
+          "attr": "献身",
+          "price": 7,
+          "income": 0,
+          "effect": {
+            "kind": "attribute_score",
+            "attribute": "献身",
+            "per": 4,
+            "cap": 28
+          }
+        },
+        "after": {
+          "id": "C196",
+          "cost": [
+            1,
+            1,
+            4,
+            0,
+            1
+          ],
+          "out": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rec": 0,
+          "vp": 0,
+          "co": 0,
+          "attr": "献身",
+          "price": 7,
+          "income": 0,
+          "effect": {
+            "kind": "attribute_score",
+            "attribute": "英知",
+            "per": 4,
+            "cap": 28
+          }
+        }
+      }
+    ],
+    "PERSON15": [
+      {
+        "id": "C135",
+        "before": {
+          "id": "C135",
+          "cost": [
+            0,
+            0,
+            0,
+            0,
+            6
+          ],
+          "out": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rec": 0,
+          "vp": 10,
+          "co": 0,
+          "attr": "社交",
+          "price": 6,
+          "income": 0
+        },
+        "after": {
+          "id": "C135",
+          "cost": [
+            0,
+            0,
+            0,
+            0,
+            6
+          ],
+          "out": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rec": 0,
+          "vp": 0,
+          "co": 0,
+          "attr": "社交",
+          "price": 6,
+          "income": 0,
+          "effect": {
+            "kind": "merit_score",
+            "token": "patron",
+            "per": 2,
+            "cap": 14
+          }
+        }
+      },
+      {
+        "id": "C140",
+        "before": {
+          "id": "C140",
+          "cost": [
+            0,
+            0,
+            0,
+            0,
+            6
+          ],
+          "out": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rec": 4,
+          "vp": 12,
+          "co": 0,
+          "attr": "神秘",
+          "price": 6,
+          "income": 0
+        },
+        "after": {
+          "id": "C140",
+          "cost": [
+            0,
+            0,
+            0,
+            0,
+            6
+          ],
+          "out": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rec": 4,
+          "vp": 0,
+          "co": 0,
+          "attr": "神秘",
+          "price": 6,
+          "income": 0,
+          "effect": {
+            "kind": "merit_score",
+            "token": "ace",
+            "per": 3,
+            "cap": 18
+          }
+        }
+      }
+    ],
+    "SYNERGY15": [
+      {
+        "id": "C030",
+        "before": {
+          "id": "C030",
+          "cost": [
+            1,
+            1,
+            1,
+            2,
+            0
+          ],
+          "out": [
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          "rec": 4,
+          "vp": 0,
+          "co": 0,
+          "attr": "技巧",
+          "price": 5,
+          "income": 3
+        },
+        "after": {
+          "id": "C030",
+          "cost": [
+            1,
+            1,
+            1,
+            2,
+            0
+          ],
+          "out": [
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          "rec": 4,
+          "vp": 0,
+          "co": 0,
+          "attr": "技巧",
+          "price": 5,
+          "income": 3,
+          "prodEffect": {
+            "kind": "attribute_production",
+            "attribute": "技巧",
+            "resource": "MANA",
+            "per": 1,
+            "cap": 2
+          }
+        }
+      },
+      {
+        "id": "C039",
+        "before": {
+          "id": "C039",
+          "cost": [
+            3,
+            0,
+            1,
+            2,
+            0
+          ],
+          "out": [
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          "rec": 4,
+          "vp": 3,
+          "co": 0,
+          "attr": "英知",
+          "price": 6,
+          "income": 3,
+          "joinResource": 2,
+          "joinResourceN": 1
+        },
+        "after": {
+          "id": "C039",
+          "cost": [
+            3,
+            0,
+            1,
+            2,
+            0
+          ],
+          "out": [
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          "rec": 4,
+          "vp": 3,
+          "co": 0,
+          "attr": "英知",
+          "price": 6,
+          "income": 3,
+          "joinResource": 2,
+          "joinResourceN": 1,
+          "prodEffect": {
+            "kind": "attribute_production",
+            "attribute": "神秘",
+            "resource": "KNOW",
+            "per": 1,
+            "cap": 2
+          }
+        }
+      },
+      {
+        "id": "C044",
+        "before": {
+          "id": "C044",
+          "cost": [
+            0,
+            2,
+            1,
+            1,
+            0
+          ],
+          "out": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rec": 4,
+          "vp": 0,
+          "co": 0,
+          "attr": "英知",
+          "price": 4,
+          "income": 0,
+          "effect": {
+            "kind": "attribute_score",
+            "attribute": "英知",
+            "per": 2,
+            "cap": 7
+          }
+        },
+        "after": {
+          "id": "C044",
+          "cost": [
+            0,
+            2,
+            1,
+            1,
+            0
+          ],
+          "out": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rec": 4,
+          "vp": 0,
+          "co": 0,
+          "attr": "英知",
+          "price": 4,
+          "income": 0,
+          "effect": {
+            "kind": "attribute_score",
+            "attribute": "神秘",
+            "per": 2,
+            "cap": 7
+          }
+        }
+      },
+      {
+        "id": "C106",
+        "before": {
+          "id": "C106",
+          "cost": [
+            1,
+            2,
+            0,
+            3,
+            0
+          ],
+          "out": [
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          "rec": 2,
+          "vp": 0,
+          "co": 0,
+          "attr": "社交",
+          "price": 6,
+          "income": 3
+        },
+        "after": {
+          "id": "C106",
+          "cost": [
+            1,
+            2,
+            0,
+            3,
+            0
+          ],
+          "out": [
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          "rec": 2,
+          "vp": 0,
+          "co": 0,
+          "attr": "社交",
+          "price": 6,
+          "income": 3,
+          "prodEffect": {
+            "kind": "attribute_production",
+            "attribute": "神秘",
+            "resource": "REN",
+            "per": 1,
+            "cap": 2
+          }
+        }
+      },
+      {
+        "id": "C114",
+        "before": {
+          "id": "C114",
+          "cost": [
+            2,
+            1,
+            1,
+            1,
+            0
+          ],
+          "out": [
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rec": 2,
+          "vp": 0,
+          "co": 0,
+          "attr": "献身",
+          "price": 5,
+          "income": 3
+        },
+        "after": {
+          "id": "C114",
+          "cost": [
+            2,
+            1,
+            1,
+            1,
+            0
+          ],
+          "out": [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rec": 2,
+          "vp": 0,
+          "co": 0,
+          "attr": "献身",
+          "price": 5,
+          "income": 3,
+          "prodEffect": {
+            "kind": "attribute_production",
+            "attribute": "献身",
+            "resource": "MAT",
+            "per": 1,
+            "cap": 2
+          }
+        }
+      },
+      {
+        "id": "C120",
+        "before": {
+          "id": "C120",
+          "cost": [
+            1,
+            0,
+            1,
+            2,
+            0
+          ],
+          "out": [
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          "rec": 2,
+          "vp": 0,
+          "co": 0,
+          "attr": "技巧",
+          "price": 4,
+          "income": 2,
+          "effect": {
+            "kind": "attribute_score",
+            "attribute": "技巧",
+            "per": 1,
+            "cap": 4
+          }
+        },
+        "after": {
+          "id": "C120",
+          "cost": [
+            1,
+            0,
+            1,
+            2,
+            0
+          ],
+          "out": [
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          "rec": 2,
+          "vp": 0,
+          "co": 0,
+          "attr": "技巧",
+          "price": 4,
+          "income": 2,
+          "effect": {
+            "kind": "attribute_score",
+            "attribute": "社交",
+            "per": 1,
+            "cap": 4
+          }
+        }
+      },
+      {
+        "id": "C135",
+        "before": {
+          "id": "C135",
+          "cost": [
+            0,
+            0,
+            0,
+            0,
+            6
+          ],
+          "out": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rec": 0,
+          "vp": 10,
+          "co": 0,
+          "attr": "社交",
+          "price": 6,
+          "income": 0
+        },
+        "after": {
+          "id": "C135",
+          "cost": [
+            0,
+            0,
+            0,
+            0,
+            6
+          ],
+          "out": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rec": 0,
+          "vp": 0,
+          "co": 0,
+          "attr": "社交",
+          "price": 6,
+          "income": 0,
+          "effect": {
+            "kind": "merit_score",
+            "token": "patron",
+            "per": 2,
+            "cap": 14
+          }
+        }
+      },
+      {
+        "id": "C140",
+        "before": {
+          "id": "C140",
+          "cost": [
+            0,
+            0,
+            0,
+            0,
+            6
+          ],
+          "out": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rec": 4,
+          "vp": 12,
+          "co": 0,
+          "attr": "神秘",
+          "price": 6,
+          "income": 0
+        },
+        "after": {
+          "id": "C140",
+          "cost": [
+            0,
+            0,
+            0,
+            0,
+            6
+          ],
+          "out": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rec": 4,
+          "vp": 0,
+          "co": 0,
+          "attr": "神秘",
+          "price": 6,
+          "income": 0,
+          "effect": {
+            "kind": "merit_score",
+            "token": "ace",
+            "per": 3,
+            "cap": 18
+          }
+        }
+      },
+      {
+        "id": "C175",
+        "before": {
+          "id": "C175",
+          "cost": [
+            1,
+            3,
+            0,
+            2,
+            0
+          ],
+          "out": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rec": 2,
+          "vp": 0,
+          "co": 0,
+          "attr": "英知",
+          "price": 6,
+          "income": 0,
+          "effect": {
+            "kind": "attribute_score",
+            "attribute": "英知",
+            "per": 3,
+            "cap": 9
+          }
+        },
+        "after": {
+          "id": "C175",
+          "cost": [
+            1,
+            3,
+            0,
+            2,
+            0
+          ],
+          "out": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rec": 2,
+          "vp": 0,
+          "co": 0,
+          "attr": "英知",
+          "price": 6,
+          "income": 0,
+          "effect": {
+            "kind": "attribute_score",
+            "attribute": "社交",
+            "per": 3,
+            "cap": 9
+          }
+        }
+      },
+      {
+        "id": "C196",
+        "before": {
+          "id": "C196",
+          "cost": [
+            1,
+            1,
+            4,
+            0,
+            1
+          ],
+          "out": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rec": 0,
+          "vp": 0,
+          "co": 0,
+          "attr": "献身",
+          "price": 7,
+          "income": 0,
+          "effect": {
+            "kind": "attribute_score",
+            "attribute": "献身",
+            "per": 4,
+            "cap": 28
+          }
+        },
+        "after": {
+          "id": "C196",
+          "cost": [
+            1,
+            1,
+            4,
+            0,
+            1
+          ],
+          "out": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rec": 0,
+          "vp": 0,
+          "co": 0,
+          "attr": "献身",
+          "price": 7,
+          "income": 0,
+          "effect": {
+            "kind": "attribute_score",
+            "attribute": "英知",
+            "per": 4,
+            "cap": 28
+          }
+        }
+      }
+    ]
+  },
+  "summary": [
+    {
+      "profile": "FULL15",
+      "mode": 7,
+      "n": 36,
+      "seats": 72,
+      "avg": 65.93055555555556,
+      "min": 47,
+      "max": 93,
+      "joined": 11.708333333333334,
+      "r1two": 0.8611111111111112,
+      "zeroRound": 0,
+      "pending": 0.08333333333333333,
+      "prod": 48.90277777777778,
+      "waste": 17.458333333333332,
+      "personSpent": 0.4305555555555556,
+      "absMargin": 14.194444444444445,
+      "mixedWin": 0.5416666666666666,
+      "personMultiplier": 7.555555555555555,
+      "usage": {
+        "C030": {
+          "picked": 21,
+          "joined": 3,
+          "meanPoints": 0
+        },
+        "C039": {
+          "picked": 9,
+          "joined": 3,
+          "meanPoints": 3
+        },
+        "C106": {
+          "picked": 15,
+          "joined": 0,
+          "meanPoints": null
+        },
+        "C114": {
+          "picked": 9,
+          "joined": 5,
+          "meanPoints": 0
+        },
+        "C044": {
+          "picked": 3,
+          "joined": 1,
+          "meanPoints": 7
+        },
+        "C175": {
+          "picked": 12,
+          "joined": 3,
+          "meanPoints": 9
+        },
+        "C196": {
+          "picked": 9,
+          "joined": 4,
+          "meanPoints": 20
+        },
+        "C120": {
+          "picked": 0,
+          "joined": 0,
+          "meanPoints": null
+        },
+        "C135": {
+          "picked": 6,
+          "joined": 1,
+          "meanPoints": 10
+        },
+        "C140": {
+          "picked": 9,
+          "joined": 4,
+          "meanPoints": 12
+        }
+      }
+    },
+    {
+      "profile": "FULL15",
+      "mode": 10,
+      "n": 36,
+      "seats": 72,
+      "avg": 77.73611111111111,
+      "min": 55,
+      "max": 110,
+      "joined": 12.583333333333334,
+      "r1two": 0.9861111111111112,
+      "zeroRound": 0,
+      "pending": 0.09722222222222222,
+      "prod": 51.388888888888886,
+      "waste": 15.76388888888889,
+      "personSpent": 0.7222222222222222,
+      "absMargin": 12.472222222222221,
+      "mixedWin": 0.5208333333333334,
+      "personMultiplier": 8.944444444444445,
+      "usage": {
+        "C030": {
+          "picked": 13,
+          "joined": 6,
+          "meanPoints": 0
+        },
+        "C039": {
+          "picked": 10,
+          "joined": 4,
+          "meanPoints": 3
+        },
+        "C106": {
+          "picked": 4,
+          "joined": 0,
+          "meanPoints": null
+        },
+        "C114": {
+          "picked": 5,
+          "joined": 0,
+          "meanPoints": null
+        },
+        "C044": {
+          "picked": 5,
+          "joined": 4,
+          "meanPoints": 7
+        },
+        "C175": {
+          "picked": 14,
+          "joined": 9,
+          "meanPoints": 8.666666666666666
+        },
+        "C196": {
+          "picked": 10,
+          "joined": 8,
+          "meanPoints": 22
+        },
+        "C120": {
+          "picked": 8,
+          "joined": 5,
+          "meanPoints": 3.2
+        },
+        "C135": {
+          "picked": 4,
+          "joined": 0,
+          "meanPoints": null
+        },
+        "C140": {
+          "picked": 6,
+          "joined": 1,
+          "meanPoints": 12
+        }
+      }
+    },
+    {
+      "profile": "DYN15",
+      "mode": 7,
+      "n": 36,
+      "seats": 72,
+      "avg": 66.29166666666667,
+      "min": 43,
+      "max": 94,
+      "joined": 11.625,
+      "r1two": 0.8611111111111112,
+      "zeroRound": 0,
+      "pending": 0.125,
+      "prod": 49.125,
+      "waste": 17.65277777777778,
+      "personSpent": 0.3611111111111111,
+      "absMargin": 14.972222222222221,
+      "mixedWin": 0.5625,
+      "personMultiplier": 7.5,
+      "usage": {
+        "C030": {
+          "picked": 21,
+          "joined": 8,
+          "meanPoints": 0
+        },
+        "C039": {
+          "picked": 9,
+          "joined": 1,
+          "meanPoints": 3
+        },
+        "C106": {
+          "picked": 15,
+          "joined": 0,
+          "meanPoints": null
+        },
+        "C114": {
+          "picked": 9,
+          "joined": 5,
+          "meanPoints": 0
+        },
+        "C044": {
+          "picked": 3,
+          "joined": 1,
+          "meanPoints": 7
+        },
+        "C175": {
+          "picked": 12,
+          "joined": 3,
+          "meanPoints": 9
+        },
+        "C196": {
+          "picked": 9,
+          "joined": 4,
+          "meanPoints": 20
+        },
+        "C120": {
+          "picked": 0,
+          "joined": 0,
+          "meanPoints": null
+        },
+        "C135": {
+          "picked": 6,
+          "joined": 1,
+          "meanPoints": 10
+        },
+        "C140": {
+          "picked": 9,
+          "joined": 3,
+          "meanPoints": 12
+        }
+      }
+    },
+    {
+      "profile": "DYN15",
+      "mode": 10,
+      "n": 36,
+      "seats": 72,
+      "avg": 77.56944444444444,
+      "min": 55,
+      "max": 110,
+      "joined": 12.61111111111111,
+      "r1two": 0.9861111111111112,
+      "zeroRound": 0,
+      "pending": 0.125,
+      "prod": 51.513888888888886,
+      "waste": 15.666666666666666,
+      "personSpent": 0.75,
+      "absMargin": 12.36111111111111,
+      "mixedWin": 0.4375,
+      "personMultiplier": 8.5,
+      "usage": {
+        "C030": {
+          "picked": 13,
+          "joined": 5,
+          "meanPoints": 0
+        },
+        "C039": {
+          "picked": 11,
+          "joined": 4,
+          "meanPoints": 3
+        },
+        "C106": {
+          "picked": 4,
+          "joined": 0,
+          "meanPoints": null
+        },
+        "C114": {
+          "picked": 7,
+          "joined": 2,
+          "meanPoints": 0
+        },
+        "C044": {
+          "picked": 5,
+          "joined": 4,
+          "meanPoints": 7
+        },
+        "C175": {
+          "picked": 15,
+          "joined": 11,
+          "meanPoints": 9
+        },
+        "C196": {
+          "picked": 10,
+          "joined": 8,
+          "meanPoints": 22.5
+        },
+        "C120": {
+          "picked": 7,
+          "joined": 5,
+          "meanPoints": 3.4
+        },
+        "C135": {
+          "picked": 5,
+          "joined": 0,
+          "meanPoints": null
+        },
+        "C140": {
+          "picked": 6,
+          "joined": 1,
+          "meanPoints": 12
+        }
+      }
+    },
+    {
+      "profile": "CROSS15",
+      "mode": 7,
+      "n": 36,
+      "seats": 72,
+      "avg": 65.625,
+      "min": 47,
+      "max": 101,
+      "joined": 11.75,
+      "r1two": 0.8611111111111112,
+      "zeroRound": 0,
+      "pending": 0.06944444444444445,
+      "prod": 49.111111111111114,
+      "waste": 17.625,
+      "personSpent": 0.4583333333333333,
+      "absMargin": 13.083333333333334,
+      "mixedWin": 0.5833333333333334,
+      "personMultiplier": 7.388888888888889,
+      "usage": {
+        "C030": {
+          "picked": 21,
+          "joined": 4,
+          "meanPoints": 0
+        },
+        "C039": {
+          "picked": 9,
+          "joined": 3,
+          "meanPoints": 3
+        },
+        "C106": {
+          "picked": 15,
+          "joined": 0,
+          "meanPoints": null
+        },
+        "C114": {
+          "picked": 9,
+          "joined": 5,
+          "meanPoints": 0
+        },
+        "C044": {
+          "picked": 3,
+          "joined": 1,
+          "meanPoints": 6
+        },
+        "C175": {
+          "picked": 12,
+          "joined": 4,
+          "meanPoints": 7.5
+        },
+        "C196": {
+          "picked": 9,
+          "joined": 2,
+          "meanPoints": 12
+        },
+        "C120": {
+          "picked": 0,
+          "joined": 0,
+          "meanPoints": null
+        },
+        "C135": {
+          "picked": 6,
+          "joined": 2,
+          "meanPoints": 10
+        },
+        "C140": {
+          "picked": 9,
+          "joined": 4,
+          "meanPoints": 12
+        }
+      }
+    },
+    {
+      "profile": "CROSS15",
+      "mode": 10,
+      "n": 36,
+      "seats": 72,
+      "avg": 79.375,
+      "min": 53,
+      "max": 110,
+      "joined": 12.527777777777779,
+      "r1two": 0.9722222222222222,
+      "zeroRound": 0,
+      "pending": 0.027777777777777776,
+      "prod": 52.09722222222222,
+      "waste": 15.944444444444445,
+      "personSpent": 0.6666666666666666,
+      "absMargin": 13.583333333333334,
+      "mixedWin": 0.5416666666666666,
+      "personMultiplier": 9.333333333333334,
+      "usage": {
+        "C030": {
+          "picked": 13,
+          "joined": 6,
+          "meanPoints": 0
+        },
+        "C039": {
+          "picked": 10,
+          "joined": 2,
+          "meanPoints": 3
+        },
+        "C106": {
+          "picked": 4,
+          "joined": 0,
+          "meanPoints": null
+        },
+        "C114": {
+          "picked": 4,
+          "joined": 0,
+          "meanPoints": null
+        },
+        "C044": {
+          "picked": 3,
+          "joined": 1,
+          "meanPoints": 6
+        },
+        "C175": {
+          "picked": 11,
+          "joined": 6,
+          "meanPoints": 8.5
+        },
+        "C196": {
+          "picked": 8,
+          "joined": 6,
+          "meanPoints": 24.666666666666668
+        },
+        "C120": {
+          "picked": 6,
+          "joined": 2,
+          "meanPoints": 1.5
+        },
+        "C135": {
+          "picked": 4,
+          "joined": 0,
+          "meanPoints": null
+        },
+        "C140": {
+          "picked": 7,
+          "joined": 0,
+          "meanPoints": null
+        }
+      }
+    },
+    {
+      "profile": "PERSON15",
+      "mode": 7,
+      "n": 36,
+      "seats": 72,
+      "avg": 66.30555555555556,
+      "min": 47,
+      "max": 93,
+      "joined": 11.63888888888889,
+      "r1two": 0.8611111111111112,
+      "zeroRound": 0,
+      "pending": 0.09722222222222222,
+      "prod": 48.80555555555556,
+      "waste": 17.47222222222222,
+      "personSpent": 0.4305555555555556,
+      "absMargin": 14.444444444444445,
+      "mixedWin": 0.5833333333333334,
+      "personMultiplier": 7.972222222222222,
+      "usage": {
+        "C030": {
+          "picked": 21,
+          "joined": 4,
+          "meanPoints": 0
+        },
+        "C039": {
+          "picked": 9,
+          "joined": 4,
+          "meanPoints": 3
+        },
+        "C106": {
+          "picked": 15,
+          "joined": 0,
+          "meanPoints": null
+        },
+        "C114": {
+          "picked": 9,
+          "joined": 5,
+          "meanPoints": 0
+        },
+        "C044": {
+          "picked": 3,
+          "joined": 1,
+          "meanPoints": 7
+        },
+        "C175": {
+          "picked": 12,
+          "joined": 4,
+          "meanPoints": 9
+        },
+        "C196": {
+          "picked": 9,
+          "joined": 4,
+          "meanPoints": 21
+        },
+        "C120": {
+          "picked": 0,
+          "joined": 0,
+          "meanPoints": null
+        },
+        "C135": {
+          "picked": 6,
+          "joined": 0,
+          "meanPoints": null
+        },
+        "C140": {
+          "picked": 9,
+          "joined": 4,
+          "meanPoints": 16.5
+        }
+      }
+    },
+    {
+      "profile": "PERSON15",
+      "mode": 10,
+      "n": 36,
+      "seats": 72,
+      "avg": 78.04166666666667,
+      "min": 55,
+      "max": 110,
+      "joined": 12.625,
+      "r1two": 0.9861111111111112,
+      "zeroRound": 0,
+      "pending": 0.08333333333333333,
+      "prod": 51.486111111111114,
+      "waste": 15.791666666666666,
+      "personSpent": 0.7222222222222222,
+      "absMargin": 12.694444444444445,
+      "mixedWin": 0.5208333333333334,
+      "personMultiplier": 9.26388888888889,
+      "usage": {
+        "C030": {
+          "picked": 13,
+          "joined": 6,
+          "meanPoints": 0
+        },
+        "C039": {
+          "picked": 10,
+          "joined": 4,
+          "meanPoints": 3
+        },
+        "C106": {
+          "picked": 4,
+          "joined": 0,
+          "meanPoints": null
+        },
+        "C114": {
+          "picked": 5,
+          "joined": 0,
+          "meanPoints": null
+        },
+        "C044": {
+          "picked": 5,
+          "joined": 4,
+          "meanPoints": 7
+        },
+        "C175": {
+          "picked": 14,
+          "joined": 9,
+          "meanPoints": 8.666666666666666
+        },
+        "C196": {
+          "picked": 10,
+          "joined": 8,
+          "meanPoints": 22
+        },
+        "C120": {
+          "picked": 8,
+          "joined": 5,
+          "meanPoints": 3.2
+        },
+        "C135": {
+          "picked": 3,
+          "joined": 0,
+          "meanPoints": null
+        },
+        "C140": {
+          "picked": 5,
+          "joined": 1,
+          "meanPoints": 15
+        }
+      }
+    },
+    {
+      "profile": "SYNERGY15",
+      "mode": 7,
+      "n": 36,
+      "seats": 72,
+      "avg": 66.34722222222223,
+      "min": 43,
+      "max": 101,
+      "joined": 11.694444444444445,
+      "r1two": 0.8611111111111112,
+      "zeroRound": 0,
+      "pending": 0.09722222222222222,
+      "prod": 49.375,
+      "waste": 17.72222222222222,
+      "personSpent": 0.3888888888888889,
+      "absMargin": 14.86111111111111,
+      "mixedWin": 0.6041666666666666,
+      "personMultiplier": 7.972222222222222,
+      "usage": {
+        "C030": {
+          "picked": 21,
+          "joined": 8,
+          "meanPoints": 0
+        },
+        "C039": {
+          "picked": 9,
+          "joined": 2,
+          "meanPoints": 3
+        },
+        "C106": {
+          "picked": 15,
+          "joined": 1,
+          "meanPoints": 0
+        },
+        "C114": {
+          "picked": 9,
+          "joined": 5,
+          "meanPoints": 0
+        },
+        "C044": {
+          "picked": 3,
+          "joined": 1,
+          "meanPoints": 6
+        },
+        "C175": {
+          "picked": 12,
+          "joined": 5,
+          "meanPoints": 7.8
+        },
+        "C196": {
+          "picked": 9,
+          "joined": 4,
+          "meanPoints": 13
+        },
+        "C120": {
+          "picked": 0,
+          "joined": 0,
+          "meanPoints": null
+        },
+        "C135": {
+          "picked": 6,
+          "joined": 0,
+          "meanPoints": null
+        },
+        "C140": {
+          "picked": 9,
+          "joined": 3,
+          "meanPoints": 18
+        }
+      }
+    },
+    {
+      "profile": "SYNERGY15",
+      "mode": 10,
+      "n": 36,
+      "seats": 72,
+      "avg": 79.52777777777777,
+      "min": 53,
+      "max": 110,
+      "joined": 12.680555555555555,
+      "r1two": 0.9722222222222222,
+      "zeroRound": 0,
+      "pending": 0.027777777777777776,
+      "prod": 52.291666666666664,
+      "waste": 15.708333333333334,
+      "personSpent": 0.6944444444444444,
+      "absMargin": 13.833333333333334,
+      "mixedWin": 0.5,
+      "personMultiplier": 9.305555555555555,
+      "usage": {
+        "C030": {
+          "picked": 13,
+          "joined": 5,
+          "meanPoints": 0
+        },
+        "C039": {
+          "picked": 11,
+          "joined": 2,
+          "meanPoints": 3
+        },
+        "C106": {
+          "picked": 4,
+          "joined": 0,
+          "meanPoints": null
+        },
+        "C114": {
+          "picked": 5,
+          "joined": 1,
+          "meanPoints": 0
+        },
+        "C044": {
+          "picked": 3,
+          "joined": 1,
+          "meanPoints": 6
+        },
+        "C175": {
+          "picked": 11,
+          "joined": 6,
+          "meanPoints": 8.5
+        },
+        "C196": {
+          "picked": 8,
+          "joined": 6,
+          "meanPoints": 24.666666666666668
+        },
+        "C120": {
+          "picked": 6,
+          "joined": 2,
+          "meanPoints": 1.5
+        },
+        "C135": {
+          "picked": 4,
+          "joined": 0,
+          "meanPoints": null
+        },
+        "C140": {
+          "picked": 6,
+          "joined": 1,
+          "meanPoints": 18
+        }
+      }
+    }
+  ],
+  "diff": [
+    {
+      "profile": "DYN15",
+      "mode": 7,
+      "delta": 0.3611111111111107,
+      "ci": [
+        -0.34973678678026565,
+        1.071959009002487
+      ]
+    },
+    {
+      "profile": "DYN15",
+      "mode": 10,
+      "delta": -0.1666666666666655,
+      "ci": [
+        -1.3169879965728073,
+        0.9836546632394764
+      ]
+    },
+    {
+      "profile": "CROSS15",
+      "mode": 7,
+      "delta": -0.30555555555555597,
+      "ci": [
+        -1.5745641212590515,
+        0.9634530101479395
+      ]
+    },
+    {
+      "profile": "CROSS15",
+      "mode": 10,
+      "delta": 1.6388888888888893,
+      "ci": [
+        -0.40197147991724913,
+        3.6797492576950277
+      ]
+    },
+    {
+      "profile": "PERSON15",
+      "mode": 7,
+      "delta": 0.3749999999999994,
+      "ci": [
+        -0.46990598268755907,
+        1.2199059826875578
+      ]
+    },
+    {
+      "profile": "PERSON15",
+      "mode": 10,
+      "delta": 0.30555555555555475,
+      "ci": [
+        -0.2741658613561792,
+        0.8852769724672886
+      ]
+    },
+    {
+      "profile": "SYNERGY15",
+      "mode": 7,
+      "delta": 0.41666666666666724,
+      "ci": [
+        -0.9247206062217426,
+        1.758053939555077
+      ]
+    },
+    {
+      "profile": "SYNERGY15",
+      "mode": 10,
+      "delta": 1.7916666666666654,
+      "ci": [
+        -0.5023752182311243,
+        4.085708551564455
+      ]
+    }
+  ]
+}

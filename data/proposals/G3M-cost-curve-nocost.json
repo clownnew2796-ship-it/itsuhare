@@ -1,0 +1,166 @@
+{
+  "ref": "eeace423fce41b099e2749d549d113ea1d240959",
+  "seeds": [
+    774000,
+    774001,
+    774002,
+    774003,
+    774004,
+    774005,
+    774006,
+    774007,
+    774008,
+    774009,
+    774010,
+    774011
+  ],
+  "checks": [
+    "join reward once",
+    "preview isolated",
+    "no repeat",
+    "scrap no reward",
+    "merit multiplier",
+    "merit cap",
+    "attribute self counts",
+    "dynamic production snapshot",
+    "later snapshot updates",
+    "full mask optimal",
+    "default target stable",
+    "priority favors later production"
+  ],
+  "summary": [
+    {
+      "profile": "A",
+      "mode": 7,
+      "n": 12,
+      "avg": 56.833333333333336,
+      "min": 42,
+      "max": 75,
+      "r1two": 0.9166666666666666,
+      "joined": 10.666666666666666,
+      "cardPoints": 42.666666666666664
+    },
+    {
+      "profile": "A",
+      "mode": 10,
+      "n": 12,
+      "avg": 70.875,
+      "min": 43,
+      "max": 94,
+      "r1two": 0.9166666666666666,
+      "joined": 11.291666666666666,
+      "cardPoints": 56.25
+    },
+    {
+      "profile": "B",
+      "mode": 7,
+      "n": 12,
+      "avg": 58.583333333333336,
+      "min": 38,
+      "max": 76,
+      "r1two": 0.7916666666666666,
+      "joined": 10.208333333333334,
+      "cardPoints": 45.375
+    },
+    {
+      "profile": "B",
+      "mode": 10,
+      "n": 12,
+      "avg": 74.25,
+      "min": 53,
+      "max": 97,
+      "r1two": 0.9166666666666666,
+      "joined": 11.416666666666666,
+      "cardPoints": 58.583333333333336
+    },
+    {
+      "profile": "C",
+      "mode": 7,
+      "n": 12,
+      "avg": 65.125,
+      "min": 41,
+      "max": 90,
+      "r1two": 0.7916666666666666,
+      "joined": 10.916666666666666,
+      "cardPoints": 51
+    },
+    {
+      "profile": "C",
+      "mode": 10,
+      "n": 12,
+      "avg": 85.41666666666667,
+      "min": 58,
+      "max": 128,
+      "r1two": 0.9583333333333334,
+      "joined": 12.125,
+      "cardPoints": 71
+    }
+  ],
+  "best": {
+    "score": 128,
+    "profile": "C",
+    "mode": 10,
+    "seed": 774005,
+    "award": 6,
+    "joinMerit": 1,
+    "achievement": 10,
+    "cards": [
+      {
+        "id": "C061",
+        "points": 0
+      },
+      {
+        "id": "C131",
+        "points": 8
+      },
+      {
+        "id": "C182",
+        "points": 4
+      },
+      {
+        "id": "C120",
+        "points": 4
+      },
+      {
+        "id": "C010",
+        "points": 0
+      },
+      {
+        "id": "C192",
+        "points": 32
+      },
+      {
+        "id": "C050",
+        "points": 26
+      },
+      {
+        "id": "C143",
+        "points": 20
+      },
+      {
+        "id": "C003",
+        "points": 0
+      },
+      {
+        "id": "C149",
+        "points": 12
+      },
+      {
+        "id": "C151",
+        "points": 0
+      },
+      {
+        "id": "C004",
+        "points": 0
+      },
+      {
+        "id": "C161",
+        "points": 0
+      },
+      {
+        "id": "C116",
+        "points": 5
+      }
+    ]
+  }
+}

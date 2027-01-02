@@ -1,0 +1,2246 @@
+{
+  "ref": "eeace423fce41b099e2749d549d113ea1d240959",
+  "seeds": [
+    775000,
+    775001,
+    775002,
+    775003,
+    775004,
+    775005,
+    775006,
+    775007,
+    775008,
+    775009,
+    775010,
+    775011
+  ],
+  "checks": [
+    "join reward once",
+    "preview isolated",
+    "no repeat",
+    "scrap no reward",
+    "merit multiplier",
+    "merit cap",
+    "attribute self counts",
+    "dynamic production snapshot",
+    "later snapshot updates",
+    "full mask optimal",
+    "default target stable",
+    "priority favors later production"
+  ],
+  "staticReport": {
+    "cost": [
+      40,
+      35,
+      30,
+      32,
+      25,
+      20,
+      10,
+      5,
+      3
+    ],
+    "scoreChanges": {
+      "CUT": [
+        {
+          "id": "C043",
+          "price": 5,
+          "before": {
+            "vp": 2,
+            "effect": {
+              "kind": "complete_attribute_set_score",
+              "attributes": [
+                "社交",
+                "技巧"
+              ],
+              "per": 3,
+              "cap": 6
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "complete_attribute_set_score",
+              "attributes": [
+                "社交",
+                "技巧"
+              ],
+              "per": 3,
+              "cap": 6
+            }
+          }
+        },
+        {
+          "id": "C044",
+          "price": 4,
+          "before": {
+            "vp": 2,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 2,
+              "cap": 5
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 2,
+              "cap": 5
+            }
+          }
+        },
+        {
+          "id": "C046",
+          "price": 5,
+          "before": {
+            "vp": 2,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "社交",
+              "per": 2,
+              "cap": 6
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "社交",
+              "per": 2,
+              "cap": 6
+            }
+          }
+        },
+        {
+          "id": "C050",
+          "price": 8,
+          "before": {
+            "vp": 5,
+            "effect": {
+              "kind": "merit_score",
+              "per": 3,
+              "cap": 27
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "merit_score",
+              "per": 3,
+              "cap": 27
+            }
+          }
+        },
+        {
+          "id": "C051",
+          "price": 8,
+          "before": {
+            "vp": 6,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 3,
+              "cap": 20
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 3,
+              "cap": 20
+            }
+          }
+        },
+        {
+          "id": "C053",
+          "price": 8,
+          "before": {
+            "vp": 5,
+            "effect": {
+              "kind": "merit_score",
+              "per": 3,
+              "cap": 27
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "merit_score",
+              "per": 3,
+              "cap": 27
+            }
+          }
+        },
+        {
+          "id": "C057",
+          "price": 7,
+          "before": {
+            "vp": 6,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 3,
+              "cap": 20
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 3,
+              "cap": 20
+            }
+          }
+        },
+        {
+          "id": "C059",
+          "price": 7,
+          "before": {
+            "vp": 4,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 4,
+              "cap": 28
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 4,
+              "cap": 28
+            }
+          }
+        },
+        {
+          "id": "C103",
+          "price": 6,
+          "before": {
+            "vp": 3,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 2,
+              "cap": 6
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 2,
+              "cap": 6
+            }
+          }
+        },
+        {
+          "id": "C109",
+          "price": 5,
+          "before": {
+            "vp": 3,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 2,
+              "cap": 6
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 2,
+              "cap": 6
+            }
+          }
+        },
+        {
+          "id": "C111",
+          "price": 5,
+          "before": {
+            "vp": 2,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 2,
+              "cap": 6
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 2,
+              "cap": 6
+            }
+          }
+        },
+        {
+          "id": "C116",
+          "price": 4,
+          "before": {
+            "vp": 1,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 1,
+              "cap": 4
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 1,
+              "cap": 4
+            }
+          }
+        },
+        {
+          "id": "C120",
+          "price": 4,
+          "before": {
+            "vp": 1,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 1,
+              "cap": 3
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 1,
+              "cap": 3
+            }
+          }
+        },
+        {
+          "id": "C126",
+          "price": 4,
+          "before": {
+            "vp": 2,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 2,
+              "cap": 6
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 2,
+              "cap": 6
+            }
+          }
+        },
+        {
+          "id": "C130",
+          "price": 10,
+          "before": {
+            "vp": 4,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "神秘",
+              "per": 4,
+              "cap": 28
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "神秘",
+              "per": 4,
+              "cap": 28
+            }
+          }
+        },
+        {
+          "id": "C142",
+          "price": 8,
+          "before": {
+            "vp": 6,
+            "effect": {
+              "kind": "complete_attribute_set_score",
+              "attributes": [
+                "献身",
+                "技巧",
+                "英知",
+                "社交",
+                "神秘"
+              ],
+              "per": 12,
+              "cap": 26
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "complete_attribute_set_score",
+              "attributes": [
+                "献身",
+                "技巧",
+                "英知",
+                "社交",
+                "神秘"
+              ],
+              "per": 12,
+              "cap": 26
+            }
+          }
+        },
+        {
+          "id": "C143",
+          "price": 9,
+          "before": {
+            "vp": 4,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "社交",
+              "per": 4,
+              "cap": 28
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "社交",
+              "per": 4,
+              "cap": 28
+            }
+          }
+        },
+        {
+          "id": "C147",
+          "price": 9,
+          "before": {
+            "vp": 6,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "社交",
+              "per": 3,
+              "cap": 20
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "社交",
+              "per": 3,
+              "cap": 20
+            }
+          }
+        },
+        {
+          "id": "C175",
+          "price": 6,
+          "before": {
+            "vp": 3,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 2,
+              "cap": 6
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 2,
+              "cap": 6
+            }
+          }
+        },
+        {
+          "id": "C186",
+          "price": 4,
+          "before": {
+            "vp": 2,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 2,
+              "cap": 6
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 2,
+              "cap": 6
+            }
+          }
+        },
+        {
+          "id": "C191",
+          "price": 8,
+          "before": {
+            "vp": 6,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 3,
+              "cap": 20
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 3,
+              "cap": 20
+            }
+          }
+        },
+        {
+          "id": "C192",
+          "price": 8,
+          "before": {
+            "vp": 4,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 4,
+              "cap": 28
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 4,
+              "cap": 28
+            }
+          }
+        },
+        {
+          "id": "C193",
+          "price": 7,
+          "before": {
+            "vp": 8,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "神秘",
+              "per": 3,
+              "cap": 18
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "神秘",
+              "per": 3,
+              "cap": 18
+            }
+          }
+        },
+        {
+          "id": "C195",
+          "price": 7,
+          "before": {
+            "vp": 5,
+            "effect": {
+              "kind": "merit_score",
+              "per": 3,
+              "cap": 27
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "merit_score",
+              "per": 3,
+              "cap": 27
+            }
+          }
+        },
+        {
+          "id": "C196",
+          "price": 7,
+          "before": {
+            "vp": 4,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 4,
+              "cap": 28
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 4,
+              "cap": 28
+            }
+          }
+        }
+      ],
+      "SINGLE": [
+        {
+          "id": "C043",
+          "price": 5,
+          "before": {
+            "vp": 2,
+            "effect": {
+              "kind": "complete_attribute_set_score",
+              "attributes": [
+                "社交",
+                "技巧"
+              ],
+              "per": 3,
+              "cap": 6
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "complete_attribute_set_score",
+              "attributes": [
+                "社交",
+                "技巧"
+              ],
+              "per": 5,
+              "cap": 8
+            }
+          }
+        },
+        {
+          "id": "C044",
+          "price": 4,
+          "before": {
+            "vp": 2,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 2,
+              "cap": 5
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 2,
+              "cap": 7
+            }
+          }
+        },
+        {
+          "id": "C046",
+          "price": 5,
+          "before": {
+            "vp": 2,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "社交",
+              "per": 2,
+              "cap": 6
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "社交",
+              "per": 3,
+              "cap": 8
+            }
+          }
+        },
+        {
+          "id": "C050",
+          "price": 8,
+          "before": {
+            "vp": 5,
+            "effect": {
+              "kind": "merit_score",
+              "per": 3,
+              "cap": 27
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "merit_score",
+              "per": 4,
+              "cap": 32
+            }
+          }
+        },
+        {
+          "id": "C051",
+          "price": 8,
+          "before": {
+            "vp": 6,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 3,
+              "cap": 20
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 5,
+              "cap": 26
+            }
+          }
+        },
+        {
+          "id": "C053",
+          "price": 8,
+          "before": {
+            "vp": 5,
+            "effect": {
+              "kind": "merit_score",
+              "per": 3,
+              "cap": 27
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "merit_score",
+              "per": 4,
+              "cap": 32
+            }
+          }
+        },
+        {
+          "id": "C057",
+          "price": 7,
+          "before": {
+            "vp": 6,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 3,
+              "cap": 20
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 5,
+              "cap": 26
+            }
+          }
+        },
+        {
+          "id": "C059",
+          "price": 7,
+          "before": {
+            "vp": 4,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 4,
+              "cap": 28
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 5,
+              "cap": 32
+            }
+          }
+        },
+        {
+          "id": "C103",
+          "price": 6,
+          "before": {
+            "vp": 3,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 2,
+              "cap": 6
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 3,
+              "cap": 9
+            }
+          }
+        },
+        {
+          "id": "C109",
+          "price": 5,
+          "before": {
+            "vp": 3,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 2,
+              "cap": 6
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 3,
+              "cap": 9
+            }
+          }
+        },
+        {
+          "id": "C111",
+          "price": 5,
+          "before": {
+            "vp": 2,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 2,
+              "cap": 6
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 3,
+              "cap": 8
+            }
+          }
+        },
+        {
+          "id": "C116",
+          "price": 4,
+          "before": {
+            "vp": 1,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 1,
+              "cap": 4
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 1,
+              "cap": 5
+            }
+          }
+        },
+        {
+          "id": "C120",
+          "price": 4,
+          "before": {
+            "vp": 1,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 1,
+              "cap": 3
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 1,
+              "cap": 4
+            }
+          }
+        },
+        {
+          "id": "C126",
+          "price": 4,
+          "before": {
+            "vp": 2,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 2,
+              "cap": 6
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 3,
+              "cap": 8
+            }
+          }
+        },
+        {
+          "id": "C130",
+          "price": 10,
+          "before": {
+            "vp": 4,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "神秘",
+              "per": 4,
+              "cap": 28
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "神秘",
+              "per": 5,
+              "cap": 32
+            }
+          }
+        },
+        {
+          "id": "C142",
+          "price": 8,
+          "before": {
+            "vp": 6,
+            "effect": {
+              "kind": "complete_attribute_set_score",
+              "attributes": [
+                "献身",
+                "技巧",
+                "英知",
+                "社交",
+                "神秘"
+              ],
+              "per": 12,
+              "cap": 26
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "complete_attribute_set_score",
+              "attributes": [
+                "献身",
+                "技巧",
+                "英知",
+                "社交",
+                "神秘"
+              ],
+              "per": 18,
+              "cap": 32
+            }
+          }
+        },
+        {
+          "id": "C143",
+          "price": 9,
+          "before": {
+            "vp": 4,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "社交",
+              "per": 4,
+              "cap": 28
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "社交",
+              "per": 5,
+              "cap": 32
+            }
+          }
+        },
+        {
+          "id": "C147",
+          "price": 9,
+          "before": {
+            "vp": 6,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "社交",
+              "per": 3,
+              "cap": 20
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "社交",
+              "per": 5,
+              "cap": 26
+            }
+          }
+        },
+        {
+          "id": "C175",
+          "price": 6,
+          "before": {
+            "vp": 3,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 2,
+              "cap": 6
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 3,
+              "cap": 9
+            }
+          }
+        },
+        {
+          "id": "C186",
+          "price": 4,
+          "before": {
+            "vp": 2,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 2,
+              "cap": 6
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 3,
+              "cap": 8
+            }
+          }
+        },
+        {
+          "id": "C191",
+          "price": 8,
+          "before": {
+            "vp": 6,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 3,
+              "cap": 20
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 5,
+              "cap": 26
+            }
+          }
+        },
+        {
+          "id": "C192",
+          "price": 8,
+          "before": {
+            "vp": 4,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 4,
+              "cap": 28
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 5,
+              "cap": 32
+            }
+          }
+        },
+        {
+          "id": "C193",
+          "price": 7,
+          "before": {
+            "vp": 8,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "神秘",
+              "per": 3,
+              "cap": 18
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "神秘",
+              "per": 6,
+              "cap": 26
+            }
+          }
+        },
+        {
+          "id": "C195",
+          "price": 7,
+          "before": {
+            "vp": 5,
+            "effect": {
+              "kind": "merit_score",
+              "per": 3,
+              "cap": 27
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "merit_score",
+              "per": 4,
+              "cap": 32
+            }
+          }
+        },
+        {
+          "id": "C196",
+          "price": 7,
+          "before": {
+            "vp": 4,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 4,
+              "cap": 28
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 5,
+              "cap": 32
+            }
+          }
+        }
+      ],
+      "SINGLELOW": [
+        {
+          "id": "C043",
+          "price": 5,
+          "before": {
+            "vp": 2,
+            "effect": {
+              "kind": "complete_attribute_set_score",
+              "attributes": [
+                "社交",
+                "技巧"
+              ],
+              "per": 3,
+              "cap": 6
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "complete_attribute_set_score",
+              "attributes": [
+                "社交",
+                "技巧"
+              ],
+              "per": 5,
+              "cap": 8
+            }
+          }
+        },
+        {
+          "id": "C044",
+          "price": 4,
+          "before": {
+            "vp": 2,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 2,
+              "cap": 5
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 2,
+              "cap": 7
+            }
+          }
+        },
+        {
+          "id": "C046",
+          "price": 5,
+          "before": {
+            "vp": 2,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "社交",
+              "per": 2,
+              "cap": 6
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "社交",
+              "per": 3,
+              "cap": 8
+            }
+          }
+        },
+        {
+          "id": "C050",
+          "price": 8,
+          "before": {
+            "vp": 5,
+            "effect": {
+              "kind": "merit_score",
+              "per": 3,
+              "cap": 27
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "merit_score",
+              "per": 4,
+              "cap": 28
+            }
+          }
+        },
+        {
+          "id": "C051",
+          "price": 8,
+          "before": {
+            "vp": 6,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 3,
+              "cap": 20
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 4,
+              "cap": 26
+            }
+          }
+        },
+        {
+          "id": "C053",
+          "price": 8,
+          "before": {
+            "vp": 5,
+            "effect": {
+              "kind": "merit_score",
+              "per": 3,
+              "cap": 27
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "merit_score",
+              "per": 4,
+              "cap": 28
+            }
+          }
+        },
+        {
+          "id": "C057",
+          "price": 7,
+          "before": {
+            "vp": 6,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 3,
+              "cap": 20
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 4,
+              "cap": 26
+            }
+          }
+        },
+        {
+          "id": "C059",
+          "price": 7,
+          "before": {
+            "vp": 4,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 4,
+              "cap": 28
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 4,
+              "cap": 28
+            }
+          }
+        },
+        {
+          "id": "C103",
+          "price": 6,
+          "before": {
+            "vp": 3,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 2,
+              "cap": 6
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 3,
+              "cap": 9
+            }
+          }
+        },
+        {
+          "id": "C109",
+          "price": 5,
+          "before": {
+            "vp": 3,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 2,
+              "cap": 6
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 3,
+              "cap": 9
+            }
+          }
+        },
+        {
+          "id": "C111",
+          "price": 5,
+          "before": {
+            "vp": 2,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 2,
+              "cap": 6
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 3,
+              "cap": 8
+            }
+          }
+        },
+        {
+          "id": "C116",
+          "price": 4,
+          "before": {
+            "vp": 1,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 1,
+              "cap": 4
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 1,
+              "cap": 5
+            }
+          }
+        },
+        {
+          "id": "C120",
+          "price": 4,
+          "before": {
+            "vp": 1,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 1,
+              "cap": 3
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 1,
+              "cap": 4
+            }
+          }
+        },
+        {
+          "id": "C126",
+          "price": 4,
+          "before": {
+            "vp": 2,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 2,
+              "cap": 6
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 3,
+              "cap": 8
+            }
+          }
+        },
+        {
+          "id": "C130",
+          "price": 10,
+          "before": {
+            "vp": 4,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "神秘",
+              "per": 4,
+              "cap": 28
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "神秘",
+              "per": 4,
+              "cap": 28
+            }
+          }
+        },
+        {
+          "id": "C142",
+          "price": 8,
+          "before": {
+            "vp": 6,
+            "effect": {
+              "kind": "complete_attribute_set_score",
+              "attributes": [
+                "献身",
+                "技巧",
+                "英知",
+                "社交",
+                "神秘"
+              ],
+              "per": 12,
+              "cap": 26
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "complete_attribute_set_score",
+              "attributes": [
+                "献身",
+                "技巧",
+                "英知",
+                "社交",
+                "神秘"
+              ],
+              "per": 15,
+              "cap": 28
+            }
+          }
+        },
+        {
+          "id": "C143",
+          "price": 9,
+          "before": {
+            "vp": 4,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "社交",
+              "per": 4,
+              "cap": 28
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "社交",
+              "per": 4,
+              "cap": 28
+            }
+          }
+        },
+        {
+          "id": "C147",
+          "price": 9,
+          "before": {
+            "vp": 6,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "社交",
+              "per": 3,
+              "cap": 20
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "社交",
+              "per": 4,
+              "cap": 26
+            }
+          }
+        },
+        {
+          "id": "C175",
+          "price": 6,
+          "before": {
+            "vp": 3,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 2,
+              "cap": 6
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "英知",
+              "per": 3,
+              "cap": 9
+            }
+          }
+        },
+        {
+          "id": "C186",
+          "price": 4,
+          "before": {
+            "vp": 2,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 2,
+              "cap": 6
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 3,
+              "cap": 8
+            }
+          }
+        },
+        {
+          "id": "C191",
+          "price": 8,
+          "before": {
+            "vp": 6,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 3,
+              "cap": 20
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 4,
+              "cap": 26
+            }
+          }
+        },
+        {
+          "id": "C192",
+          "price": 8,
+          "before": {
+            "vp": 4,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 4,
+              "cap": 28
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "技巧",
+              "per": 4,
+              "cap": 28
+            }
+          }
+        },
+        {
+          "id": "C193",
+          "price": 7,
+          "before": {
+            "vp": 8,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "神秘",
+              "per": 3,
+              "cap": 18
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "神秘",
+              "per": 4,
+              "cap": 26
+            }
+          }
+        },
+        {
+          "id": "C195",
+          "price": 7,
+          "before": {
+            "vp": 5,
+            "effect": {
+              "kind": "merit_score",
+              "per": 3,
+              "cap": 27
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "merit_score",
+              "per": 4,
+              "cap": 28
+            }
+          }
+        },
+        {
+          "id": "C196",
+          "price": 7,
+          "before": {
+            "vp": 4,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 4,
+              "cap": 28
+            }
+          },
+          "after": {
+            "vp": 0,
+            "effect": {
+              "kind": "attribute_score",
+              "attribute": "献身",
+              "per": 4,
+              "cap": 28
+            }
+          }
+        }
+      ]
+    }
+  },
+  "summary": [
+    {
+      "profile": "MIX",
+      "mode": 7,
+      "pair": "priority/priority",
+      "n": 12,
+      "avg": 63.375,
+      "median": 65,
+      "min": 42,
+      "max": 79,
+      "p80": 0,
+      "p100": 0,
+      "p120": 0,
+      "r1two": 0.7916666666666666,
+      "joined": 10.833333333333334,
+      "pending": 0.16666666666666666,
+      "waste": 17.333333333333332,
+      "wins": 0.5,
+      "margin": -2.4166666666666665,
+      "pointShare": 0.4904667981591058,
+      "fixed": 28,
+      "conditional": 19.708333333333332,
+      "merit": 5.75,
+      "achievement": 9.916666666666666
+    },
+    {
+      "profile": "MIX",
+      "mode": 7,
+      "pair": "priority/growth",
+      "n": 24,
+      "avg": 60.25,
+      "median": 59,
+      "min": 42,
+      "max": 91,
+      "p80": 3,
+      "p100": 0,
+      "p120": 0,
+      "r1two": 0.75,
+      "joined": 11.104166666666666,
+      "pending": 0.10416666666666667,
+      "waste": 17.895833333333332,
+      "wins": 0.7291666666666666,
+      "margin": 5.75,
+      "pointShare": 0.5238589211618258,
+      "fixed": 28.416666666666668,
+      "conditional": 15.645833333333334,
+      "merit": 5.208333333333333,
+      "achievement": 10.979166666666666
+    },
+    {
+      "profile": "MIX",
+      "mode": 10,
+      "pair": "priority/priority",
+      "n": 12,
+      "avg": 77.45833333333333,
+      "median": 75,
+      "min": 46,
+      "max": 113,
+      "p80": 9,
+      "p100": 2,
+      "p120": 0,
+      "r1two": 0.8333333333333334,
+      "joined": 12.625,
+      "pending": 0.08333333333333333,
+      "waste": 14.666666666666666,
+      "wins": 0.6666666666666666,
+      "margin": 7.416666666666667,
+      "pointShare": 0.5239376008606779,
+      "fixed": 32.625,
+      "conditional": 26.25,
+      "merit": 6.583333333333333,
+      "achievement": 12
+    },
+    {
+      "profile": "MIX",
+      "mode": 10,
+      "pair": "priority/growth",
+      "n": 24,
+      "avg": 75.27083333333333,
+      "median": 75,
+      "min": 53,
+      "max": 104,
+      "p80": 13,
+      "p100": 1,
+      "p120": 0,
+      "r1two": 0.875,
+      "joined": 11.958333333333334,
+      "pending": 0.020833333333333332,
+      "waste": 14.979166666666666,
+      "wins": 0.625,
+      "margin": 8.458333333333334,
+      "pointShare": 0.5280929975089953,
+      "fixed": 31.541666666666668,
+      "conditional": 26.270833333333332,
+      "merit": 6.25,
+      "achievement": 11.208333333333334
+    },
+    {
+      "profile": "CUT",
+      "mode": 7,
+      "pair": "priority/priority",
+      "n": 12,
+      "avg": 57.291666666666664,
+      "median": 54.5,
+      "min": 45,
+      "max": 84,
+      "p80": 1,
+      "p100": 0,
+      "p120": 0,
+      "r1two": 0.75,
+      "joined": 10.875,
+      "pending": 0.08333333333333333,
+      "waste": 16.125,
+      "wins": 0.5,
+      "margin": -1.5833333333333333,
+      "pointShare": 0.49309090909090914,
+      "fixed": 24.833333333333332,
+      "conditional": 17.416666666666668,
+      "merit": 5.041666666666667,
+      "achievement": 10
+    },
+    {
+      "profile": "CUT",
+      "mode": 7,
+      "pair": "priority/growth",
+      "n": 24,
+      "avg": 55.375,
+      "median": 54,
+      "min": 36,
+      "max": 79,
+      "p80": 0,
+      "p100": 0,
+      "p120": 0,
+      "r1two": 0.7916666666666666,
+      "joined": 11.020833333333334,
+      "pending": 0.1875,
+      "waste": 17.979166666666668,
+      "wins": 0.5833333333333334,
+      "margin": 6.5,
+      "pointShare": 0.5293453724604966,
+      "fixed": 25.583333333333332,
+      "conditional": 14.083333333333334,
+      "merit": 5.3125,
+      "achievement": 10.395833333333334
+    },
+    {
+      "profile": "CUT",
+      "mode": 10,
+      "pair": "priority/priority",
+      "n": 12,
+      "avg": 66.41666666666667,
+      "median": 67,
+      "min": 49,
+      "max": 83,
+      "p80": 1,
+      "p100": 0,
+      "p120": 0,
+      "r1two": 0.9166666666666666,
+      "joined": 12.333333333333334,
+      "pending": 0.08333333333333333,
+      "waste": 16.25,
+      "wins": 0.2916666666666667,
+      "margin": -3.6666666666666665,
+      "pointShare": 0.48619824341279794,
+      "fixed": 30.083333333333332,
+      "conditional": 18.708333333333332,
+      "merit": 5.458333333333333,
+      "achievement": 12.166666666666666
+    },
+    {
+      "profile": "CUT",
+      "mode": 10,
+      "pair": "priority/growth",
+      "n": 24,
+      "avg": 66.29166666666667,
+      "median": 64.5,
+      "min": 50,
+      "max": 98,
+      "p80": 5,
+      "p100": 0,
+      "p120": 0,
+      "r1two": 0.8958333333333334,
+      "joined": 12.1875,
+      "pending": 0.041666666666666664,
+      "waste": 17.375,
+      "wins": 0.6666666666666666,
+      "margin": 1.6666666666666667,
+      "pointShare": 0.5062853551225643,
+      "fixed": 29.104166666666668,
+      "conditional": 19.229166666666668,
+      "merit": 5.9375,
+      "achievement": 12.020833333333334
+    },
+    {
+      "profile": "SINGLE",
+      "mode": 7,
+      "pair": "priority/priority",
+      "n": 12,
+      "avg": 61.291666666666664,
+      "median": 62,
+      "min": 42,
+      "max": 89,
+      "p80": 2,
+      "p100": 0,
+      "p120": 0,
+      "r1two": 0.7916666666666666,
+      "joined": 10.833333333333334,
+      "pending": 0.041666666666666664,
+      "waste": 17.916666666666668,
+      "wins": 0.4166666666666667,
+      "margin": -5.75,
+      "pointShare": 0.47654656696125086,
+      "fixed": 22.625,
+      "conditional": 24.458333333333332,
+      "merit": 5.125,
+      "achievement": 9.083333333333334
+    },
+    {
+      "profile": "SINGLE",
+      "mode": 7,
+      "pair": "priority/growth",
+      "n": 24,
+      "avg": 62.3125,
+      "median": 62,
+      "min": 35,
+      "max": 106,
+      "p80": 6,
+      "p100": 1,
+      "p120": 0,
+      "r1two": 0.7916666666666666,
+      "joined": 10.895833333333334,
+      "pending": 0.10416666666666667,
+      "waste": 18.3125,
+      "wins": 0.5,
+      "margin": 1.875,
+      "pointShare": 0.5075225677031093,
+      "fixed": 24.270833333333332,
+      "conditional": 22.291666666666668,
+      "merit": 5.354166666666667,
+      "achievement": 10.395833333333334
+    },
+    {
+      "profile": "SINGLE",
+      "mode": 10,
+      "pair": "priority/priority",
+      "n": 12,
+      "avg": 79.83333333333333,
+      "median": 74.5,
+      "min": 55,
+      "max": 134,
+      "p80": 8,
+      "p100": 4,
+      "p120": 1,
+      "r1two": 0.8333333333333334,
+      "joined": 12.208333333333334,
+      "pending": 0.08333333333333333,
+      "waste": 14.833333333333334,
+      "wins": 0.5833333333333334,
+      "margin": 12.5,
+      "pointShare": 0.5391440501043842,
+      "fixed": 24.625,
+      "conditional": 36.958333333333336,
+      "merit": 6.5,
+      "achievement": 11.75
+    },
+    {
+      "profile": "SINGLE",
+      "mode": 10,
+      "pair": "priority/growth",
+      "n": 24,
+      "avg": 77.5625,
+      "median": 76,
+      "min": 47,
+      "max": 131,
+      "p80": 21,
+      "p100": 2,
+      "p120": 1,
+      "r1two": 0.875,
+      "joined": 12.166666666666666,
+      "pending": 0.041666666666666664,
+      "waste": 14.958333333333334,
+      "wins": 0.6041666666666666,
+      "margin": 8.541666666666666,
+      "pointShare": 0.5275315605694332,
+      "fixed": 24.708333333333332,
+      "conditional": 35.354166666666664,
+      "merit": 6.229166666666667,
+      "achievement": 11.270833333333334
+    },
+    {
+      "profile": "SINGLELOW",
+      "mode": 7,
+      "pair": "priority/priority",
+      "n": 12,
+      "avg": 59.375,
+      "median": 60,
+      "min": 42,
+      "max": 76,
+      "p80": 0,
+      "p100": 0,
+      "p120": 0,
+      "r1two": 0.7916666666666666,
+      "joined": 11.125,
+      "pending": 0.08333333333333333,
+      "waste": 16.458333333333332,
+      "wins": 0.3333333333333333,
+      "margin": -3.0833333333333335,
+      "pointShare": 0.4870175438596491,
+      "fixed": 23.375,
+      "conditional": 20.5,
+      "merit": 5.083333333333333,
+      "achievement": 10.416666666666666
+    },
+    {
+      "profile": "SINGLELOW",
+      "mode": 7,
+      "pair": "priority/growth",
+      "n": 24,
+      "avg": 59.104166666666664,
+      "median": 56,
+      "min": 37,
+      "max": 92,
+      "p80": 5,
+      "p100": 0,
+      "p120": 0,
+      "r1two": 0.8125,
+      "joined": 10.875,
+      "pending": 0.14583333333333334,
+      "waste": 18.625,
+      "wins": 0.625,
+      "margin": 7.541666666666667,
+      "pointShare": 0.5318998942544942,
+      "fixed": 24.729166666666668,
+      "conditional": 18.479166666666668,
+      "merit": 5.395833333333333,
+      "achievement": 10.5
+    },
+    {
+      "profile": "SINGLELOW",
+      "mode": 10,
+      "pair": "priority/priority",
+      "n": 12,
+      "avg": 77.04166666666667,
+      "median": 76.5,
+      "min": 52,
+      "max": 115,
+      "p80": 9,
+      "p100": 1,
+      "p120": 0,
+      "r1two": 0.875,
+      "joined": 12.458333333333334,
+      "pending": 0,
+      "waste": 13.458333333333334,
+      "wins": 0.625,
+      "margin": 11.916666666666666,
+      "pointShare": 0.5386695511087074,
+      "fixed": 26.958333333333332,
+      "conditional": 30.208333333333332,
+      "merit": 6.333333333333333,
+      "achievement": 13.541666666666666
+    },
+    {
+      "profile": "SINGLELOW",
+      "mode": 10,
+      "pair": "priority/growth",
+      "n": 24,
+      "avg": 73.04166666666667,
+      "median": 72,
+      "min": 51,
+      "max": 99,
+      "p80": 15,
+      "p100": 0,
+      "p120": 0,
+      "r1two": 0.8958333333333334,
+      "joined": 12.395833333333334,
+      "pending": 0.0625,
+      "waste": 14.854166666666666,
+      "wins": 0.6875,
+      "margin": 7.25,
+      "pointShare": 0.5248146035367941,
+      "fixed": 27.729166666666668,
+      "conditional": 27.145833333333332,
+      "merit": 6.229166666666667,
+      "achievement": 11.9375
+    }
+  ],
+  "intervals": [
+    {
+      "profile": "CUT",
+      "mode": 7,
+      "pair": "priority/priority",
+      "delta": -6.083333333333333,
+      "ci": [
+        -11.355638085969671,
+        -0.8110285806969948
+      ]
+    },
+    {
+      "profile": "CUT",
+      "mode": 7,
+      "pair": "priority/growth",
+      "delta": -4.875,
+      "ci": [
+        -8.251040003131807,
+        -1.4989599968681926
+      ]
+    },
+    {
+      "profile": "CUT",
+      "mode": 10,
+      "pair": "priority/priority",
+      "delta": -11.041666666666666,
+      "ci": [
+        -16.710817136620566,
+        -5.372516196712765
+      ]
+    },
+    {
+      "profile": "CUT",
+      "mode": 10,
+      "pair": "priority/growth",
+      "delta": -8.979166666666666,
+      "ci": [
+        -12.399726565188168,
+        -5.5586067681451645
+      ]
+    },
+    {
+      "profile": "SINGLE",
+      "mode": 7,
+      "pair": "priority/priority",
+      "delta": -2.0833333333333335,
+      "ci": [
+        -5.189624314303983,
+        1.0229576476373161
+      ]
+    },
+    {
+      "profile": "SINGLE",
+      "mode": 7,
+      "pair": "priority/growth",
+      "delta": 2.0625,
+      "ci": [
+        -0.5282696391294692,
+        4.653269639129469
+      ]
+    },
+    {
+      "profile": "SINGLE",
+      "mode": 10,
+      "pair": "priority/priority",
+      "delta": 2.375,
+      "ci": [
+        -3.479921077711558,
+        8.229921077711559
+      ]
+    },
+    {
+      "profile": "SINGLE",
+      "mode": 10,
+      "pair": "priority/growth",
+      "delta": 2.2916666666666665,
+      "ci": [
+        -0.41319921298901496,
+        4.996532546322348
+      ]
+    },
+    {
+      "profile": "SINGLELOW",
+      "mode": 7,
+      "pair": "priority/priority",
+      "delta": -4,
+      "ci": [
+        -7.637355183517361,
+        -0.3626448164826397
+      ]
+    },
+    {
+      "profile": "SINGLELOW",
+      "mode": 7,
+      "pair": "priority/growth",
+      "delta": -1.1458333333333333,
+      "ci": [
+        -3.500361682820782,
+        1.2086950161541152
+      ]
+    },
+    {
+      "profile": "SINGLELOW",
+      "mode": 10,
+      "pair": "priority/priority",
+      "delta": -0.4166666666666667,
+      "ci": [
+        -4.998079767377919,
+        4.164746434044585
+      ]
+    },
+    {
+      "profile": "SINGLELOW",
+      "mode": 10,
+      "pair": "priority/growth",
+      "delta": -2.2291666666666665,
+      "ci": [
+        -5.928089540756411,
+        1.469756207423078
+      ]
+    }
+  ]
+}

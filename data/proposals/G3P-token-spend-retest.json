@@ -1,0 +1,1367 @@
+{
+  "ref": "eeace423fce41b099e2749d549d113ea1d240959",
+  "seeds": [
+    780000,
+    780001,
+    780002,
+    780003,
+    780004,
+    780005,
+    780006,
+    780007,
+    780008,
+    780009,
+    780010,
+    780011
+  ],
+  "checks": [
+    "join reward once",
+    "preview isolated",
+    "no repeat",
+    "scrap no reward",
+    "merit multiplier",
+    "merit cap",
+    "attribute self counts",
+    "dynamic production snapshot",
+    "later snapshot updates",
+    "full mask optimal",
+    "default target stable",
+    "priority favors later production",
+    "equal choice patron",
+    "balance choice ace",
+    "separate multiplier",
+    "choice follows marginal score",
+    "capped multiplier chooses other",
+    "join token once",
+    "no token repeat",
+    "scrap grants no token",
+    "token preview isolated",
+    "award tie",
+    "award zero",
+    "threshold3 blocks two",
+    "threshold1 white patron",
+    "black ace",
+    "cap2 blocks third",
+    "cap5 permits third",
+    "green gives one",
+    "yellow patron blue ace",
+    "special paid once",
+    "spend removes base point",
+    "spend preview isolated",
+    "wild or ace cannot pay patron",
+    "later token completes",
+    "no repeat payment",
+    "spending reduces multiplier"
+  ],
+  "spendChanges": {
+    "BASE15": [],
+    "REPLACE15": [
+      {
+        "id": "C026",
+        "attr": "技巧",
+        "before": [
+          0,
+          2,
+          2,
+          2,
+          0
+        ],
+        "after": [
+          0,
+          1,
+          2,
+          2,
+          0
+        ],
+        "special": "ace",
+        "price": 6
+      },
+      {
+        "id": "C040",
+        "attr": "技巧",
+        "before": [
+          2,
+          1,
+          1,
+          2,
+          0
+        ],
+        "after": [
+          1,
+          1,
+          1,
+          2,
+          0
+        ],
+        "special": "patron",
+        "price": 6
+      },
+      {
+        "id": "C102",
+        "attr": "社交",
+        "before": [
+          1,
+          1,
+          1,
+          3,
+          0
+        ],
+        "after": [
+          1,
+          1,
+          1,
+          2,
+          0
+        ],
+        "special": "patron",
+        "price": 6
+      },
+      {
+        "id": "C129",
+        "attr": "神秘",
+        "before": [
+          1,
+          3,
+          1,
+          1,
+          0
+        ],
+        "after": [
+          1,
+          2,
+          1,
+          1,
+          0
+        ],
+        "special": "ace",
+        "price": 6
+      },
+      {
+        "id": "C134",
+        "attr": "神秘",
+        "before": [
+          0,
+          0,
+          0,
+          0,
+          6
+        ],
+        "after": [
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        "special": "ace",
+        "price": 6
+      },
+      {
+        "id": "C147",
+        "attr": "社交",
+        "before": [
+          4,
+          1,
+          0,
+          4,
+          0
+        ],
+        "after": [
+          3,
+          1,
+          0,
+          4,
+          0
+        ],
+        "special": "patron",
+        "price": 9
+      },
+      {
+        "id": "C149",
+        "attr": "社交",
+        "before": [
+          2,
+          2,
+          1,
+          3,
+          0
+        ],
+        "after": [
+          2,
+          2,
+          1,
+          2,
+          0
+        ],
+        "special": "patron",
+        "price": 8
+      },
+      {
+        "id": "C191",
+        "attr": "技巧",
+        "before": [
+          2,
+          2,
+          2,
+          2,
+          0
+        ],
+        "after": [
+          1,
+          2,
+          2,
+          2,
+          0
+        ],
+        "special": "ace",
+        "price": 8
+      }
+    ],
+    "ADD15": [
+      {
+        "id": "C026",
+        "attr": "技巧",
+        "before": [
+          0,
+          2,
+          2,
+          2,
+          0
+        ],
+        "after": [
+          0,
+          2,
+          2,
+          2,
+          0
+        ],
+        "special": "ace",
+        "price": 7
+      },
+      {
+        "id": "C040",
+        "attr": "技巧",
+        "before": [
+          2,
+          1,
+          1,
+          2,
+          0
+        ],
+        "after": [
+          2,
+          1,
+          1,
+          2,
+          0
+        ],
+        "special": "patron",
+        "price": 7
+      },
+      {
+        "id": "C102",
+        "attr": "社交",
+        "before": [
+          1,
+          1,
+          1,
+          3,
+          0
+        ],
+        "after": [
+          1,
+          1,
+          1,
+          3,
+          0
+        ],
+        "special": "patron",
+        "price": 7
+      },
+      {
+        "id": "C129",
+        "attr": "神秘",
+        "before": [
+          1,
+          3,
+          1,
+          1,
+          0
+        ],
+        "after": [
+          1,
+          3,
+          1,
+          1,
+          0
+        ],
+        "special": "ace",
+        "price": 7
+      },
+      {
+        "id": "C134",
+        "attr": "神秘",
+        "before": [
+          0,
+          0,
+          0,
+          0,
+          6
+        ],
+        "after": [
+          0,
+          0,
+          0,
+          0,
+          6
+        ],
+        "special": "ace",
+        "price": 7
+      },
+      {
+        "id": "C147",
+        "attr": "社交",
+        "before": [
+          4,
+          1,
+          0,
+          4,
+          0
+        ],
+        "after": [
+          4,
+          1,
+          0,
+          4,
+          0
+        ],
+        "special": "patron",
+        "price": 10
+      },
+      {
+        "id": "C149",
+        "attr": "社交",
+        "before": [
+          2,
+          2,
+          1,
+          3,
+          0
+        ],
+        "after": [
+          2,
+          2,
+          1,
+          3,
+          0
+        ],
+        "special": "patron",
+        "price": 9
+      },
+      {
+        "id": "C191",
+        "attr": "技巧",
+        "before": [
+          2,
+          2,
+          2,
+          2,
+          0
+        ],
+        "after": [
+          2,
+          2,
+          2,
+          2,
+          0
+        ],
+        "special": "ace",
+        "price": 9
+      }
+    ]
+  },
+  "summary": [
+    {
+      "profile": "BASE15",
+      "mode": 7,
+      "pair": "priority/priority",
+      "n": 12,
+      "avg": 60.25,
+      "median": 58,
+      "min": 39,
+      "max": 78,
+      "p80": 0,
+      "p100": 0,
+      "patron": 4.25,
+      "ace": 3.25,
+      "spentP": 0,
+      "spentA": 0,
+      "spendSeats": 0,
+      "selected": 0,
+      "joined": 10.375,
+      "pending": 0.08333333333333333,
+      "r1two": 0.75,
+      "wins": 0.5,
+      "margin": 3.8333333333333335,
+      "absMargin": 10,
+      "pointShare": 0.5159059474412171,
+      "cards": {
+        "C026": {
+          "picked": 7,
+          "kept": 1,
+          "joined": 1,
+          "spent": 0
+        },
+        "C040": {
+          "picked": 5,
+          "kept": 3,
+          "joined": 3,
+          "spent": 0
+        },
+        "C102": {
+          "picked": 3,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C129": {
+          "picked": 3,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C134": {
+          "picked": 4,
+          "kept": 1,
+          "joined": 1,
+          "spent": 0
+        },
+        "C147": {
+          "picked": 4,
+          "kept": 2,
+          "joined": 2,
+          "spent": 0
+        },
+        "C149": {
+          "picked": 4,
+          "kept": 2,
+          "joined": 2,
+          "spent": 0
+        },
+        "C191": {
+          "picked": 1,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        }
+      }
+    },
+    {
+      "profile": "BASE15",
+      "mode": 7,
+      "pair": "priority/growth",
+      "n": 24,
+      "avg": 59.916666666666664,
+      "median": 58,
+      "min": 35,
+      "max": 90,
+      "p80": 5,
+      "p100": 0,
+      "patron": 4.083333333333333,
+      "ace": 3.5416666666666665,
+      "spentP": 0,
+      "spentA": 0,
+      "spendSeats": 0,
+      "selected": 0,
+      "joined": 10.729166666666666,
+      "pending": 0.16666666666666666,
+      "r1two": 0.7291666666666666,
+      "wins": 0.6041666666666666,
+      "margin": 0.8333333333333334,
+      "absMargin": 11.5,
+      "pointShare": 0.5034770514603617,
+      "cards": {
+        "C026": {
+          "picked": 14,
+          "kept": 4,
+          "joined": 3,
+          "spent": 0
+        },
+        "C040": {
+          "picked": 10,
+          "kept": 5,
+          "joined": 5,
+          "spent": 0
+        },
+        "C102": {
+          "picked": 6,
+          "kept": 4,
+          "joined": 4,
+          "spent": 0
+        },
+        "C129": {
+          "picked": 6,
+          "kept": 2,
+          "joined": 2,
+          "spent": 0
+        },
+        "C134": {
+          "picked": 8,
+          "kept": 1,
+          "joined": 1,
+          "spent": 0
+        },
+        "C147": {
+          "picked": 8,
+          "kept": 1,
+          "joined": 1,
+          "spent": 0
+        },
+        "C149": {
+          "picked": 8,
+          "kept": 6,
+          "joined": 5,
+          "spent": 0
+        },
+        "C191": {
+          "picked": 2,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        }
+      }
+    },
+    {
+      "profile": "BASE15",
+      "mode": 10,
+      "pair": "priority/priority",
+      "n": 12,
+      "avg": 76.58333333333333,
+      "median": 74,
+      "min": 65,
+      "max": 98,
+      "p80": 7,
+      "p100": 0,
+      "patron": 4.166666666666667,
+      "ace": 4.458333333333333,
+      "spentP": 0,
+      "spentA": 0,
+      "spendSeats": 0,
+      "selected": 0,
+      "joined": 11.458333333333334,
+      "pending": 0.125,
+      "r1two": 0.9583333333333334,
+      "wins": 0.5,
+      "margin": -2.8333333333333335,
+      "absMargin": 14.666666666666666,
+      "pointShare": 0.4907508161044614,
+      "cards": {
+        "C026": {
+          "picked": 4,
+          "kept": 1,
+          "joined": 1,
+          "spent": 0
+        },
+        "C040": {
+          "picked": 4,
+          "kept": 1,
+          "joined": 1,
+          "spent": 0
+        },
+        "C102": {
+          "picked": 3,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C129": {
+          "picked": 4,
+          "kept": 2,
+          "joined": 2,
+          "spent": 0
+        },
+        "C134": {
+          "picked": 4,
+          "kept": 2,
+          "joined": 2,
+          "spent": 0
+        },
+        "C147": {
+          "picked": 2,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C149": {
+          "picked": 5,
+          "kept": 2,
+          "joined": 2,
+          "spent": 0
+        },
+        "C191": {
+          "picked": 2,
+          "kept": 2,
+          "joined": 2,
+          "spent": 0
+        }
+      }
+    },
+    {
+      "profile": "BASE15",
+      "mode": 10,
+      "pair": "priority/growth",
+      "n": 24,
+      "avg": 75.3125,
+      "median": 74,
+      "min": 52,
+      "max": 97,
+      "p80": 16,
+      "p100": 0,
+      "patron": 4.291666666666667,
+      "ace": 4.145833333333333,
+      "spentP": 0,
+      "spentA": 0,
+      "spendSeats": 0,
+      "selected": 0,
+      "joined": 12.020833333333334,
+      "pending": 0.0625,
+      "r1two": 1,
+      "wins": 0.4375,
+      "margin": -0.7083333333333334,
+      "absMargin": 12.791666666666666,
+      "pointShare": 0.4976486860304287,
+      "cards": {
+        "C026": {
+          "picked": 9,
+          "kept": 3,
+          "joined": 3,
+          "spent": 0
+        },
+        "C040": {
+          "picked": 9,
+          "kept": 6,
+          "joined": 6,
+          "spent": 0
+        },
+        "C102": {
+          "picked": 3,
+          "kept": 2,
+          "joined": 2,
+          "spent": 0
+        },
+        "C129": {
+          "picked": 6,
+          "kept": 3,
+          "joined": 3,
+          "spent": 0
+        },
+        "C134": {
+          "picked": 9,
+          "kept": 4,
+          "joined": 4,
+          "spent": 0
+        },
+        "C147": {
+          "picked": 5,
+          "kept": 1,
+          "joined": 1,
+          "spent": 0
+        },
+        "C149": {
+          "picked": 10,
+          "kept": 6,
+          "joined": 6,
+          "spent": 0
+        },
+        "C191": {
+          "picked": 3,
+          "kept": 3,
+          "joined": 3,
+          "spent": 0
+        }
+      }
+    },
+    {
+      "profile": "REPLACE15",
+      "mode": 7,
+      "pair": "priority/priority",
+      "n": 12,
+      "avg": 60.541666666666664,
+      "median": 58,
+      "min": 40,
+      "max": 86,
+      "p80": 1,
+      "p100": 0,
+      "patron": 3.875,
+      "ace": 3.2916666666666665,
+      "spentP": 0.2916666666666667,
+      "spentA": 0.08333333333333333,
+      "spendSeats": 9,
+      "selected": 0.375,
+      "joined": 10.416666666666666,
+      "pending": 0.16666666666666666,
+      "r1two": 0.7916666666666666,
+      "wins": 0.4166666666666667,
+      "margin": 2.75,
+      "absMargin": 10.416666666666666,
+      "pointShare": 0.5113558155540262,
+      "cards": {
+        "C026": {
+          "picked": 7,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C040": {
+          "picked": 5,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C102": {
+          "picked": 3,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C129": {
+          "picked": 3,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C134": {
+          "picked": 4,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C147": {
+          "picked": 4,
+          "kept": 3,
+          "joined": 3,
+          "spent": 3
+        },
+        "C149": {
+          "picked": 4,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C191": {
+          "picked": 1,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        }
+      }
+    },
+    {
+      "profile": "REPLACE15",
+      "mode": 7,
+      "pair": "priority/growth",
+      "n": 24,
+      "avg": 57.916666666666664,
+      "median": 59,
+      "min": 35,
+      "max": 82,
+      "p80": 2,
+      "p100": 0,
+      "patron": 3.875,
+      "ace": 3.4791666666666665,
+      "spentP": 0.3333333333333333,
+      "spentA": 0.10416666666666667,
+      "spendSeats": 19,
+      "selected": 0.4791666666666667,
+      "joined": 10.854166666666666,
+      "pending": 0.22916666666666666,
+      "r1two": 0.75,
+      "wins": 0.625,
+      "margin": 0.6666666666666666,
+      "absMargin": 11.916666666666666,
+      "pointShare": 0.5028776978417266,
+      "cards": {
+        "C026": {
+          "picked": 14,
+          "kept": 3,
+          "joined": 3,
+          "spent": 3
+        },
+        "C040": {
+          "picked": 10,
+          "kept": 6,
+          "joined": 6,
+          "spent": 6
+        },
+        "C102": {
+          "picked": 6,
+          "kept": 3,
+          "joined": 3,
+          "spent": 3
+        },
+        "C129": {
+          "picked": 6,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C134": {
+          "picked": 8,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C147": {
+          "picked": 8,
+          "kept": 3,
+          "joined": 2,
+          "spent": 2
+        },
+        "C149": {
+          "picked": 8,
+          "kept": 6,
+          "joined": 5,
+          "spent": 5
+        },
+        "C191": {
+          "picked": 2,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        }
+      }
+    },
+    {
+      "profile": "REPLACE15",
+      "mode": 10,
+      "pair": "priority/priority",
+      "n": 12,
+      "avg": 75.5,
+      "median": 73.5,
+      "min": 54,
+      "max": 93,
+      "p80": 9,
+      "p100": 0,
+      "patron": 3.7083333333333335,
+      "ace": 4.208333333333333,
+      "spentP": 0.25,
+      "spentA": 0.25,
+      "spendSeats": 10,
+      "selected": 0.5,
+      "joined": 11.5,
+      "pending": 0.08333333333333333,
+      "r1two": 0.9583333333333334,
+      "wins": 0.2916666666666667,
+      "margin": -5.833333333333333,
+      "absMargin": 13.666666666666666,
+      "pointShare": 0.48068432671081673,
+      "cards": {
+        "C026": {
+          "picked": 4,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C040": {
+          "picked": 5,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C102": {
+          "picked": 3,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C129": {
+          "picked": 3,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C134": {
+          "picked": 4,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C147": {
+          "picked": 3,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C149": {
+          "picked": 5,
+          "kept": 3,
+          "joined": 3,
+          "spent": 3
+        },
+        "C191": {
+          "picked": 2,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        }
+      }
+    },
+    {
+      "profile": "REPLACE15",
+      "mode": 10,
+      "pair": "priority/growth",
+      "n": 24,
+      "avg": 75.33333333333333,
+      "median": 73,
+      "min": 59,
+      "max": 102,
+      "p80": 12,
+      "p100": 1,
+      "patron": 4.0625,
+      "ace": 4.020833333333333,
+      "spentP": 0.2916666666666667,
+      "spentA": 0.25,
+      "spendSeats": 21,
+      "selected": 0.5625,
+      "joined": 12.145833333333334,
+      "pending": 0.020833333333333332,
+      "r1two": 1,
+      "wins": 0.5208333333333334,
+      "margin": -2.5833333333333335,
+      "absMargin": 10.583333333333334,
+      "pointShare": 0.4914269911504425,
+      "cards": {
+        "C026": {
+          "picked": 10,
+          "kept": 3,
+          "joined": 3,
+          "spent": 3
+        },
+        "C040": {
+          "picked": 9,
+          "kept": 6,
+          "joined": 6,
+          "spent": 6
+        },
+        "C102": {
+          "picked": 3,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C129": {
+          "picked": 6,
+          "kept": 3,
+          "joined": 3,
+          "spent": 3
+        },
+        "C134": {
+          "picked": 9,
+          "kept": 4,
+          "joined": 4,
+          "spent": 4
+        },
+        "C147": {
+          "picked": 5,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C149": {
+          "picked": 10,
+          "kept": 6,
+          "joined": 6,
+          "spent": 6
+        },
+        "C191": {
+          "picked": 3,
+          "kept": 3,
+          "joined": 2,
+          "spent": 2
+        }
+      }
+    },
+    {
+      "profile": "ADD15",
+      "mode": 7,
+      "pair": "priority/priority",
+      "n": 12,
+      "avg": 59.666666666666664,
+      "median": 57.5,
+      "min": 39,
+      "max": 78,
+      "p80": 0,
+      "p100": 0,
+      "patron": 4.041666666666667,
+      "ace": 3.4166666666666665,
+      "spentP": 0.25,
+      "spentA": 0.041666666666666664,
+      "spendSeats": 6,
+      "selected": 0.2916666666666667,
+      "joined": 10.5,
+      "pending": 0.125,
+      "r1two": 0.7916666666666666,
+      "wins": 0.3333333333333333,
+      "margin": 1.8333333333333333,
+      "absMargin": 10.5,
+      "pointShare": 0.5076815642458101,
+      "cards": {
+        "C026": {
+          "picked": 7,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C040": {
+          "picked": 5,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C102": {
+          "picked": 3,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C129": {
+          "picked": 3,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C134": {
+          "picked": 4,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C147": {
+          "picked": 4,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C149": {
+          "picked": 4,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C191": {
+          "picked": 1,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        }
+      }
+    },
+    {
+      "profile": "ADD15",
+      "mode": 7,
+      "pair": "priority/growth",
+      "n": 24,
+      "avg": 58.395833333333336,
+      "median": 56.5,
+      "min": 35,
+      "max": 82,
+      "p80": 4,
+      "p100": 0,
+      "patron": 3.9375,
+      "ace": 3.5,
+      "spentP": 0.20833333333333334,
+      "spentA": 0.041666666666666664,
+      "spendSeats": 11,
+      "selected": 0.2916666666666667,
+      "joined": 10.833333333333334,
+      "pending": 0.10416666666666667,
+      "r1two": 0.7708333333333334,
+      "wins": 0.625,
+      "margin": 1.2083333333333333,
+      "absMargin": 11.708333333333334,
+      "pointShare": 0.5051730288976097,
+      "cards": {
+        "C026": {
+          "picked": 14,
+          "kept": 2,
+          "joined": 1,
+          "spent": 1
+        },
+        "C040": {
+          "picked": 10,
+          "kept": 4,
+          "joined": 4,
+          "spent": 4
+        },
+        "C102": {
+          "picked": 6,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C129": {
+          "picked": 6,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C134": {
+          "picked": 8,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C147": {
+          "picked": 8,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C149": {
+          "picked": 8,
+          "kept": 5,
+          "joined": 4,
+          "spent": 4
+        },
+        "C191": {
+          "picked": 2,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        }
+      }
+    },
+    {
+      "profile": "ADD15",
+      "mode": 10,
+      "pair": "priority/priority",
+      "n": 12,
+      "avg": 75.75,
+      "median": 75,
+      "min": 59,
+      "max": 96,
+      "p80": 7,
+      "p100": 0,
+      "patron": 4.166666666666667,
+      "ace": 4.5,
+      "spentP": 0.08333333333333333,
+      "spentA": 0.041666666666666664,
+      "spendSeats": 3,
+      "selected": 0.16666666666666666,
+      "joined": 11.583333333333334,
+      "pending": 0.125,
+      "r1two": 0.9583333333333334,
+      "wins": 0.375,
+      "margin": -4,
+      "absMargin": 9.833333333333334,
+      "pointShare": 0.4867986798679868,
+      "cards": {
+        "C026": {
+          "picked": 4,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C040": {
+          "picked": 4,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C102": {
+          "picked": 3,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C129": {
+          "picked": 1,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C134": {
+          "picked": 4,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C147": {
+          "picked": 2,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C149": {
+          "picked": 4,
+          "kept": 2,
+          "joined": 1,
+          "spent": 1
+        },
+        "C191": {
+          "picked": 2,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        }
+      }
+    },
+    {
+      "profile": "ADD15",
+      "mode": 10,
+      "pair": "priority/growth",
+      "n": 24,
+      "avg": 73.75,
+      "median": 73.5,
+      "min": 54,
+      "max": 95,
+      "p80": 13,
+      "p100": 0,
+      "patron": 4.125,
+      "ace": 3.9791666666666665,
+      "spentP": 0.20833333333333334,
+      "spentA": 0.20833333333333334,
+      "spendSeats": 17,
+      "selected": 0.4375,
+      "joined": 12.020833333333334,
+      "pending": 0.10416666666666667,
+      "r1two": 1,
+      "wins": 0.5625,
+      "margin": 0.3333333333333333,
+      "absMargin": 11.166666666666666,
+      "pointShare": 0.5011299435028249,
+      "cards": {
+        "C026": {
+          "picked": 6,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C040": {
+          "picked": 7,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C102": {
+          "picked": 3,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C129": {
+          "picked": 8,
+          "kept": 3,
+          "joined": 3,
+          "spent": 3
+        },
+        "C134": {
+          "picked": 9,
+          "kept": 4,
+          "joined": 4,
+          "spent": 4
+        },
+        "C147": {
+          "picked": 4,
+          "kept": 1,
+          "joined": 1,
+          "spent": 1
+        },
+        "C149": {
+          "picked": 10,
+          "kept": 6,
+          "joined": 6,
+          "spent": 6
+        },
+        "C191": {
+          "picked": 3,
+          "kept": 2,
+          "joined": 1,
+          "spent": 1
+        }
+      }
+    }
+  ],
+  "diff": [
+    {
+      "profile": "REPLACE15",
+      "mode": 7,
+      "pair": "priority/priority",
+      "delta": 0.2916666666666667,
+      "ci": [
+        -2.5415933061748324,
+        3.1249266395081654
+      ]
+    },
+    {
+      "profile": "REPLACE15",
+      "mode": 7,
+      "pair": "priority/growth",
+      "delta": -2,
+      "ci": [
+        -4.862390031300396,
+        0.8623900313003956
+      ]
+    },
+    {
+      "profile": "REPLACE15",
+      "mode": 10,
+      "pair": "priority/priority",
+      "delta": -1.0833333333333333,
+      "ci": [
+        -3.096364009492186,
+        0.9296973428255193
+      ]
+    },
+    {
+      "profile": "REPLACE15",
+      "mode": 10,
+      "pair": "priority/growth",
+      "delta": 0.020833333333333332,
+      "ci": [
+        -2.0978168338101377,
+        2.1394835004768047
+      ]
+    },
+    {
+      "profile": "ADD15",
+      "mode": 7,
+      "pair": "priority/priority",
+      "delta": -0.5833333333333334,
+      "ci": [
+        -2.605459073917317,
+        1.43879240725065
+      ]
+    },
+    {
+      "profile": "ADD15",
+      "mode": 7,
+      "pair": "priority/growth",
+      "delta": -1.5208333333333333,
+      "ci": [
+        -3.089591795358783,
+        0.04792512869211629
+      ]
+    },
+    {
+      "profile": "ADD15",
+      "mode": 10,
+      "pair": "priority/priority",
+      "delta": -0.8333333333333334,
+      "ci": [
+        -3.089229544858083,
+        1.4225628781914161
+      ]
+    },
+    {
+      "profile": "ADD15",
+      "mode": 10,
+      "pair": "priority/growth",
+      "delta": -1.5625,
+      "ci": [
+        -3.026377173759199,
+        -0.09862282624080088
+      ]
+    }
+  ]
+}

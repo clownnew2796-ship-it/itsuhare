@@ -1,0 +1,415 @@
+{
+  "ref": "eeace423fce41b099e2749d549d113ea1d240959",
+  "seeds": [
+    784000,
+    784001,
+    784002,
+    784003,
+    784004,
+    784005,
+    784006,
+    784007,
+    784008,
+    784009,
+    784010,
+    784011,
+    784012,
+    784013,
+    784014,
+    784015,
+    784016,
+    784017,
+    784018,
+    784019
+  ],
+  "checks": [
+    "join reward once",
+    "preview isolated",
+    "no repeat",
+    "scrap no reward",
+    "merit multiplier",
+    "merit cap",
+    "attribute self counts",
+    "dynamic production snapshot",
+    "later snapshot updates",
+    "full mask optimal",
+    "default target stable",
+    "priority favors later production",
+    "equal choice patron",
+    "balance choice ace",
+    "separate multiplier",
+    "choice follows marginal score",
+    "capped multiplier chooses other",
+    "join token once",
+    "no token repeat",
+    "scrap grants no token",
+    "token preview isolated",
+    "award tie",
+    "award zero",
+    "threshold3 blocks two",
+    "threshold1 white patron",
+    "black ace",
+    "cap2 blocks third",
+    "cap5 permits third",
+    "green gives one",
+    "yellow patron blue ace",
+    "special paid once",
+    "spend removes base point",
+    "spend preview isolated",
+    "wild or ace cannot pay patron",
+    "later token completes",
+    "no repeat payment",
+    "spending reduces multiplier",
+    "two tokens atomic shortage",
+    "two tokens exact payment",
+    "no double spending two",
+    "two tokens removes ten points before new card",
+    "two ace payment"
+  ],
+  "summary": [
+    {
+      "mode": 7,
+      "games": 60,
+      "seats": 120,
+      "avg": 62.983333333333334,
+      "max": 108,
+      "highJoined": 0.9666666666666667,
+      "usage": [
+        {
+          "id": "C048",
+          "price": 9,
+          "picked": 24,
+          "kept": 8,
+          "joined": 8,
+          "meanVP": 8,
+          "maxVP": 8
+        },
+        {
+          "id": "C050",
+          "price": 8,
+          "picked": 15,
+          "kept": 4,
+          "joined": 4,
+          "meanVP": 19,
+          "maxVP": 28
+        },
+        {
+          "id": "C051",
+          "price": 8,
+          "picked": 18,
+          "kept": 14,
+          "joined": 14,
+          "meanVP": 17.571428571428573,
+          "maxVP": 26
+        },
+        {
+          "id": "C053",
+          "price": 8,
+          "picked": 15,
+          "kept": 7,
+          "joined": 7,
+          "meanVP": 20,
+          "maxVP": 24
+        },
+        {
+          "id": "C058",
+          "price": 8,
+          "picked": 15,
+          "kept": 4,
+          "joined": 4,
+          "meanVP": 10,
+          "maxVP": 10
+        },
+        {
+          "id": "C060",
+          "price": 10,
+          "picked": 12,
+          "kept": 1,
+          "joined": 1,
+          "meanVP": 13,
+          "maxVP": 13
+        },
+        {
+          "id": "C130",
+          "price": 10,
+          "picked": 15,
+          "kept": 2,
+          "joined": 2,
+          "meanVP": 20,
+          "maxVP": 28
+        },
+        {
+          "id": "C131",
+          "price": 9,
+          "picked": 9,
+          "kept": 4,
+          "joined": 4,
+          "meanVP": 8,
+          "maxVP": 8
+        },
+        {
+          "id": "C138",
+          "price": 9,
+          "picked": 15,
+          "kept": 8,
+          "joined": 7,
+          "meanVP": 11,
+          "maxVP": 11
+        },
+        {
+          "id": "C142",
+          "price": 8,
+          "picked": 18,
+          "kept": 5,
+          "joined": 5,
+          "meanVP": 20.2,
+          "maxVP": 28
+        },
+        {
+          "id": "C143",
+          "price": 9,
+          "picked": 27,
+          "kept": 15,
+          "joined": 15,
+          "meanVP": 16.533333333333335,
+          "maxVP": 24
+        },
+        {
+          "id": "C144",
+          "price": 8,
+          "picked": 21,
+          "kept": 7,
+          "joined": 7,
+          "meanVP": 10,
+          "maxVP": 10
+        },
+        {
+          "id": "C147",
+          "price": 9,
+          "picked": 18,
+          "kept": 7,
+          "joined": 7,
+          "meanVP": 18.285714285714285,
+          "maxVP": 24
+        },
+        {
+          "id": "C148",
+          "price": 10,
+          "picked": 9,
+          "kept": 1,
+          "joined": 1,
+          "meanVP": 14,
+          "maxVP": 14
+        },
+        {
+          "id": "C149",
+          "price": 8,
+          "picked": 15,
+          "kept": 3,
+          "joined": 3,
+          "meanVP": 12,
+          "maxVP": 12
+        },
+        {
+          "id": "C189",
+          "price": 8,
+          "picked": 30,
+          "kept": 11,
+          "joined": 11,
+          "meanVP": 11,
+          "maxVP": 11
+        },
+        {
+          "id": "C191",
+          "price": 8,
+          "picked": 27,
+          "kept": 12,
+          "joined": 11,
+          "meanVP": 11.272727272727273,
+          "maxVP": 20
+        },
+        {
+          "id": "C192",
+          "price": 8,
+          "picked": 15,
+          "kept": 5,
+          "joined": 5,
+          "meanVP": 13.6,
+          "maxVP": 16
+        }
+      ]
+    },
+    {
+      "mode": 10,
+      "games": 60,
+      "seats": 120,
+      "avg": 74.78333333333333,
+      "max": 110,
+      "highJoined": 1.075,
+      "usage": [
+        {
+          "id": "C048",
+          "price": 9,
+          "picked": 20,
+          "kept": 8,
+          "joined": 8,
+          "meanVP": 8,
+          "maxVP": 8
+        },
+        {
+          "id": "C050",
+          "price": 8,
+          "picked": 19,
+          "kept": 4,
+          "joined": 4,
+          "meanVP": 17,
+          "maxVP": 24
+        },
+        {
+          "id": "C051",
+          "price": 8,
+          "picked": 19,
+          "kept": 12,
+          "joined": 12,
+          "meanVP": 22.166666666666668,
+          "maxVP": 26
+        },
+        {
+          "id": "C053",
+          "price": 8,
+          "picked": 14,
+          "kept": 5,
+          "joined": 5,
+          "meanVP": 21.6,
+          "maxVP": 28
+        },
+        {
+          "id": "C058",
+          "price": 8,
+          "picked": 16,
+          "kept": 7,
+          "joined": 7,
+          "meanVP": 10,
+          "maxVP": 10
+        },
+        {
+          "id": "C060",
+          "price": 10,
+          "picked": 6,
+          "kept": 0,
+          "joined": 0,
+          "meanVP": null,
+          "maxVP": null
+        },
+        {
+          "id": "C130",
+          "price": 10,
+          "picked": 10,
+          "kept": 2,
+          "joined": 2,
+          "meanVP": 14,
+          "maxVP": 16
+        },
+        {
+          "id": "C131",
+          "price": 9,
+          "picked": 10,
+          "kept": 3,
+          "joined": 3,
+          "meanVP": 8,
+          "maxVP": 8
+        },
+        {
+          "id": "C138",
+          "price": 9,
+          "picked": 21,
+          "kept": 9,
+          "joined": 9,
+          "meanVP": 11,
+          "maxVP": 11
+        },
+        {
+          "id": "C142",
+          "price": 8,
+          "picked": 20,
+          "kept": 11,
+          "joined": 11,
+          "meanVP": 19.727272727272727,
+          "maxVP": 28
+        },
+        {
+          "id": "C143",
+          "price": 9,
+          "picked": 17,
+          "kept": 9,
+          "joined": 9,
+          "meanVP": 17.77777777777778,
+          "maxVP": 28
+        },
+        {
+          "id": "C144",
+          "price": 8,
+          "picked": 21,
+          "kept": 10,
+          "joined": 10,
+          "meanVP": 10,
+          "maxVP": 10
+        },
+        {
+          "id": "C147",
+          "price": 9,
+          "picked": 16,
+          "kept": 9,
+          "joined": 9,
+          "meanVP": 17.555555555555557,
+          "maxVP": 26
+        },
+        {
+          "id": "C148",
+          "price": 10,
+          "picked": 13,
+          "kept": 4,
+          "joined": 4,
+          "meanVP": 12.5,
+          "maxVP": 15
+        },
+        {
+          "id": "C149",
+          "price": 8,
+          "picked": 12,
+          "kept": 5,
+          "joined": 5,
+          "meanVP": 12,
+          "maxVP": 12
+        },
+        {
+          "id": "C189",
+          "price": 8,
+          "picked": 25,
+          "kept": 11,
+          "joined": 10,
+          "meanVP": 11,
+          "maxVP": 11
+        },
+        {
+          "id": "C191",
+          "price": 8,
+          "picked": 24,
+          "kept": 17,
+          "joined": 14,
+          "meanVP": 18.285714285714285,
+          "maxVP": 24
+        },
+        {
+          "id": "C192",
+          "price": 8,
+          "picked": 13,
+          "kept": 7,
+          "joined": 7,
+          "meanVP": 19.428571428571427,
+          "maxVP": 28
+        }
+      ]
+    }
+  ]
+}

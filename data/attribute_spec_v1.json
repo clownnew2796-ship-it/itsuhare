@@ -1,0 +1,77 @@
+{
+  "version": "1.0",
+  "decision": "ATTR-001",
+  "status": "approved_attribute_names_and_color_order",
+  "attributes": [
+    {
+      "index": 0,
+      "key": "devotion",
+      "name": "献身",
+      "color": "white",
+      "color_ja": "白",
+      "icon_id": "attr-devotion",
+      "meaning": "生活支援・医療・福祉・奉仕",
+      "examples": "メイド・看護師・救命士",
+      "trial_full15_count": 47
+    },
+    {
+      "index": 1,
+      "key": "craft",
+      "name": "技巧",
+      "color": "black",
+      "color_ja": "黒",
+      "icon_id": "attr-craft",
+      "meaning": "工業・製造・技術・整備",
+      "examples": "技師・職人・設計士",
+      "trial_full15_count": 47
+    },
+    {
+      "index": 2,
+      "key": "wisdom",
+      "name": "英知",
+      "color": "green",
+      "color_ja": "緑",
+      "icon_id": "attr-wisdom",
+      "meaning": "学術・研究・教育・知識",
+      "examples": "教授・研究者・司書",
+      "trial_full15_count": 40
+    },
+    {
+      "index": 3,
+      "key": "society",
+      "name": "社交",
+      "color": "yellow",
+      "color_ja": "黄",
+      "icon_id": "attr-society",
+      "meaning": "商業・文化・交流・人脈",
+      "examples": "商会長・芸能人・広報担当",
+      "trial_full15_count": 38
+    },
+    {
+      "index": 4,
+      "key": "mystery",
+      "name": "神秘",
+      "color": "blue",
+      "color_ja": "青",
+      "icon_id": "attr-mystery",
+      "meaning": "魔導・秘術・探索",
+      "examples": "魔術師・巫女・探検家",
+      "trial_full15_count": 28
+    }
+  ],
+  "scope": {
+    "one_attribute_per_card": true,
+    "attribute_resource_distinct": true,
+    "job_is_classification_basis": true,
+    "counts_approved": false,
+    "resource_names_approved": false,
+    "icon_art_approved": false
+  },
+  "legacy_resource_order": [
+    "MAT",
+    "MANA",
+    "KNOW",
+    "REN",
+    "REL"
+  ]
+}

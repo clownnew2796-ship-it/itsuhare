@@ -1,0 +1,1419 @@
+{
+  "ref": "eeace423fce41b099e2749d549d113ea1d240959",
+  "seeds": [
+    785000,
+    785001,
+    785002,
+    785003,
+    785004,
+    785005,
+    785006,
+    785007,
+    785008,
+    785009,
+    785010,
+    785011,
+    785012,
+    785013,
+    785014,
+    785015,
+    785016,
+    785017,
+    785018,
+    785019
+  ],
+  "checks": [
+    "join reward once",
+    "preview isolated",
+    "no repeat",
+    "scrap no reward",
+    "merit multiplier",
+    "merit cap",
+    "attribute self counts",
+    "dynamic production snapshot",
+    "later snapshot updates",
+    "full mask optimal",
+    "default target stable",
+    "priority favors later production",
+    "equal choice patron",
+    "balance choice ace",
+    "separate multiplier",
+    "choice follows marginal score",
+    "capped multiplier chooses other",
+    "join token once",
+    "no token repeat",
+    "scrap grants no token",
+    "token preview isolated",
+    "award tie",
+    "award zero",
+    "threshold3 blocks two",
+    "threshold1 white patron",
+    "black ace",
+    "cap2 blocks third",
+    "cap5 permits third",
+    "green gives one",
+    "yellow patron blue ace",
+    "special paid once",
+    "spend removes base point",
+    "spend preview isolated",
+    "wild or ace cannot pay patron",
+    "later token completes",
+    "no repeat payment",
+    "spending reduces multiplier",
+    "two tokens atomic shortage",
+    "two tokens exact payment",
+    "no double spending two",
+    "two tokens removes ten points before new card",
+    "two ace payment"
+  ],
+  "report": [
+    {
+      "mode": 7,
+      "games": 60,
+      "seats": 120,
+      "rounds": [
+        {
+          "t": 1,
+          "joined": 1.9416666666666667,
+          "totalJoined": 1.9416666666666667,
+          "zeroJoin": 0,
+          "twoJoin": 93,
+          "kept": 2.725,
+          "scrap": 4.275,
+          "pending": 0.7833333333333333,
+          "prod": 6.141666666666667,
+          "prodColors": [
+            2.175,
+            1.225,
+            1.4666666666666666,
+            0.5,
+            0.775
+          ],
+          "waste": 2.183333333333333,
+          "wasteColors": [
+            0.5,
+            0.2916666666666667,
+            0.43333333333333335,
+            0.25833333333333336,
+            0.7
+          ],
+          "chain": 1.725,
+          "chainSeats": 93,
+          "wildPaid": 0.15833333333333333,
+          "award": 0.9583333333333334,
+          "joinReward": 0.16666666666666666,
+          "spent": 0,
+          "score": 2.7916666666666665
+        },
+        {
+          "t": 2,
+          "joined": 2.7083333333333335,
+          "totalJoined": 4.65,
+          "zeroJoin": 0,
+          "twoJoin": 117,
+          "kept": 2.8333333333333335,
+          "scrap": 4.166666666666667,
+          "pending": 0.9083333333333333,
+          "prod": 10.008333333333333,
+          "prodColors": [
+            3.091666666666667,
+            1.55,
+            2.691666666666667,
+            1.0916666666666666,
+            1.5833333333333333
+          ],
+          "waste": 3.191666666666667,
+          "wasteColors": [
+            0.5333333333333333,
+            0.38333333333333336,
+            0.8666666666666667,
+            0.4083333333333333,
+            1
+          ],
+          "chain": 1.7416666666666667,
+          "chainSeats": 97,
+          "wildPaid": 0.6666666666666666,
+          "award": 1.7583333333333333,
+          "joinReward": 0.14166666666666666,
+          "spent": 0.025,
+          "score": 12.258333333333333
+        },
+        {
+          "t": 3,
+          "joined": 3.2333333333333334,
+          "totalJoined": 7.883333333333334,
+          "zeroJoin": 0,
+          "twoJoin": 119,
+          "kept": 2.9166666666666665,
+          "scrap": 4.083333333333333,
+          "pending": 0.5916666666666667,
+          "prod": 14.058333333333334,
+          "prodColors": [
+            4.15,
+            2.2583333333333333,
+            3.6083333333333334,
+            1.7666666666666666,
+            2.275
+          ],
+          "waste": 5.208333333333333,
+          "wasteColors": [
+            0.825,
+            0.5166666666666667,
+            1.7166666666666666,
+            0.725,
+            1.425
+          ],
+          "chain": 1.4833333333333334,
+          "chainSeats": 82,
+          "wildPaid": 0.975,
+          "award": 2.1083333333333334,
+          "joinReward": 0.3333333333333333,
+          "spent": 0.25833333333333336,
+          "score": 33.166666666666664
+        },
+        {
+          "t": 4,
+          "joined": 3.1,
+          "totalJoined": 10.983333333333333,
+          "zeroJoin": 0,
+          "twoJoin": 117,
+          "kept": 2.575,
+          "scrap": 4.425,
+          "pending": 0.06666666666666667,
+          "prod": 17.041666666666668,
+          "prodColors": [
+            4.9,
+            2.825,
+            4.4,
+            2.216666666666667,
+            2.7
+          ],
+          "waste": 9.375,
+          "wasteColors": [
+            1.6833333333333333,
+            1.2166666666666666,
+            3.3666666666666667,
+            1.0916666666666666,
+            2.0166666666666666
+          ],
+          "chain": 1.1666666666666667,
+          "chainSeats": 65,
+          "wildPaid": 1.6583333333333334,
+          "award": 2.1666666666666665,
+          "joinReward": 0.16666666666666666,
+          "spent": 0.35,
+          "score": 59.74166666666667
+        }
+      ],
+      "avg": 59.74166666666667,
+      "min": 33,
+      "max": 90,
+      "endPending": 0.06666666666666667,
+      "noJoinGames": 0,
+      "highJoined": 0.8166666666666667,
+      "totalWaste": 19.958333333333332,
+      "totalInput": 64.2,
+      "endWild": 0.23333333333333334,
+      "award": 6.991666666666666,
+      "spent": 0.6333333333333333
+    },
+    {
+      "mode": 10,
+      "games": 60,
+      "seats": 120,
+      "rounds": [
+        {
+          "t": 1,
+          "joined": 2.2416666666666667,
+          "totalJoined": 2.2416666666666667,
+          "zeroJoin": 0,
+          "twoJoin": 112,
+          "kept": 2.941666666666667,
+          "scrap": 4.058333333333334,
+          "pending": 0.7,
+          "prod": 6.825,
+          "prodColors": [
+            2.3833333333333333,
+            1.3,
+            1.4916666666666667,
+            0.6333333333333333,
+            1.0166666666666666
+          ],
+          "waste": 1.625,
+          "wasteColors": [
+            0.5,
+            0.16666666666666666,
+            0.225,
+            0.225,
+            0.5083333333333333
+          ],
+          "chain": 1.9333333333333333,
+          "chainSeats": 99,
+          "wildPaid": 0.075,
+          "award": 1.3583333333333334,
+          "joinReward": 0.14166666666666666,
+          "spent": 0,
+          "score": 3.466666666666667
+        },
+        {
+          "t": 2,
+          "joined": 3.058333333333333,
+          "totalJoined": 5.3,
+          "zeroJoin": 0,
+          "twoJoin": 118,
+          "kept": 3.125,
+          "scrap": 3.875,
+          "pending": 0.7666666666666667,
+          "prod": 11.108333333333333,
+          "prodColors": [
+            3.183333333333333,
+            1.925,
+            2.5166666666666666,
+            1.4666666666666666,
+            2.0166666666666666
+          ],
+          "waste": 2.716666666666667,
+          "wasteColors": [
+            0.3416666666666667,
+            0.36666666666666664,
+            0.48333333333333334,
+            0.44166666666666665,
+            1.0833333333333333
+          ],
+          "chain": 1.8166666666666667,
+          "chainSeats": 100,
+          "wildPaid": 0.55,
+          "award": 1.9833333333333334,
+          "joinReward": 0.225,
+          "spent": 0.041666666666666664,
+          "score": 15.75
+        },
+        {
+          "t": 3,
+          "joined": 3.6083333333333334,
+          "totalJoined": 8.908333333333333,
+          "zeroJoin": 0,
+          "twoJoin": 120,
+          "kept": 3.2333333333333334,
+          "scrap": 3.7666666666666666,
+          "pending": 0.39166666666666666,
+          "prod": 15.766666666666667,
+          "prodColors": [
+            4.175,
+            2.825,
+            3.6083333333333334,
+            2.308333333333333,
+            2.85
+          ],
+          "waste": 4.283333333333333,
+          "wasteColors": [
+            0.5416666666666666,
+            0.5666666666666667,
+            1.0833333333333333,
+            0.6583333333333333,
+            1.4333333333333333
+          ],
+          "chain": 1.8583333333333334,
+          "chainSeats": 90,
+          "wildPaid": 0.7916666666666666,
+          "award": 1.975,
+          "joinReward": 0.3333333333333333,
+          "spent": 0.2916666666666667,
+          "score": 42.225
+        },
+        {
+          "t": 4,
+          "joined": 3.566666666666667,
+          "totalJoined": 12.475,
+          "zeroJoin": 0,
+          "twoJoin": 120,
+          "kept": 3.191666666666667,
+          "scrap": 3.808333333333333,
+          "pending": 0.016666666666666666,
+          "prod": 18.841666666666665,
+          "prodColors": [
+            4.575,
+            3.441666666666667,
+            4.466666666666667,
+            2.9,
+            3.4583333333333335
+          ],
+          "waste": 7.441666666666666,
+          "wasteColors": [
+            0.9083333333333333,
+            1.0583333333333333,
+            2.533333333333333,
+            1.125,
+            1.8166666666666667
+          ],
+          "chain": 1.3166666666666667,
+          "chainSeats": 79,
+          "wildPaid": 1.3083333333333333,
+          "award": 2.1083333333333334,
+          "joinReward": 0.3416666666666667,
+          "spent": 0.39166666666666666,
+          "score": 75.41666666666667
+        }
+      ],
+      "avg": 75.41666666666667,
+      "min": 46,
+      "max": 107,
+      "endPending": 0.016666666666666666,
+      "noJoinGames": 0,
+      "highJoined": 1.0666666666666667,
+      "totalWaste": 16.066666666666666,
+      "totalInput": 68.05,
+      "endWild": 0.16666666666666666,
+      "award": 7.425,
+      "spent": 0.725
+    }
+  ],
+  "example": {
+    "profile": "MIX15",
+    "mode": 7,
+    "seed": 785000,
+    "pair": "priority/priority",
+    "seat": 0,
+    "a": {
+      "need": [
+        16,
+        10,
+        13,
+        5,
+        1
+      ],
+      "paid": [
+        14,
+        10,
+        12,
+        5,
+        1
+      ],
+      "prod": [
+        10,
+        10,
+        10,
+        2,
+        12
+      ],
+      "recycle": [
+        5,
+        2,
+        7,
+        3,
+        1
+      ],
+      "waste": [
+        1,
+        2,
+        5,
+        0,
+        12
+      ],
+      "wildPaid": [
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      "converted": 4,
+      "chain": 5,
+      "joinByRound": [
+        2,
+        3,
+        2,
+        3
+      ],
+      "picked": 28,
+      "discard": 18,
+      "events": {
+        "C169": {
+          "kept": true,
+          "joined": true,
+          "points": 2,
+          "bonus": 0,
+          "fixed": 2,
+          "multiplier": 0,
+          "attr": "技巧"
+        },
+        "C047": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C178": {
+          "kept": true,
+          "joined": true,
+          "points": 3,
+          "bonus": 0,
+          "fixed": 3,
+          "multiplier": 0,
+          "attr": "技巧"
+        },
+        "C166": {
+          "kept": true,
+          "joined": true,
+          "points": 0,
+          "bonus": 0,
+          "fixed": 0,
+          "multiplier": 0,
+          "attr": "神秘"
+        },
+        "C060": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C004": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C127": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C131": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C022": {
+          "kept": true,
+          "joined": true,
+          "points": 2,
+          "bonus": 0,
+          "fixed": 2,
+          "multiplier": 0,
+          "attr": "神秘"
+        },
+        "C075": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C097": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C153": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C014": {
+          "kept": true,
+          "joined": true,
+          "points": 0,
+          "bonus": 0,
+          "fixed": 0,
+          "multiplier": 0,
+          "attr": "英知"
+        },
+        "C045": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C107": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C017": {
+          "kept": true,
+          "joined": true,
+          "points": 0,
+          "bonus": 0,
+          "fixed": 0,
+          "multiplier": 0,
+          "attr": "英知"
+        },
+        "C144": {
+          "kept": true,
+          "joined": true,
+          "points": 10,
+          "bonus": 0,
+          "fixed": 10,
+          "multiplier": 0,
+          "attr": "献身"
+        },
+        "C089": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C189": {
+          "kept": true,
+          "joined": true,
+          "points": 11,
+          "bonus": 0,
+          "fixed": 11,
+          "multiplier": 0,
+          "attr": "英知"
+        },
+        "C099": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C063": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C087": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C199": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C103": {
+          "kept": true,
+          "joined": true,
+          "points": 9,
+          "bonus": 9,
+          "fixed": 0,
+          "multiplier": 0,
+          "attr": "献身"
+        },
+        "C009": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C083": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C070": {
+          "kept": true,
+          "joined": true,
+          "points": 0,
+          "bonus": 0,
+          "fixed": 0,
+          "multiplier": 0,
+          "attr": "献身"
+        },
+        "C011": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        }
+      },
+      "awardColors": [
+        2,
+        0,
+        2,
+        0,
+        4
+      ],
+      "awardTokens": {
+        "patron": 4,
+        "ace": 4
+      },
+      "awardRounds": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "specialNeed": {
+        "patron": 0,
+        "ace": 0
+      },
+      "spendByCard": {},
+      "rounds": [
+        {
+          "t": 1,
+          "picks": [
+            "C169",
+            "C047",
+            "C178",
+            "C166",
+            "C060",
+            "C004",
+            "C127"
+          ],
+          "kept": [
+            "C169",
+            "C178",
+            "C166"
+          ],
+          "scrap": 4,
+          "newJoin": [
+            "C166",
+            "C169"
+          ],
+          "joined": 2,
+          "pending": [
+            {
+              "id": "C178",
+              "left": 4,
+              "n": [
+                3,
+                0,
+                0,
+                1,
+                0
+              ],
+              "special": null
+            }
+          ],
+          "prod": [
+            2,
+            1,
+            1,
+            0,
+            3
+          ],
+          "waste": [
+            0,
+            0,
+            1,
+            0,
+            3
+          ],
+          "chain": 3,
+          "wildPaid": 0,
+          "wild": 0,
+          "award": 1,
+          "joinReward": 0,
+          "spent": 0,
+          "score": 3,
+          "patron": 0,
+          "ace": 1
+        },
+        {
+          "t": 2,
+          "picks": [
+            "C131",
+            "C022",
+            "C075",
+            "C097",
+            "C153",
+            "C014",
+            "C045"
+          ],
+          "kept": [
+            "C022",
+            "C014"
+          ],
+          "scrap": 5,
+          "newJoin": [
+            "C178",
+            "C022",
+            "C014"
+          ],
+          "joined": 5,
+          "pending": [],
+          "prod": [
+            2,
+            3,
+            1,
+            0,
+            3
+          ],
+          "waste": [
+            0,
+            2,
+            0,
+            0,
+            4
+          ],
+          "chain": 2,
+          "wildPaid": 2,
+          "wild": 0,
+          "award": 1,
+          "joinReward": 0,
+          "spent": 0,
+          "score": 9,
+          "patron": 0,
+          "ace": 2
+        },
+        {
+          "t": 3,
+          "picks": [
+            "C107",
+            "C017",
+            "C144",
+            "C089",
+            "C189",
+            "C099",
+            "C063"
+          ],
+          "kept": [
+            "C017",
+            "C144",
+            "C189"
+          ],
+          "scrap": 4,
+          "newJoin": [
+            "C017",
+            "C189"
+          ],
+          "joined": 7,
+          "pending": [
+            {
+              "id": "C144",
+              "left": 5,
+              "n": [
+                2,
+                3,
+                0,
+                0,
+                0
+              ],
+              "special": null
+            }
+          ],
+          "prod": [
+            3,
+            3,
+            4,
+            1,
+            3
+          ],
+          "waste": [
+            0,
+            0,
+            3,
+            0,
+            2
+          ],
+          "chain": 0,
+          "wildPaid": 1,
+          "wild": 0,
+          "award": 3,
+          "joinReward": 0,
+          "spent": 0,
+          "score": 27,
+          "patron": 2,
+          "ace": 3
+        },
+        {
+          "t": 4,
+          "picks": [
+            "C087",
+            "C199",
+            "C103",
+            "C009",
+            "C083",
+            "C070",
+            "C011"
+          ],
+          "kept": [
+            "C103",
+            "C070"
+          ],
+          "scrap": 5,
+          "newJoin": [
+            "C144",
+            "C070",
+            "C103"
+          ],
+          "joined": 10,
+          "pending": [],
+          "prod": [
+            3,
+            3,
+            4,
+            1,
+            3
+          ],
+          "waste": [
+            1,
+            0,
+            1,
+            0,
+            3
+          ],
+          "chain": 0,
+          "wildPaid": 0,
+          "wild": 1,
+          "award": 3,
+          "joinReward": 0,
+          "spent": 0,
+          "score": 53,
+          "patron": 4,
+          "ace": 4
+        }
+      ],
+      "counts": {
+        "神秘": 2,
+        "技巧": 2,
+        "英知": 3,
+        "献身": 3
+      },
+      "gap": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "award": 8,
+      "joinMerit": 0,
+      "patron": 4,
+      "ace": 4,
+      "spent": {
+        "patron": 0,
+        "ace": 0
+      },
+      "achievement": 8,
+      "score": 53,
+      "joined": 10,
+      "pending": 0,
+      "wildEnd": 1,
+      "surplusEnd": 0
+    },
+    "b": {
+      "need": [
+        13,
+        11,
+        9,
+        11,
+        1
+      ],
+      "paid": [
+        11,
+        11,
+        9,
+        10,
+        1
+      ],
+      "prod": [
+        8,
+        13,
+        10,
+        4,
+        4
+      ],
+      "recycle": [
+        4,
+        2,
+        5,
+        7,
+        0
+      ],
+      "waste": [
+        1,
+        4,
+        6,
+        1,
+        3
+      ],
+      "wildPaid": [
+        2,
+        0,
+        0,
+        1,
+        0
+      ],
+      "converted": 3,
+      "chain": 5,
+      "joinByRound": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "picked": 28,
+      "discard": 18,
+      "events": {
+        "C006": {
+          "kept": true,
+          "joined": true,
+          "points": 0,
+          "bonus": 0,
+          "fixed": 0,
+          "multiplier": 0,
+          "attr": "献身"
+        },
+        "C043": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C065": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C179": {
+          "kept": true,
+          "joined": true,
+          "points": 0,
+          "bonus": 0,
+          "fixed": 0,
+          "multiplier": 0,
+          "attr": "英知"
+        },
+        "C183": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C175": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C066": {
+          "kept": true,
+          "joined": true,
+          "points": 0,
+          "bonus": 0,
+          "fixed": 0,
+          "multiplier": 0,
+          "attr": "英知"
+        },
+        "C149": {
+          "kept": true,
+          "joined": true,
+          "points": 12,
+          "bonus": 0,
+          "fixed": 12,
+          "multiplier": 0,
+          "attr": "社交"
+        },
+        "C071": {
+          "kept": true,
+          "joined": true,
+          "points": 1,
+          "bonus": 0,
+          "fixed": 1,
+          "multiplier": 0,
+          "attr": "英知"
+        },
+        "C120": {
+          "kept": true,
+          "joined": true,
+          "points": 2,
+          "bonus": 2,
+          "fixed": 0,
+          "multiplier": 0,
+          "attr": "技巧"
+        },
+        "C159": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C026": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C165": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C142": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C190": {
+          "kept": true,
+          "joined": true,
+          "points": 10,
+          "bonus": 0,
+          "fixed": 10,
+          "multiplier": 0,
+          "attr": "英知"
+        },
+        "C059": {
+          "kept": true,
+          "joined": true,
+          "points": 20,
+          "bonus": 20,
+          "fixed": 0,
+          "multiplier": 0,
+          "attr": "英知"
+        },
+        "C100": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C074": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C020": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C161": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C027": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C086": {
+          "kept": true,
+          "joined": true,
+          "points": 0,
+          "bonus": 0,
+          "fixed": 0,
+          "multiplier": 0,
+          "attr": "技巧"
+        },
+        "C085": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C031": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C054": {
+          "kept": true,
+          "joined": true,
+          "points": 11,
+          "bonus": 0,
+          "fixed": 11,
+          "multiplier": 0,
+          "attr": "神秘"
+        },
+        "C138": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C157": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        },
+        "C023": {
+          "kept": false,
+          "joined": false,
+          "points": 0,
+          "bonus": 0
+        }
+      },
+      "awardColors": [
+        0,
+        3,
+        2,
+        2,
+        0
+      ],
+      "awardTokens": {
+        "patron": 3,
+        "ace": 4
+      },
+      "awardRounds": [
+        2,
+        3,
+        1,
+        1
+      ],
+      "specialNeed": {
+        "patron": 2,
+        "ace": 0
+      },
+      "spendByCard": {
+        "C149": 2
+      },
+      "rounds": [
+        {
+          "t": 1,
+          "picks": [
+            "C006",
+            "C043",
+            "C065",
+            "C179",
+            "C183",
+            "C175",
+            "C066"
+          ],
+          "kept": [
+            "C006",
+            "C179",
+            "C066"
+          ],
+          "scrap": 4,
+          "newJoin": [
+            "C179",
+            "C066",
+            "C006"
+          ],
+          "joined": 3,
+          "pending": [],
+          "prod": [
+            2,
+            1,
+            2,
+            1,
+            1
+          ],
+          "waste": [
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "chain": 3,
+          "wildPaid": 0,
+          "wild": 0,
+          "award": 2,
+          "joinReward": 0,
+          "spent": 0,
+          "score": 2,
+          "patron": 2,
+          "ace": 0
+        },
+        {
+          "t": 2,
+          "picks": [
+            "C149",
+            "C071",
+            "C120",
+            "C159",
+            "C026",
+            "C165",
+            "C142"
+          ],
+          "kept": [
+            "C149",
+            "C071",
+            "C120"
+          ],
+          "scrap": 4,
+          "newJoin": [
+            "C120",
+            "C071"
+          ],
+          "joined": 5,
+          "pending": [
+            {
+              "id": "C149",
+              "left": 3,
+              "n": [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "special": "patron"
+            }
+          ],
+          "prod": [
+            2,
+            4,
+            2,
+            1,
+            1
+          ],
+          "waste": [
+            0,
+            2,
+            0,
+            0,
+            1
+          ],
+          "chain": 2,
+          "wildPaid": 1,
+          "wild": 0,
+          "award": 3,
+          "joinReward": 1,
+          "spent": 0,
+          "score": 11,
+          "patron": 4,
+          "ace": 2
+        },
+        {
+          "t": 3,
+          "picks": [
+            "C190",
+            "C059",
+            "C100",
+            "C074",
+            "C020",
+            "C161",
+            "C027"
+          ],
+          "kept": [
+            "C190",
+            "C059"
+          ],
+          "scrap": 5,
+          "newJoin": [
+            "C149",
+            "C059"
+          ],
+          "joined": 7,
+          "pending": [
+            {
+              "id": "C190",
+              "left": 3,
+              "n": [
+                2,
+                0,
+                0,
+                1,
+                0
+              ],
+              "special": null
+            }
+          ],
+          "prod": [
+            2,
+            4,
+            3,
+            1,
+            1
+          ],
+          "waste": [
+            0,
+            2,
+            1,
+            0,
+            1
+          ],
+          "chain": 0,
+          "wildPaid": 0,
+          "wild": 0,
+          "award": 1,
+          "joinReward": 0,
+          "spent": 2,
+          "score": 39,
+          "patron": 2,
+          "ace": 3
+        },
+        {
+          "t": 4,
+          "picks": [
+            "C086",
+            "C085",
+            "C031",
+            "C054",
+            "C138",
+            "C157",
+            "C023"
+          ],
+          "kept": [
+            "C086",
+            "C054"
+          ],
+          "scrap": 5,
+          "newJoin": [
+            "C190",
+            "C086",
+            "C054"
+          ],
+          "joined": 10,
+          "pending": [],
+          "prod": [
+            2,
+            4,
+            3,
+            1,
+            1
+          ],
+          "waste": [
+            1,
+            0,
+            5,
+            0,
+            0
+          ],
+          "chain": 0,
+          "wildPaid": 2,
+          "wild": 0,
+          "award": 1,
+          "joinReward": 0,
+          "spent": 0,
+          "score": 70,
+          "patron": 2,
+          "ace": 4
+        }
+      ],
+      "counts": {
+        "英知": 5,
+        "献身": 1,
+        "技巧": 2,
+        "社交": 1,
+        "神秘": 1
+      },
+      "gap": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "award": 7,
+      "joinMerit": 1,
+      "patron": 2,
+      "ace": 4,
+      "spent": {
+        "patron": 2,
+        "ace": 0
+      },
+      "achievement": 8,
+      "score": 70,
+      "joined": 10,
+      "pending": 0,
+      "wildEnd": 0,
+      "surplusEnd": 0
+    }
+  }
+}
