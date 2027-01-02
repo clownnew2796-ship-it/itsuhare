@@ -1,0 +1,1091 @@
+{
+  "status": "draft_W5_strategy_comparison_not_runtime",
+  "base_commit": "2460fa0ce3d26a1eff3ba0dbbee249db497d79c4",
+  "source_blobs": {
+    "W4ABC": "1f2acbbab3d1e56a6065f74cf00f57c706bd6c64",
+    "R3": "d6bbf1a82392b996e2202021b736a2c48f822c96",
+    "romance": "88c13067503767fbe3b1ecc5461df76cc6780fd3"
+  },
+  "base": "W4ABC with W2S3 B/C/D numeric candidates; no S3A title changes",
+  "patches": [
+    {
+      "id": "C025",
+      "group": "P",
+      "name": "循環資材工場の主任 ブリナ",
+      "attribute": "技巧",
+      "before": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 1,
+          "REN": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "delta": {
+        "production": {
+          "MAT": 4
+        }
+      },
+      "effect": null,
+      "reason": "黒の大型白供給。旧R3A産出のみ。"
+    },
+    {
+      "id": "C030",
+      "group": "P",
+      "name": "大魔導炉の開発主任 ラウネ",
+      "attribute": "技巧",
+      "before": {
+        "cost": {
+          "REN": 2,
+          "MAT": 2,
+          "MANA": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MANA": 3
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "delta": {
+        "production": {
+          "MANA": 4
+        }
+      },
+      "effect": null,
+      "reason": "黒の大型黒供給。まず費用を維持。"
+    },
+    {
+      "id": "C030",
+      "group": "K",
+      "name": "大魔導炉の開発主任 ラウネ",
+      "attribute": "技巧",
+      "before": {
+        "cost": {
+          "REN": 2,
+          "MAT": 2,
+          "MANA": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MANA": 3
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "delta": {
+        "cost": {
+          "MAT": 3,
+          "KNOW": 2
+        }
+      },
+      "effect": null,
+      "reason": "旧R3Aの費用変更のみを分離。"
+    },
+    {
+      "id": "C099",
+      "group": "D",
+      "name": "共鳴研究の主任 理緒",
+      "attribute": "英知",
+      "before": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 3,
+          "REN": 1
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "delta": {
+        "production": {}
+      },
+      "effect": {
+        "kind": "attribute_production",
+        "attribute": "英知",
+        "resource": "KNOW",
+        "per": 1,
+        "cap": 4
+      },
+      "reason": "緑の人数による緑供給。固定2との比較。"
+    },
+    {
+      "id": "C107",
+      "group": "D",
+      "name": "工房網の設計者 アニカ",
+      "attribute": "技巧",
+      "before": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 4,
+          "MANA": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      },
+      "delta": {
+        "production": {}
+      },
+      "effect": {
+        "kind": "attribute_production",
+        "attribute": "技巧",
+        "resource": "MAT",
+        "per": 1,
+        "cap": 4
+      },
+      "reason": "黒の工房網から白を供給。旧産業参照を活動内容から黒へ。"
+    },
+    {
+      "id": "C059",
+      "group": "M",
+      "name": "環都研究会の議長 琴葉",
+      "attribute": "英知",
+      "before": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 3,
+          "KNOW": 2,
+          "REN": 2
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 1
+      },
+      "delta": {
+        "count_character": 0
+      },
+      "effect": {
+        "kind": "attribute_score",
+        "attribute": "英知",
+        "per": 2,
+        "cap": 14
+      },
+      "reason": "緑特化。旧全員×1を置換。"
+    },
+    {
+      "id": "C143",
+      "group": "M",
+      "name": "都市事業の総監 レナータ",
+      "attribute": "社交",
+      "before": {
+        "cost": {
+          "REN": 3,
+          "MANA": 2,
+          "KNOW": 2,
+          "MAT": 2,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 1
+      },
+      "delta": {
+        "count_character": 0
+      },
+      "effect": {
+        "kind": "attribute_score",
+        "attribute": "社交",
+        "per": 2,
+        "cap": 14
+      },
+      "reason": "黄特化。旧全員×1を置換。"
+    },
+    {
+      "id": "C130",
+      "group": "M",
+      "name": "古層文化の継承者 ヴァリス",
+      "attribute": "神秘",
+      "before": {
+        "cost": {
+          "MANA": 2,
+          "MAT": 3,
+          "REN": 2,
+          "REL": 2,
+          "KNOW": 1
+        },
+        "production": {},
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 1
+      },
+      "delta": {
+        "count_character": 0
+      },
+      "effect": {
+        "kind": "attribute_score",
+        "attribute": "神秘",
+        "per": 2,
+        "cap": 14
+      },
+      "reason": "青特化。旧全員×1を置換。"
+    },
+    {
+      "id": "C192",
+      "group": "M",
+      "name": "工房支援の財務総監 クラリス",
+      "attribute": "社交",
+      "before": {
+        "cost": {
+          "MANA": 2,
+          "REN": 2,
+          "MAT": 5,
+          "KNOW": 1
+        },
+        "production": {},
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 1
+      },
+      "delta": {
+        "count_character": 0
+      },
+      "effect": {
+        "kind": "attribute_score",
+        "attribute": "技巧",
+        "per": 2,
+        "cap": 14
+      },
+      "reason": "黄の金融家が黒の工房を支援する交差参照。"
+    },
+    {
+      "id": "C196",
+      "group": "W",
+      "name": "学術院のメイド長 エレナ",
+      "attribute": "献身",
+      "before": {
+        "cost": {
+          "KNOW": 4,
+          "MANA": 1,
+          "MAT": 2,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 1
+      },
+      "delta": {
+        "count_character": 0
+      },
+      "effect": {
+        "kind": "attribute_score",
+        "attribute": "献身",
+        "per": 2,
+        "cap": 14
+      },
+      "reason": "白の生活支援集団に独立した得点出口。"
+    },
+    {
+      "id": "C059",
+      "group": "L",
+      "name": "環都研究会の議長 琴葉",
+      "attribute": "英知",
+      "before": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 3,
+          "KNOW": 2,
+          "REN": 2
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 1
+      },
+      "delta": {
+        "cost": {
+          "KNOW": 4,
+          "MANA": 2,
+          "REN": 1
+        }
+      },
+      "effect": null,
+      "reason": "旧R3C費用差のみ。"
+    },
+    {
+      "id": "C143",
+      "group": "L",
+      "name": "都市事業の総監 レナータ",
+      "attribute": "社交",
+      "before": {
+        "cost": {
+          "REN": 3,
+          "MANA": 2,
+          "KNOW": 2,
+          "MAT": 2,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 1
+      },
+      "delta": {
+        "cost": {
+          "REN": 4,
+          "MAT": 2,
+          "KNOW": 1
+        }
+      },
+      "effect": null,
+      "reason": "旧R3C費用差のみ。"
+    },
+    {
+      "id": "C130",
+      "group": "L",
+      "name": "古層文化の継承者 ヴァリス",
+      "attribute": "神秘",
+      "before": {
+        "cost": {
+          "MANA": 2,
+          "MAT": 3,
+          "REN": 2,
+          "REL": 2,
+          "KNOW": 1
+        },
+        "production": {},
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 1
+      },
+      "delta": {
+        "cost": {
+          "REL": 6,
+          "KNOW": 1
+        }
+      },
+      "effect": null,
+      "reason": "旧R3C費用差のみ。"
+    },
+    {
+      "id": "C192",
+      "group": "L",
+      "name": "工房支援の財務総監 クラリス",
+      "attribute": "社交",
+      "before": {
+        "cost": {
+          "MANA": 2,
+          "REN": 2,
+          "MAT": 5,
+          "KNOW": 1
+        },
+        "production": {},
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 1
+      },
+      "delta": {
+        "cost": {
+          "MAT": 4,
+          "REN": 3
+        }
+      },
+      "effect": null,
+      "reason": "旧R3C費用差のみ。"
+    },
+    {
+      "id": "C142",
+      "group": "S",
+      "name": "環都大放送の制作総監 ノエリア",
+      "attribute": "社交",
+      "before": {
+        "cost": {
+          "MAT": 5,
+          "MANA": 3,
+          "REN": 1
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed_vp": 11,
+        "count_character": 0
+      },
+      "delta": {
+        "fixed_vp": 0
+      },
+      "effect": {
+        "kind": "complete_attribute_set_score",
+        "attributes": [
+          "献身",
+          "技巧",
+          "英知",
+          "社交",
+          "神秘"
+        ],
+        "per": 10,
+        "cap": 30
+      },
+      "reason": "五色一組を得点化。固定11を置換。旧R3E比較。"
+    },
+    {
+      "id": "C196",
+      "group": "T",
+      "name": "学術院のメイド長 エレナ",
+      "attribute": "献身",
+      "before": {
+        "cost": {
+          "KNOW": 4,
+          "MANA": 1,
+          "MAT": 2,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 1
+      },
+      "delta": {
+        "count_character": 0
+      },
+      "effect": {
+        "kind": "total_character_score",
+        "per": 2,
+        "cap": 24
+      },
+      "reason": "白属性に限定しない大人数型。Wと排他。"
+    }
+  ],
+  "variants": {
+    "W50": {
+      "groups": []
+    },
+    "W5P": {
+      "groups": [
+        "P"
+      ]
+    },
+    "W5K": {
+      "groups": [
+        "K"
+      ]
+    },
+    "W5PK": {
+      "groups": [
+        "P",
+        "K"
+      ]
+    },
+    "W5D": {
+      "groups": [
+        "D"
+      ]
+    },
+    "W5M": {
+      "groups": [
+        "M"
+      ]
+    },
+    "W5L": {
+      "groups": [
+        "L"
+      ]
+    },
+    "W5ML": {
+      "groups": [
+        "M",
+        "L"
+      ]
+    },
+    "W5W": {
+      "groups": [
+        "W"
+      ]
+    },
+    "W5T": {
+      "groups": [
+        "T"
+      ]
+    },
+    "W5S": {
+      "groups": [
+        "S"
+      ]
+    },
+    "W5H": {
+      "groups": [
+        "M",
+        "W"
+      ],
+      "high": true
+    },
+    "W5ALL14": {
+      "groups": [
+        "P",
+        "K",
+        "D",
+        "M",
+        "L",
+        "W",
+        "S"
+      ]
+    },
+    "W5ALL21": {
+      "groups": [
+        "P",
+        "K",
+        "D",
+        "M",
+        "L",
+        "W",
+        "S"
+      ],
+      "high": true
+    },
+    "W5CROSSWHITE": {
+      "groups": [
+        "D",
+        "M"
+      ],
+      "crossWhite": true
+    }
+  },
+  "stats": {
+    "W50": {
+      "changed": 0,
+      "effects": 0,
+      "cost": [
+        313,
+        206,
+        209,
+        173,
+        113
+      ],
+      "fixed_output": [
+        65,
+        55,
+        59,
+        40,
+        43
+      ],
+      "fixed_vp": 558,
+      "total_count_cards": 7
+    },
+    "W5P": {
+      "changed": 2,
+      "effects": 0,
+      "cost": [
+        313,
+        206,
+        209,
+        173,
+        113
+      ],
+      "fixed_output": [
+        66,
+        56,
+        59,
+        40,
+        43
+      ],
+      "fixed_vp": 558,
+      "total_count_cards": 7
+    },
+    "W5K": {
+      "changed": 1,
+      "effects": 0,
+      "cost": [
+        314,
+        204,
+        210,
+        171,
+        113
+      ],
+      "fixed_output": [
+        65,
+        55,
+        59,
+        40,
+        43
+      ],
+      "fixed_vp": 558,
+      "total_count_cards": 7
+    },
+    "W5PK": {
+      "changed": 2,
+      "effects": 0,
+      "cost": [
+        314,
+        204,
+        210,
+        171,
+        113
+      ],
+      "fixed_output": [
+        66,
+        56,
+        59,
+        40,
+        43
+      ],
+      "fixed_vp": 558,
+      "total_count_cards": 7
+    },
+    "W5D": {
+      "changed": 2,
+      "effects": 2,
+      "cost": [
+        313,
+        206,
+        209,
+        173,
+        113
+      ],
+      "fixed_output": [
+        62,
+        55,
+        57,
+        40,
+        43
+      ],
+      "fixed_vp": 558,
+      "total_count_cards": 7
+    },
+    "W5M": {
+      "changed": 4,
+      "effects": 4,
+      "cost": [
+        313,
+        206,
+        209,
+        173,
+        113
+      ],
+      "fixed_output": [
+        65,
+        55,
+        59,
+        40,
+        43
+      ],
+      "fixed_vp": 558,
+      "total_count_cards": 3
+    },
+    "W5L": {
+      "changed": 4,
+      "effects": 0,
+      "cost": [
+        307,
+        199,
+        209,
+        172,
+        116
+      ],
+      "fixed_output": [
+        65,
+        55,
+        59,
+        40,
+        43
+      ],
+      "fixed_vp": 558,
+      "total_count_cards": 7
+    },
+    "W5ML": {
+      "changed": 4,
+      "effects": 4,
+      "cost": [
+        307,
+        199,
+        209,
+        172,
+        116
+      ],
+      "fixed_output": [
+        65,
+        55,
+        59,
+        40,
+        43
+      ],
+      "fixed_vp": 558,
+      "total_count_cards": 3
+    },
+    "W5W": {
+      "changed": 1,
+      "effects": 1,
+      "cost": [
+        313,
+        206,
+        209,
+        173,
+        113
+      ],
+      "fixed_output": [
+        65,
+        55,
+        59,
+        40,
+        43
+      ],
+      "fixed_vp": 558,
+      "total_count_cards": 6
+    },
+    "W5T": {
+      "changed": 1,
+      "effects": 1,
+      "cost": [
+        313,
+        206,
+        209,
+        173,
+        113
+      ],
+      "fixed_output": [
+        65,
+        55,
+        59,
+        40,
+        43
+      ],
+      "fixed_vp": 558,
+      "total_count_cards": 6
+    },
+    "W5S": {
+      "changed": 1,
+      "effects": 1,
+      "cost": [
+        313,
+        206,
+        209,
+        173,
+        113
+      ],
+      "fixed_output": [
+        65,
+        55,
+        59,
+        40,
+        43
+      ],
+      "fixed_vp": 547,
+      "total_count_cards": 7
+    },
+    "W5H": {
+      "changed": 5,
+      "effects": 5,
+      "cost": [
+        313,
+        206,
+        209,
+        173,
+        113
+      ],
+      "fixed_output": [
+        65,
+        55,
+        59,
+        40,
+        43
+      ],
+      "fixed_vp": 558,
+      "total_count_cards": 2
+    },
+    "W5ALL14": {
+      "changed": 10,
+      "effects": 8,
+      "cost": [
+        308,
+        197,
+        210,
+        170,
+        116
+      ],
+      "fixed_output": [
+        63,
+        56,
+        57,
+        40,
+        43
+      ],
+      "fixed_vp": 547,
+      "total_count_cards": 2
+    },
+    "W5ALL21": {
+      "changed": 10,
+      "effects": 8,
+      "cost": [
+        308,
+        197,
+        210,
+        170,
+        116
+      ],
+      "fixed_output": [
+        63,
+        56,
+        57,
+        40,
+        43
+      ],
+      "fixed_vp": 547,
+      "total_count_cards": 2
+    },
+    "W5CROSSWHITE": {
+      "changed": 6,
+      "effects": 6,
+      "cost": [
+        313,
+        206,
+        209,
+        173,
+        113
+      ],
+      "fixed_output": [
+        62,
+        55,
+        57,
+        40,
+        43
+      ],
+      "fixed_vp": 558,
+      "total_count_cards": 3
+    }
+  },
+  "exposure": {
+    "2": {
+      "drafted_globally": 56,
+      "specific_card": 0.28,
+      "at_least_one_of_four": 0.7344223656352831,
+      "at_least_one_of_five": 0.8103016897394879,
+      "conditional_attribute_availability": [
+        {
+          "attribute": "献身",
+          "other_cards_in_pool": 46,
+          "expected_other_cards": 12.71356783919598,
+          "at_least_6_other": 0.9978941877915785
+        },
+        {
+          "attribute": "技巧",
+          "other_cards_in_pool": 46,
+          "expected_other_cards": 12.71356783919598,
+          "at_least_6_other": 0.9978941877915785
+        },
+        {
+          "attribute": "英知",
+          "other_cards_in_pool": 39,
+          "expected_other_cards": 10.77889447236181,
+          "at_least_6_other": 0.9860104072188519
+        },
+        {
+          "attribute": "社交",
+          "other_cards_in_pool": 37,
+          "expected_other_cards": 10.226130653266331,
+          "at_least_6_other": 0.9771436000645415
+        },
+        {
+          "attribute": "神秘",
+          "other_cards_in_pool": 27,
+          "expected_other_cards": 7.4623115577889445,
+          "at_least_6_other": 0.8168201820947887
+        }
+      ]
+    },
+    "3": {
+      "drafted_globally": 84,
+      "specific_card": 0.42,
+      "at_least_one_of_four": 0.8893058586270842,
+      "at_least_one_of_five": 0.9367462049297623,
+      "conditional_attribute_availability": [
+        {
+          "attribute": "献身",
+          "other_cards_in_pool": 46,
+          "expected_other_cards": 19.185929648241206,
+          "at_least_6_other": 0.999999626657275
+        },
+        {
+          "attribute": "技巧",
+          "other_cards_in_pool": 46,
+          "expected_other_cards": 19.185929648241206,
+          "at_least_6_other": 0.999999626657275
+        },
+        {
+          "attribute": "英知",
+          "other_cards_in_pool": 39,
+          "expected_other_cards": 16.266331658291456,
+          "at_least_6_other": 0.9999800318404
+        },
+        {
+          "attribute": "社交",
+          "other_cards_in_pool": 37,
+          "expected_other_cards": 15.4321608040201,
+          "at_least_6_other": 0.9999426600161698
+        },
+        {
+          "attribute": "神秘",
+          "other_cards_in_pool": 27,
+          "expected_other_cards": 11.261306532663317,
+          "at_least_6_other": 0.9937464283634923
+        }
+      ]
+    },
+    "4": {
+      "drafted_globally": 112,
+      "specific_card": 0.56,
+      "at_least_one_of_four": 0.9639500378372403,
+      "at_least_one_of_five": 0.9845500162159602,
+      "conditional_attribute_availability": [
+        {
+          "attribute": "献身",
+          "other_cards_in_pool": 46,
+          "expected_other_cards": 25.65829145728643,
+          "at_least_6_other": 0.9999999999991885
+        },
+        {
+          "attribute": "技巧",
+          "other_cards_in_pool": 46,
+          "expected_other_cards": 25.65829145728643,
+          "at_least_6_other": 0.9999999999991885
+        },
+        {
+          "attribute": "英知",
+          "other_cards_in_pool": 39,
+          "expected_other_cards": 21.753768844221106,
+          "at_least_6_other": 0.9999999990845005
+        },
+        {
+          "attribute": "社交",
+          "other_cards_in_pool": 37,
+          "expected_other_cards": 20.63819095477387,
+          "at_least_6_other": 0.9999999940865845
+        },
+        {
+          "attribute": "神秘",
+          "other_cards_in_pool": 27,
+          "expected_other_cards": 15.06030150753769,
+          "at_least_6_other": 0.9999736970163575
+        }
+      ]
+    },
+    "5": {
+      "drafted_globally": 140,
+      "specific_card": 0.7,
+      "at_least_one_of_four": 0.9924613839849918,
+      "at_least_one_of_five": 0.9978461097099977,
+      "conditional_attribute_availability": [
+        {
+          "attribute": "献身",
+          "other_cards_in_pool": 46,
+          "expected_other_cards": 32.130653266331656,
+          "at_least_6_other": 0.9999999999999999
+        },
+        {
+          "attribute": "技巧",
+          "other_cards_in_pool": 46,
+          "expected_other_cards": 32.130653266331656,
+          "at_least_6_other": 0.9999999999999999
+        },
+        {
+          "attribute": "英知",
+          "other_cards_in_pool": 39,
+          "expected_other_cards": 27.241206030150753,
+          "at_least_6_other": 1
+        },
+        {
+          "attribute": "社交",
+          "other_cards_in_pool": 37,
+          "expected_other_cards": 25.844221105527637,
+          "at_least_6_other": 0.999999999999998
+        },
+        {
+          "attribute": "神秘",
+          "other_cards_in_pool": 27,
+          "expected_other_cards": 18.85929648241206,
+          "at_least_6_other": 0.9999999964306541
+        }
+      ]
+    }
+  },
+  "score_examples": {
+    "attribute": [
+      {
+        "joined": 1,
+        "standard": 2,
+        "high": 3
+      },
+      {
+        "joined": 3,
+        "standard": 6,
+        "high": 9
+      },
+      {
+        "joined": 5,
+        "standard": 10,
+        "high": 15
+      },
+      {
+        "joined": 7,
+        "standard": 14,
+        "high": 21
+      },
+      {
+        "joined": 9,
+        "standard": 14,
+        "high": 21
+      }
+    ],
+    "total": [
+      {
+        "joined": 5,
+        "score": 10
+      },
+      {
+        "joined": 7,
+        "score": 14
+      },
+      {
+        "joined": 10,
+        "score": 20
+      },
+      {
+        "joined": 12,
+        "score": 24
+      }
+    ],
+    "sets": [
+      {
+        "sets": 0,
+        "minimum_joined": 0,
+        "score": 0
+      },
+      {
+        "sets": 1,
+        "minimum_joined": 5,
+        "score": 10
+      },
+      {
+        "sets": 2,
+        "minimum_joined": 10,
+        "score": 20
+      },
+      {
+        "sets": 3,
+        "minimum_joined": 15,
+        "score": 30
+      }
+    ]
+  },
+  "semantics": {
+    "scope": "自分の加入済み通常カード、自身は対象色なら含む、初期勢力・未加入・短期協力済みを除外",
+    "production": "対象資源ステップ開始時のスナップショット。後続ステップ更新、同ステップ再計算なし。固定出力を置換。",
+    "score": "最終青ステップ終了後。旧固定点/総数倍率を指定通り置換。五色セットは最小属性人数。",
+    "exposure": "200枚から各人7×4枚を重複なしに引く場合の卓全体の山露出確率。獲得・加入・完成確率ではない。条件付き属性露出は対象カード自身が同属性である場合の理論上限の材料。C192など交差参照には直接適用しない。",
+    "runtime": "未対応効果を無視せず拒否。共有PT変更禁止、ID単位の差分。各条件独立。"
+  },
+  "limitations": "全15条件は企画比較のみ。代表20保持。C060/C148の旧総数倍率保持。W5ALL14/21は組合せ条件であり推奨正式仕様ではない。単一カードへの依存、同色収集難度、資源循環、効果の過剰強化を対戦で評価。既存R3と重複する効果を独自性の根拠としない。"
+}
