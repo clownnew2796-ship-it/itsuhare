@@ -1,0 +1,191 @@
+{
+  "status": "draft_B1_opening_cost_and_draft_comparison",
+  "base_commit": "cdf0792499ef920fdfa8be3b83d2f3ab216e5538",
+  "engine_reference": "96eb94a5a9a002b58323dbf7dd1e8216e0b2ab95",
+  "source_blobs": {
+    "w4abc": "1f2acbbab3d1e56a6065f74cf00f57c706bd6c64",
+    "r4": "0d236cc354a083db826c3a3ed8e11506e16bfff1",
+    "r2": "39870be6fa2618923169b3604a5c4fa3e1a239e7",
+    "c2": "acf6208a22a5aff9d471ceff5759c1bcef4cc123",
+    "w5": "d95cc200da39a2a2a31fea9ec21bb7cdd1cae3fb",
+    "w6": "f235faa13bfdcb9a32c36688f8b4ac28626c9374"
+  },
+  "base": "W4ABC fixed performance including W2S3 B/C/D; W5 W6 not applied",
+  "patches": [
+    {
+      "id": "C093",
+      "name": "衣装室のメイド ローネ",
+      "attribute": "献身",
+      "before": {
+        "MAT": 2
+      },
+      "after": {
+        "MAT": 1,
+        "REN": 1
+      },
+      "reason": "衣装管理に備品と運営費"
+    },
+    {
+      "id": "C168",
+      "name": "夜勤のメイド ノクタ",
+      "attribute": "献身",
+      "before": {
+        "MAT": 2
+      },
+      "after": {
+        "MAT": 1,
+        "REN": 1
+      },
+      "reason": "夜勤の備品と勤務運営費"
+    },
+    {
+      "id": "C089",
+      "name": "夜会のバニーガール リリカ",
+      "attribute": "社交",
+      "before": {
+        "KNOW": 1,
+        "MAT": 1
+      },
+      "after": {
+        "MAT": 1,
+        "REN": 1
+      },
+      "reason": "会場準備と催事予算"
+    },
+    {
+      "id": "C156",
+      "name": "街角の花屋 メリア",
+      "attribute": "社交",
+      "before": {
+        "KNOW": 1,
+        "MAT": 1
+      },
+      "after": {
+        "MAT": 1,
+        "REN": 1
+      },
+      "reason": "花材と店舗運営費"
+    },
+    {
+      "id": "C073",
+      "name": "奉納晶の巫女 伊織",
+      "attribute": "神秘",
+      "before": {
+        "MAT": 1,
+        "KNOW": 1
+      },
+      "after": {
+        "MAT": 1,
+        "REL": 1
+      },
+      "reason": "祭祀用品と奉納晶"
+    },
+    {
+      "id": "C077",
+      "name": "晶花栽培の魔女 エミリア",
+      "attribute": "神秘",
+      "before": {
+        "MAT": 1,
+        "KNOW": 1
+      },
+      "after": {
+        "MANA": 1,
+        "REL": 1
+      },
+      "reason": "晶花栽培の動力と触媒"
+    },
+    {
+      "id": "C006",
+      "name": "動力馬車の騎士 アストラ",
+      "attribute": "献身",
+      "before": {
+        "MAT": 1,
+        "MANA": 1
+      },
+      "after": {
+        "MANA": 2
+      },
+      "reason": "魔導馬車の動力設備"
+    },
+    {
+      "id": "C082",
+      "name": "飛行具の整備士 リディア",
+      "attribute": "技巧",
+      "before": {
+        "MAT": 1,
+        "MANA": 1
+      },
+      "after": {
+        "MANA": 2
+      },
+      "reason": "飛行具の動力整備"
+    }
+  ],
+  "variants": {
+    "B10": "W4ABC unchanged",
+    "B1C": "8 ID-specific cost substitutions only"
+  },
+  "draft_modes": {
+    "D7": "each receives 7 and drafts 7",
+    "D10": "each receives 10, drafts 7 by normal pass, discards remaining 3 without recycle"
+  },
+  "notes": "2人戦のみ。費用総量・生産・短期協力・得点・属性・名前・ID保持。保護対象30枚を変更しない。選択した8枚の費用色変更により遅い資源への依存と初期生産適性が変化する。正式採用ではない。",
+  "static_checks": {
+    "direct": {
+      "C2": {
+        "B": 54,
+        "L01": 7,
+        "L02": 15,
+        "L03": 55,
+        "L04": 7,
+        "L05": 30,
+        "L06": 23,
+        "L07": 0,
+        "L08": 7,
+        "L09": 16,
+        "L10": 54
+      },
+      "R2": {
+        "B": 72,
+        "L01": 26,
+        "L02": 27,
+        "L03": 50,
+        "L04": 8,
+        "L05": 53,
+        "L06": 29,
+        "L07": 18,
+        "L08": 8,
+        "L09": 27,
+        "L10": 72
+      },
+      "B10": {
+        "B": 72,
+        "L01": 26,
+        "L02": 27,
+        "L03": 50,
+        "L04": 8,
+        "L05": 53,
+        "L06": 29,
+        "L07": 18,
+        "L08": 8,
+        "L09": 27,
+        "L10": 72
+      },
+      "B1C": {
+        "B": 64,
+        "L01": 22,
+        "L02": 25,
+        "L03": 46,
+        "L04": 8,
+        "L05": 47,
+        "L06": 29,
+        "L07": 20,
+        "L08": 12,
+        "L09": 28,
+        "L10": 64
+      }
+    },
+    "protected_unchanged": 45,
+    "total_cost_unchanged": true
+  }
+}
