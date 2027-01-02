@@ -1,0 +1,5723 @@
+{
+  "status": "draft_W4B_occupation_balance_comparison",
+  "base_commit": "0ba0b5a4caa4cfc8c36582cfa7660e732db03b17",
+  "source_blobs": {
+    "W4": "6692d3fb467567b476fa63d500721e8903ff96af",
+    "W2S1": "3ec2ec9f7248979cd2b49006d13c0a0babd0fda6",
+    "W2S3": "d79d957200647fe07a5f2e34b8bf94b6708a555b",
+    "R3": "d6bbf1a82392b996e2202021b736a2c48f822c96",
+    "romance": "88c13067503767fbe3b1ecc5461df76cc6780fd3"
+  },
+  "variants": {
+    "W4": [],
+    "W4A": [
+      "A"
+    ],
+    "W4B": [
+      "B"
+    ],
+    "W4C": [
+      "C"
+    ],
+    "W4ABC": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "patches": [
+    {
+      "id": "C029",
+      "group": "A",
+      "before": {
+        "card_name": "空輸資材の補給主任 ルディア",
+        "occupation": "空輸補給主任",
+        "attribute": "技巧"
+      },
+      "after": {
+        "card_name": "空路食堂の料理長 ルディア",
+        "occupation": "料理人",
+        "attribute": "献身",
+        "color": "白"
+      },
+      "reason": "空輸拠点の食材・備品の共同調達、白3。"
+    },
+    {
+      "id": "C031",
+      "group": "A",
+      "before": {
+        "card_name": "使い魔輸送隊の補給長 フェルネ",
+        "occupation": "使い魔輸送隊補給長",
+        "attribute": "技巧"
+      },
+      "after": {
+        "card_name": "旅団の家政婦 フェルネ",
+        "occupation": "家政婦",
+        "attribute": "献身",
+        "color": "白"
+      },
+      "reason": "旅団の補給・生活用品の調達、白3。"
+    },
+    {
+      "id": "C096",
+      "group": "A",
+      "before": {
+        "card_name": "建材修繕の建築士 マリベル",
+        "occupation": "建築士",
+        "attribute": "技巧"
+      },
+      "after": {
+        "card_name": "共同館の営繕係 マリベル",
+        "occupation": "施設管理者",
+        "attribute": "献身",
+        "color": "白"
+      },
+      "reason": "建物・家具の補修と部材の調達、白1。"
+    },
+    {
+      "id": "C160",
+      "group": "A",
+      "before": {
+        "card_name": "工房の陶器職人 紬乃",
+        "occupation": "陶芸家",
+        "attribute": "技巧"
+      },
+      "after": {
+        "card_name": "食器庫の家政婦 紬乃",
+        "occupation": "家政婦",
+        "attribute": "献身",
+        "color": "白"
+      },
+      "reason": "食器や生活備品の調達、白1。"
+    },
+    {
+      "id": "C164",
+      "group": "A",
+      "before": {
+        "card_name": "飛行具の縫製職人 沙耶",
+        "occupation": "縫製職人",
+        "attribute": "技巧"
+      },
+      "after": {
+        "card_name": "衣装係のメイド 沙耶",
+        "occupation": "メイド",
+        "attribute": "献身",
+        "color": "白"
+      },
+      "reason": "共同館の衣装用品の管理、白1。メイド7人目の候補。"
+    },
+    {
+      "id": "C173",
+      "group": "A",
+      "before": {
+        "card_name": "共同建材工場の主任 結乃",
+        "occupation": "建材工場主任",
+        "attribute": "技巧"
+      },
+      "after": {
+        "card_name": "共同館連合の家政長 結乃",
+        "occupation": "家政婦",
+        "attribute": "献身",
+        "color": "白"
+      },
+      "reason": "複数共同館の共同調達、白3。"
+    },
+    {
+      "id": "C051",
+      "group": "A",
+      "before": {
+        "card_name": "百灯祭の幻術師 ユーネ",
+        "occupation": "幻術師",
+        "attribute": "技巧"
+      },
+      "after": {
+        "card_name": "幻灯研究の教授 ユーネ",
+        "occupation": "教授",
+        "attribute": "英知",
+        "color": "緑"
+      },
+      "reason": "大規模な幻灯技術の研究成果、11点。"
+    },
+    {
+      "id": "C179",
+      "group": "A",
+      "before": {
+        "card_name": "遺構調査の橋梁技師 由良",
+        "occupation": "遺構調査技師",
+        "attribute": "技巧"
+      },
+      "after": {
+        "card_name": "遺跡の調査研究員 由良",
+        "occupation": "遺跡研究員",
+        "attribute": "英知",
+        "color": "緑"
+      },
+      "reason": "遺構資料と研究用晶材の調達、緑1青1。"
+    },
+    {
+      "id": "C041",
+      "group": "A",
+      "before": {
+        "card_name": "都市時報網の運営主任 千歳",
+        "occupation": "時報網運営主任",
+        "attribute": "技巧"
+      },
+      "after": {
+        "card_name": "時報放送の人気司会者 千歳",
+        "occupation": "司会者",
+        "attribute": "社交",
+        "color": "黄"
+      },
+      "reason": "放送契約収益、黄3と4点。"
+    },
+    {
+      "id": "C106",
+      "group": "A",
+      "before": {
+        "card_name": "環都航路の運航主任 碧乃",
+        "occupation": "航路運航主任",
+        "attribute": "技巧"
+      },
+      "after": {
+        "card_name": "空路観光の旅行代理人 碧乃",
+        "occupation": "旅行代理人",
+        "attribute": "社交",
+        "color": "黄"
+      },
+      "reason": "旅行契約の事業収入、黄3。"
+    },
+    {
+      "id": "C100",
+      "group": "A",
+      "before": {
+        "card_name": "巡礼宿の案内人 ソレイユ",
+        "occupation": "巡礼案内人",
+        "attribute": "神秘"
+      },
+      "after": {
+        "card_name": "巡礼宿の女将 ソレイユ",
+        "occupation": "旅館経営者",
+        "attribute": "献身",
+        "color": "白"
+      },
+      "reason": "案内資料と晶材調達、緑1青1。青供給は宿の専門事業として補足が必要。"
+    },
+    {
+      "id": "C055",
+      "group": "A",
+      "before": {
+        "card_name": "遺物市の鑑定商 エルマ",
+        "occupation": "遺物鑑定商",
+        "attribute": "神秘"
+      },
+      "after": {
+        "card_name": "古代美術の鑑定士 エルマ",
+        "occupation": "古美術鑑定士",
+        "attribute": "英知",
+        "color": "緑"
+      },
+      "reason": "古美術鑑定成果、8点。青のみの費用は保存・鑑定用素材として要検証。"
+    },
+    {
+      "id": "C147",
+      "group": "A",
+      "before": {
+        "card_name": "環都遺産博の事業総監 瑛美",
+        "occupation": "遺産博事業総監",
+        "attribute": "神秘"
+      },
+      "after": {
+        "card_name": "万国博覧会の主宰者 瑛美",
+        "occupation": "博覧会主宰者",
+        "attribute": "社交",
+        "color": "黄"
+      },
+      "reason": "都市の文化交流・催事成果、12点。"
+    },
+    {
+      "id": "C019",
+      "group": "B",
+      "before": {
+        "card_name": "交番の相談員 杏奈",
+        "occupation": "女性警察官",
+        "attribute": "献身"
+      },
+      "after": {
+        "card_name": "街角の受付嬢 杏奈",
+        "occupation": "受付係",
+        "attribute": "献身",
+        "color": "白"
+      },
+      "reason": "案内業務と受付事業収益、黄1。短期協力緑は案内情報共有と再定義。"
+    },
+    {
+      "id": "C103",
+      "group": "B",
+      "before": {
+        "card_name": "防犯技術の警察官 悠里",
+        "occupation": "女性警察官",
+        "attribute": "献身"
+      },
+      "after": {
+        "card_name": "地域福祉の相談員 悠里",
+        "occupation": "福祉相談員",
+        "attribute": "献身",
+        "color": "白"
+      },
+      "reason": "地域福祉の支援事業成果、6点。黒の短期協力は要再監査。"
+    },
+    {
+      "id": "C157",
+      "group": "B",
+      "before": {
+        "card_name": "魔導ポンプの消防士 燈子",
+        "occupation": "消防士",
+        "attribute": "献身"
+      },
+      "after": {
+        "card_name": "魔導厨房の料理人 燈子",
+        "occupation": "料理人",
+        "attribute": "献身",
+        "color": "白"
+      },
+      "reason": "厨房の魔導設備供給、黒1。料理人が直接生むのではないため要検証。"
+    },
+    {
+      "id": "C184",
+      "group": "B",
+      "before": {
+        "card_name": "火災調査の消防士 イリナ",
+        "occupation": "消防士",
+        "attribute": "献身"
+      },
+      "after": {
+        "card_name": "地域防災の救命士 イリナ",
+        "occupation": "救急救命士",
+        "attribute": "献身",
+        "color": "白"
+      },
+      "reason": "救命手順・予防技術の共有、緑2と3点。"
+    },
+    {
+      "id": "C134",
+      "group": "C",
+      "before": {
+        "card_name": "幻樹保全区の総監 シェリカ",
+        "occupation": "幻樹保全総監",
+        "attribute": "神秘"
+      },
+      "after": {
+        "card_name": "幻樹の精霊女王 シェリカ",
+        "occupation": "精霊女王",
+        "attribute": "神秘",
+        "color": "青"
+      },
+      "reason": "幻樹保全に関わる精霊の統治者、12点。種族・設定との整合要確認。"
+    },
+    {
+      "id": "C140",
+      "group": "C",
+      "before": {
+        "card_name": "古層回廊の冒険者 遥香",
+        "occupation": "冒険者",
+        "attribute": "神秘"
+      },
+      "after": {
+        "card_name": "星門を開く冒険者 遥香",
+        "occupation": "冒険者",
+        "attribute": "神秘",
+        "color": "青"
+      },
+      "reason": "古層回廊の開通という大事業、12点。"
+    },
+    {
+      "id": "C141",
+      "group": "C",
+      "before": {
+        "card_name": "千年結界の修復総監 紫苑",
+        "occupation": "古層結界修復総監",
+        "attribute": "神秘"
+      },
+      "after": {
+        "card_name": "千年結界の守護巫女 紫苑",
+        "occupation": "巫女",
+        "attribute": "神秘",
+        "color": "青"
+      },
+      "reason": "古代結界の復元、12点。"
+    },
+    {
+      "id": "C193",
+      "group": "C",
+      "before": {
+        "card_name": "星晶博覧会の総監 ミレイア",
+        "occupation": "遺産展示総監",
+        "attribute": "神秘"
+      },
+      "after": {
+        "card_name": "星晶宮殿の女王 ミレイア",
+        "occupation": "女王",
+        "attribute": "神秘",
+        "color": "青"
+      },
+      "reason": "星晶を用いた伝承宮殿の復元・公開、14点。女王という身分の設定は要確認。"
+    },
+    {
+      "id": "C198",
+      "group": "C",
+      "before": {
+        "card_name": "古代遺産の鑑定総監 珠紀",
+        "occupation": "古代遺産鑑定士",
+        "attribute": "神秘"
+      },
+      "after": {
+        "card_name": "古代星都の継承姫 珠紀",
+        "occupation": "継承姫",
+        "attribute": "神秘",
+        "color": "青"
+      },
+      "reason": "古代文明の遺産の継承・保全、14点。"
+    },
+    {
+      "id": "C191",
+      "group": "C",
+      "before": {
+        "card_name": "環都の照明魔術師 レオナ",
+        "occupation": "魔術師",
+        "attribute": "技巧"
+      },
+      "after": {
+        "card_name": "大魔導灯の設計士 レオナ",
+        "occupation": "魔導設備設計士",
+        "attribute": "技巧",
+        "color": "黒"
+      },
+      "reason": "都市照明網の設計・完成、12点。魔術師と魔女の分類混同を抑える。"
+    },
+    {
+      "id": "C181",
+      "group": "C",
+      "before": {
+        "card_name": "幻影記録の演出家 美夜",
+        "occupation": "幻術演出家",
+        "attribute": "英知"
+      },
+      "after": {
+        "card_name": "幻影記録の研究者 美夜",
+        "occupation": "幻影研究員",
+        "attribute": "英知",
+        "color": "緑"
+      },
+      "reason": "記録技術の研究、緑1青1。"
+    }
+  ],
+  "rows": [
+    {
+      "id": "C001",
+      "card_name": "遺物庫の巫女 澄香",
+      "occupation": "巫女",
+      "old_attribute": "英知",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT043",
+      "occupation_family": "巫女",
+      "given_name": "澄香",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C002",
+      "card_name": "晶薬の魔女 リネット",
+      "occupation": "魔女",
+      "old_attribute": "英知",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT042",
+      "occupation_family": "魔女",
+      "given_name": "リネット",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 1
+        },
+        "production": {
+          "REL": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C003",
+      "card_name": "思い出の時計職人 ミレナ",
+      "occupation": "時計修理職人",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": true,
+      "r2_template": "PT001",
+      "occupation_family": "時計職人",
+      "given_name": "ミレナ",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C004",
+      "card_name": "灯りの魔導職人 フィーネ",
+      "occupation": "魔導灯修理職人",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": true,
+      "r2_template": "PT002",
+      "occupation_family": "魔導灯修理職人",
+      "given_name": "フィーネ",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C005",
+      "card_name": "備品係のメイド こよみ",
+      "occupation": "メイド",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT045",
+      "occupation_family": "メイド",
+      "given_name": "こよみ",
+      "performance": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C006",
+      "card_name": "動力馬車の騎士 アストラ",
+      "occupation": "女騎士",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT003",
+      "occupation_family": "女騎士",
+      "given_name": "アストラ",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C007",
+      "card_name": "異種族の仕立師 紬希",
+      "occupation": "織物・服飾職人",
+      "old_attribute": "英知",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": true,
+      "r2_template": "PT004",
+      "occupation_family": "服飾職人",
+      "given_name": "紬希",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 1,
+          "MANA": 1
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C008",
+      "card_name": "灯術の魔女 メルヴィ",
+      "occupation": "魔女",
+      "old_attribute": "英知",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT005",
+      "occupation_family": "魔女",
+      "given_name": "メルヴィ",
+      "performance": {
+        "cost": {
+          "MANA": 1,
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C009",
+      "card_name": "発掘現場の修復士 セイラ",
+      "occupation": "遺構修復士",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT007",
+      "occupation_family": "遺構修復士",
+      "given_name": "セイラ",
+      "performance": {
+        "cost": {
+          "MANA": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C010",
+      "card_name": "巡回警らの警察官 夏帆",
+      "occupation": "女性警察官",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT040",
+      "occupation_family": "女性警察官",
+      "given_name": "夏帆",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C011",
+      "card_name": "風車の魔導技師 風音",
+      "occupation": "風力魔導技師",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT037",
+      "occupation_family": "風力魔導技師",
+      "given_name": "風音",
+      "performance": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C012",
+      "card_name": "工房写真の記録士 璃子",
+      "occupation": "写真家",
+      "old_attribute": "技巧",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT001",
+      "occupation_family": "写真家",
+      "given_name": "璃子",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C013",
+      "card_name": "魔導診療の女医 ラミア",
+      "occupation": "医師",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT039",
+      "occupation_family": "医師",
+      "given_name": "ラミア",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 1,
+          "MAT": 1
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C014",
+      "card_name": "古層の測量士 澪那",
+      "occupation": "考古遺跡測量士",
+      "old_attribute": "勇気",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": true,
+      "r2_template": "PT006",
+      "occupation_family": "考古遺跡測量士",
+      "given_name": "澪那",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C015",
+      "card_name": "夜の融資相談員 ベルナ",
+      "occupation": "地域金融相談員",
+      "old_attribute": "献身",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": true,
+      "r2_template": "PT007",
+      "occupation_family": "地域金融相談員",
+      "given_name": "ベルナ",
+      "performance": {
+        "cost": {
+          "MANA": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C016",
+      "card_name": "交易商会の秘書 オルネ",
+      "occupation": "秘書",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT040",
+      "occupation_family": "秘書",
+      "given_name": "オルネ",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C017",
+      "card_name": "数理教室の先生 史織",
+      "occupation": "教師",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT039",
+      "occupation_family": "教師",
+      "given_name": "史織",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 1,
+          "MAT": 1
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C018",
+      "card_name": "魔導救急のナース ミーナ",
+      "occupation": "看護師",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT008",
+      "occupation_family": "看護師",
+      "given_name": "ミーナ",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 1,
+          "MANA": 2
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C019",
+      "card_name": "街角の受付嬢 杏奈",
+      "occupation": "受付係",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT040",
+      "occupation_family": "受付係",
+      "given_name": "杏奈",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C020",
+      "card_name": "魔導時計の修理士 メリッサ",
+      "occupation": "時計職人",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT003",
+      "occupation_family": "時計職人",
+      "given_name": "メリッサ",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C021",
+      "card_name": "朝風のラジオ娘 陽菜乃",
+      "occupation": "地域ラジオ司会者",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": true,
+      "r2_template": "PT009",
+      "occupation_family": "司会者",
+      "given_name": "陽菜乃",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 1,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C022",
+      "card_name": "巡礼診療の聖女 聖良",
+      "occupation": "聖女",
+      "old_attribute": "勇気",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT083",
+      "occupation_family": "聖女",
+      "given_name": "聖良",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 2
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 2,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C023",
+      "card_name": "診療所のナース 紗良",
+      "occupation": "看護師",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT035",
+      "occupation_family": "看護師",
+      "given_name": "紗良",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 1,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C024",
+      "card_name": "演劇教室の先生 芹奈",
+      "occupation": "教師",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT010",
+      "occupation_family": "教師",
+      "given_name": "芹奈",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 1,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C025",
+      "card_name": "循環資材工場の主任 ブリナ",
+      "occupation": "資材工場長",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT011",
+      "occupation_family": "資材工場長",
+      "given_name": "ブリナ",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 1,
+          "REN": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C026",
+      "card_name": "晶器量産の工房長 陶子",
+      "occupation": "陶磁魔導具工房長",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT055",
+      "occupation_family": "陶磁魔導具工房長",
+      "given_name": "陶子",
+      "performance": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 1,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2,
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C027",
+      "card_name": "共同館の備品管理長 瑠羽",
+      "occupation": "施設管理者",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT012",
+      "occupation_family": "施設管理者",
+      "given_name": "瑠羽",
+      "performance": {
+        "cost": {
+          "REN": 2,
+          "MANA": 1,
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C028",
+      "card_name": "星晶祭壇の巫女 ルチアナ",
+      "occupation": "巫女",
+      "old_attribute": "英知",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT014",
+      "occupation_family": "巫女",
+      "given_name": "ルチアナ",
+      "performance": {
+        "cost": {
+          "REL": 1,
+          "MAT": 3,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 2
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C029",
+      "card_name": "空路食堂の料理長 ルディア",
+      "occupation": "料理人",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT012",
+      "occupation_family": "料理人",
+      "given_name": "ルディア",
+      "performance": {
+        "cost": {
+          "REN": 2,
+          "MANA": 1,
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C030",
+      "card_name": "大魔導炉の開発主任 ラウネ",
+      "occupation": "魔導炉開発者",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT013",
+      "occupation_family": "魔導炉開発者",
+      "given_name": "ラウネ",
+      "performance": {
+        "cost": {
+          "REN": 2,
+          "MAT": 2,
+          "MANA": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MANA": 3
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C031",
+      "card_name": "旅団の家政婦 フェルネ",
+      "occupation": "家政婦",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT012",
+      "occupation_family": "家政婦",
+      "given_name": "フェルネ",
+      "performance": {
+        "cost": {
+          "REN": 2,
+          "MANA": 1,
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C032",
+      "card_name": "晶炉の研究技師 ネリア",
+      "occupation": "結晶研究者",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT055",
+      "occupation_family": "結晶研究者",
+      "given_name": "ネリア",
+      "performance": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 1,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2,
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C033",
+      "card_name": "夜晶の鑑定士 セラフィナ",
+      "occupation": "魔導結晶鑑定士",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": true,
+      "r2_template": "PT014",
+      "occupation_family": "魔導結晶鑑定士",
+      "given_name": "セラフィナ",
+      "performance": {
+        "cost": {
+          "REL": 1,
+          "MAT": 3,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 2
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C034",
+      "card_name": "晶灯製造所の工房長 灯里",
+      "occupation": "魔導灯製造工房長",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT055",
+      "occupation_family": "魔導灯製造工房長",
+      "given_name": "灯里",
+      "performance": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 1,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2,
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C035",
+      "card_name": "港湾管制官 ノアリス",
+      "occupation": "港湾物流管制官",
+      "old_attribute": "魅力",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": true,
+      "r2_template": "PT015",
+      "occupation_family": "港湾物流管制官",
+      "given_name": "ノアリス",
+      "performance": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 1,
+          "REN": 1,
+          "MANA": 1
+        },
+        "production": {
+          "REN": 2
+        },
+        "recycle": "REN",
+        "fixed_vp": 2,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C036",
+      "card_name": "始発の機関技師 エルネ",
+      "occupation": "魔導交通機関技師",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": true,
+      "r2_template": "PT016",
+      "occupation_family": "魔導交通機関技師",
+      "given_name": "エルネ",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "MAT",
+        "fixed_vp": 2,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C037",
+      "card_name": "潮路の会計士 ナミエ",
+      "occupation": "港湾会計士",
+      "old_attribute": "英知",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": true,
+      "r2_template": "PT017",
+      "occupation_family": "港湾会計士",
+      "given_name": "ナミエ",
+      "performance": {
+        "cost": {
+          "MANA": 2,
+          "REL": 3,
+          "KNOW": 2
+        },
+        "production": {
+          "KNOW": 3
+        },
+        "recycle": "MANA",
+        "fixed_vp": 4,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C038",
+      "card_name": "魔導護衛隊の騎士 エリネ",
+      "occupation": "女騎士",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT057",
+      "occupation_family": "女騎士",
+      "given_name": "エリネ",
+      "performance": {
+        "cost": {
+          "MAT": 3,
+          "MANA": 3
+        },
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 3,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C039",
+      "card_name": "航路研究所の主任技師 マリス",
+      "occupation": "航路研究技師",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT047",
+      "occupation_family": "航路研究技師",
+      "given_name": "マリス",
+      "performance": {
+        "cost": {
+          "REN": 2,
+          "MAT": 4,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 3
+        },
+        "recycle": "REL",
+        "fixed_vp": 4,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C040",
+      "card_name": "環状物流網の整備総監 紗綾",
+      "occupation": "物流網整備総監",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT018",
+      "occupation_family": "物流網整備総監",
+      "given_name": "紗綾",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 1,
+          "REN": 2,
+          "KNOW": 2
+        },
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "REN",
+        "fixed_vp": 4,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C041",
+      "card_name": "時報放送の人気司会者 千歳",
+      "occupation": "司会者",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT087",
+      "occupation_family": "司会者",
+      "given_name": "千歳",
+      "performance": {
+        "cost": {
+          "KNOW": 4,
+          "MANA": 1,
+          "REN": 2
+        },
+        "production": {
+          "REN": 3
+        },
+        "recycle": "MANA",
+        "fixed_vp": 4,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C042",
+      "card_name": "魔導医工学の女医 佳乃",
+      "occupation": "医師",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT019",
+      "occupation_family": "医師",
+      "given_name": "佳乃",
+      "performance": {
+        "cost": {
+          "MANA": 3,
+          "REN": 1,
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MAT",
+        "fixed_vp": 3,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C043",
+      "card_name": "夜市の照明演出家 莉央",
+      "occupation": "照明演出家",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT020",
+      "occupation_family": "照明演出家",
+      "given_name": "莉央",
+      "performance": {
+        "cost": {
+          "MANA": 2,
+          "REN": 2,
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed_vp": 5,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C044",
+      "card_name": "古文書の解読士 アリゼ",
+      "occupation": "古文書解読士",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT021",
+      "occupation_family": "古文書解読士",
+      "given_name": "アリゼ",
+      "performance": {
+        "cost": {
+          "MANA": 2,
+          "KNOW": 1,
+          "REN": 1,
+          "MAT": 1
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 4,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C045",
+      "card_name": "翼の園の先生 アメリア",
+      "occupation": "保育士",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": true,
+      "r2_template": "PT022",
+      "occupation_family": "保育士",
+      "given_name": "アメリア",
+      "performance": {
+        "cost": {
+          "MANA": 1,
+          "REN": 1,
+          "MAT": 3,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 5,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C046",
+      "card_name": "街史写真の編纂者 望実",
+      "occupation": "写真家",
+      "old_attribute": "英知",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT023",
+      "occupation_family": "写真家",
+      "given_name": "望実",
+      "performance": {
+        "cost": {
+          "REN": 1,
+          "MAT": 3,
+          "KNOW": 1,
+          "MANA": 1
+        },
+        "production": {},
+        "recycle": "KNOW",
+        "fixed_vp": 5,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C047",
+      "card_name": "異文化商談の通訳士 アリシア",
+      "occupation": "通訳士",
+      "old_attribute": "魅力",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT024",
+      "occupation_family": "通訳士",
+      "given_name": "アリシア",
+      "performance": {
+        "cost": {
+          "REN": 2,
+          "MAT": 1,
+          "MANA": 3,
+          "KNOW": 2
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 6,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C048",
+      "card_name": "共同資料庫の管理人 マティナ",
+      "occupation": "資料庫管理者",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT064",
+      "occupation_family": "資料庫管理者",
+      "given_name": "マティナ",
+      "performance": {
+        "cost": {
+          "MAT": 3,
+          "KNOW": 1,
+          "MANA": 3,
+          "REN": 3
+        },
+        "production": {
+          "MAT": 2
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 8,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C049",
+      "card_name": "小さな遺物館の案内人 穂乃",
+      "occupation": "遺物展示員",
+      "old_attribute": "魅力",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT025",
+      "occupation_family": "遺物展示員",
+      "given_name": "穂乃",
+      "performance": {
+        "cost": {
+          "REL": 4
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 6,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C050",
+      "card_name": "環都大劇場の座長 ロゼッタ",
+      "occupation": "劇場座長",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT081",
+      "occupation_family": "劇場座長",
+      "given_name": "ロゼッタ",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 2,
+          "MANA": 4,
+          "REN": 1,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed_vp": 11,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C051",
+      "card_name": "幻灯研究の教授 ユーネ",
+      "occupation": "教授",
+      "old_attribute": "技巧",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT026",
+      "occupation_family": "教師",
+      "given_name": "ユーネ",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 4,
+          "REN": 3,
+          "MANA": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 11,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C052",
+      "card_name": "古層文庫の司書 ヴェリナ",
+      "occupation": "古文書司書",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT027",
+      "occupation_family": "古文書司書",
+      "given_name": "ヴェリナ",
+      "performance": {
+        "cost": {
+          "REL": 5
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed_vp": 8,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C053",
+      "card_name": "大航路開拓の女船長 セレナ",
+      "occupation": "船長",
+      "old_attribute": "勇気",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT028",
+      "occupation_family": "船長",
+      "given_name": "セレナ",
+      "performance": {
+        "cost": {
+          "REN": 3,
+          "MANA": 3,
+          "MAT": 2,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 11,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C054",
+      "card_name": "使い魔航路の召喚術師 瑠璃奈",
+      "occupation": "召喚術師",
+      "old_attribute": "勇気",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT028",
+      "occupation_family": "召喚術師",
+      "given_name": "瑠璃奈",
+      "performance": {
+        "cost": {
+          "REN": 3,
+          "MANA": 3,
+          "MAT": 2,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 11,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C055",
+      "card_name": "古代美術の鑑定士 エルマ",
+      "occupation": "古美術鑑定士",
+      "old_attribute": "魅力",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT029",
+      "occupation_family": "古美術鑑定士",
+      "given_name": "エルマ",
+      "performance": {
+        "cost": {
+          "REL": 5
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 8,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C056",
+      "card_name": "秘花庭園の主宰者 フローラ",
+      "occupation": "秘花庭園主宰者",
+      "old_attribute": "魅力",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT030",
+      "occupation_family": "秘花庭園主宰者",
+      "given_name": "フローラ",
+      "performance": {
+        "cost": {
+          "REL": 6
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed_vp": 10,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C057",
+      "card_name": "地域医療の総看護師長 フェリカ",
+      "occupation": "看護師",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT031",
+      "occupation_family": "看護師",
+      "given_name": "フェリカ",
+      "performance": {
+        "cost": {
+          "REN": 2,
+          "MAT": 2,
+          "MANA": 1,
+          "KNOW": 3
+        },
+        "production": {},
+        "recycle": "MANA",
+        "fixed_vp": 10,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C058",
+      "card_name": "対話の司会者 エヴァンジュ",
+      "occupation": "公共放送番組司会者",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": true,
+      "r2_template": "PT032",
+      "occupation_family": "司会者",
+      "given_name": "エヴァンジュ",
+      "performance": {
+        "cost": {
+          "REL": 2,
+          "MANA": 4,
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 10,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C059",
+      "card_name": "環都研究会の議長 琴葉",
+      "occupation": "研究統括者",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT033",
+      "occupation_family": "研究統括者",
+      "given_name": "琴葉",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 3,
+          "KNOW": 2,
+          "REN": 2
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 1
+      }
+    },
+    {
+      "id": "C060",
+      "card_name": "工房連盟の代表 マルヴァ",
+      "occupation": "工芸職人組合代表",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": true,
+      "r2_template": "PT034",
+      "occupation_family": "工芸職人組合代表",
+      "given_name": "マルヴァ",
+      "performance": {
+        "cost": {
+          "KNOW": 4,
+          "MANA": 3,
+          "REN": 2,
+          "MAT": 1
+        },
+        "production": {},
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 1
+      }
+    },
+    {
+      "id": "C061",
+      "card_name": "機関実習の先生 ミリア",
+      "occupation": "教師",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT046",
+      "occupation_family": "教師",
+      "given_name": "ミリア",
+      "performance": {
+        "cost": {
+          "MANA": 1,
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C062",
+      "card_name": "鑑識課の警察官 怜奈",
+      "occupation": "女性警察官",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT010",
+      "occupation_family": "女性警察官",
+      "given_name": "怜奈",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 1,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C063",
+      "card_name": "備品管理の秘書 佳澄",
+      "occupation": "秘書",
+      "old_attribute": "献身",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT001",
+      "occupation_family": "秘書",
+      "given_name": "佳澄",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C064",
+      "card_name": "精霊語の通訳士 ルミナ",
+      "occupation": "精霊通訳士",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT009",
+      "occupation_family": "通訳士",
+      "given_name": "ルミナ",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 1,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C065",
+      "card_name": "夜晶撮影の観測士 イヴ",
+      "occupation": "魔導写真家",
+      "old_attribute": "英知",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT002",
+      "occupation_family": "写真家",
+      "given_name": "イヴ",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C066",
+      "card_name": "星待ちの観測員 リシア",
+      "occupation": "天文観測員",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": true,
+      "r2_template": "PT036",
+      "occupation_family": "天文観測員",
+      "given_name": "リシア",
+      "performance": {
+        "cost": {
+          "KNOW": 2
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C067",
+      "card_name": "街の診療所の女医 エルザ",
+      "occupation": "医師",
+      "old_attribute": "献身",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT039",
+      "occupation_family": "医師",
+      "given_name": "エルザ",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 1,
+          "MAT": 1
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C068",
+      "card_name": "魔導燃料の商人 サビーネ",
+      "occupation": "燃料商",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT003",
+      "occupation_family": "燃料商",
+      "given_name": "サビーネ",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C069",
+      "card_name": "星晶の宝石細工師 花梨",
+      "occupation": "宝石職人",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT002",
+      "occupation_family": "宝石職人",
+      "given_name": "花梨",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C070",
+      "card_name": "防災設備の消防士 セリス",
+      "occupation": "消防士",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT044",
+      "occupation_family": "消防士",
+      "given_name": "セリス",
+      "performance": {
+        "cost": {
+          "KNOW": 2
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C071",
+      "card_name": "空路実習の先生 紗月",
+      "occupation": "教師",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT010",
+      "occupation_family": "教師",
+      "given_name": "紗月",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 1,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C072",
+      "card_name": "港の動力機関士 莉緒奈",
+      "occupation": "船舶機関士",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT037",
+      "occupation_family": "船舶機関士",
+      "given_name": "莉緒奈",
+      "performance": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C073",
+      "card_name": "奉納晶の巫女 伊織",
+      "occupation": "巫女",
+      "old_attribute": "英知",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT002",
+      "occupation_family": "巫女",
+      "given_name": "伊織",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C074",
+      "card_name": "補給隊の騎士 明莉",
+      "occupation": "女騎士",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT041",
+      "occupation_family": "女騎士",
+      "given_name": "明莉",
+      "performance": {
+        "cost": {
+          "MANA": 2
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C075",
+      "card_name": "魔導屋敷のメイド 鈴乃",
+      "occupation": "メイド",
+      "old_attribute": "技巧",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT037",
+      "occupation_family": "メイド",
+      "given_name": "鈴乃",
+      "performance": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C076",
+      "card_name": "翼ある修理士 ユリエ",
+      "occupation": "魔導具修理士",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": true,
+      "r2_template": "PT038",
+      "occupation_family": "魔導具修理士",
+      "given_name": "ユリエ",
+      "performance": {
+        "cost": {
+          "MANA": 2,
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "MAT",
+        "fixed_vp": 2,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C077",
+      "card_name": "晶花栽培の魔女 エミリア",
+      "occupation": "魔女",
+      "old_attribute": "英知",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT002",
+      "occupation_family": "魔女",
+      "given_name": "エミリア",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C078",
+      "card_name": "研究広報の聞き手 エコラ",
+      "occupation": "科学広報員",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT039",
+      "occupation_family": "科学広報員",
+      "given_name": "エコラ",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 1,
+          "MAT": 1
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C079",
+      "card_name": "鉄道案内の乗務員 フレア",
+      "occupation": "鉄道乗務員",
+      "old_attribute": "魅力",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT040",
+      "occupation_family": "鉄道乗務員",
+      "given_name": "フレア",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C080",
+      "card_name": "月灯の魔女 カーミラ",
+      "occupation": "魔女",
+      "old_attribute": "英知",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT003",
+      "occupation_family": "魔女",
+      "given_name": "カーミラ",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C081",
+      "card_name": "魔導鉄道の整備士 茉帆",
+      "occupation": "鉄道整備士",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT037",
+      "occupation_family": "鉄道整備士",
+      "given_name": "茉帆",
+      "performance": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C082",
+      "card_name": "飛行具の整備士 リディア",
+      "occupation": "飛行具整備士",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT003",
+      "occupation_family": "飛行具整備士",
+      "given_name": "リディア",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C083",
+      "card_name": "療養院の聖女 アンジェラ",
+      "occupation": "聖女",
+      "old_attribute": "献身",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT039",
+      "occupation_family": "聖女",
+      "given_name": "アンジェラ",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 1,
+          "MAT": 1
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C084",
+      "card_name": "空港案内の講習員 ルシェ",
+      "occupation": "空路案内講習員",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT009",
+      "occupation_family": "教師",
+      "given_name": "ルシェ",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 1,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C085",
+      "card_name": "魔獣晶の採取士 ニーヴ",
+      "occupation": "使い魔訓練士",
+      "old_attribute": "勇気",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT002",
+      "occupation_family": "使い魔訓練士",
+      "given_name": "ニーヴ",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C086",
+      "card_name": "動力織機の職人 セイネ",
+      "occupation": "織物職人",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT003",
+      "occupation_family": "服飾職人",
+      "given_name": "セイネ",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C087",
+      "card_name": "研究室の秘書 シルヴィ",
+      "occupation": "秘書",
+      "old_attribute": "献身",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT010",
+      "occupation_family": "秘書",
+      "given_name": "シルヴィ",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 1,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C088",
+      "card_name": "魔導消防隊の機関員 梢",
+      "occupation": "消防士",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT037",
+      "occupation_family": "消防士",
+      "given_name": "梢",
+      "performance": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C089",
+      "card_name": "夜会のバニーガール リリカ",
+      "occupation": "バニーガール",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT040",
+      "occupation_family": "バニーガール",
+      "given_name": "リリカ",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C090",
+      "card_name": "時計技術の講師 時雨",
+      "occupation": "技術講師",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT039",
+      "occupation_family": "教師",
+      "given_name": "時雨",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 1,
+          "MAT": 1
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C091",
+      "card_name": "舞台装置の技師 エルナ",
+      "occupation": "舞台技師",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT037",
+      "occupation_family": "舞台技師",
+      "given_name": "エルナ",
+      "performance": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C092",
+      "card_name": "劇場のバニーガール 桃香",
+      "occupation": "バニーガール",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT040",
+      "occupation_family": "バニーガール",
+      "given_name": "桃香",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C093",
+      "card_name": "衣装室のメイド ローネ",
+      "occupation": "メイド",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT045",
+      "occupation_family": "メイド",
+      "given_name": "ローネ",
+      "performance": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C094",
+      "card_name": "修理店の受付嬢 ユリア",
+      "occupation": "受付係",
+      "old_attribute": "魅力",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT040",
+      "occupation_family": "受付係",
+      "given_name": "ユリア",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C095",
+      "card_name": "旅館の備品係 小夜",
+      "occupation": "宿泊施設管理員",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT045",
+      "occupation_family": "宿泊施設管理員",
+      "given_name": "小夜",
+      "performance": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C096",
+      "card_name": "共同館の営繕係 マリベル",
+      "occupation": "施設管理者",
+      "old_attribute": "技巧",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT045",
+      "occupation_family": "施設管理者",
+      "given_name": "マリベル",
+      "performance": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C097",
+      "card_name": "晶鉱取引所の管理長 ガーネ",
+      "occupation": "取引所管理者",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT055",
+      "occupation_family": "取引所管理者",
+      "given_name": "ガーネ",
+      "performance": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 1,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2,
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C098",
+      "card_name": "星図解析官 オルカ",
+      "occupation": "観測データ研究員",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": true,
+      "r2_template": "PT047",
+      "occupation_family": "観測データ研究員",
+      "given_name": "オルカ",
+      "performance": {
+        "cost": {
+          "REN": 2,
+          "MAT": 4,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 3
+        },
+        "recycle": "REL",
+        "fixed_vp": 4,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C099",
+      "card_name": "共鳴研究の主任 理緒",
+      "occupation": "共鳴研究者",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT048",
+      "occupation_family": "共鳴研究者",
+      "given_name": "理緒",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 3,
+          "REN": 1
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C100",
+      "card_name": "巡礼宿の女将 ソレイユ",
+      "occupation": "旅館経営者",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT086",
+      "occupation_family": "旅館経営者",
+      "given_name": "ソレイユ",
+      "performance": {
+        "cost": {
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 2,
+          "MAT": 1
+        },
+        "production": {
+          "KNOW": 1,
+          "REL": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C101",
+      "card_name": "信用組合の秘書 ロザリン",
+      "occupation": "秘書",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT049",
+      "occupation_family": "秘書",
+      "given_name": "ロザリン",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1,
+          "MANA": 2,
+          "REN": 1
+        },
+        "production": {
+          "REN": 2
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 2,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C102",
+      "card_name": "鉱業商会の専属モデル 志帆",
+      "occupation": "モデル",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT060",
+      "occupation_family": "モデル",
+      "given_name": "志帆",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "REN": 3,
+          "MAT": 1,
+          "MANA": 2
+        },
+        "production": {
+          "REN": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C103",
+      "card_name": "地域福祉の相談員 悠里",
+      "occupation": "福祉相談員",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT050",
+      "occupation_family": "生活相談員",
+      "given_name": "悠里",
+      "performance": {
+        "cost": {
+          "KNOW": 2,
+          "MANA": 1,
+          "MAT": 3,
+          "REN": 1
+        },
+        "production": {},
+        "recycle": "MANA",
+        "fixed_vp": 6,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C104",
+      "card_name": "動力橋の設計士 エルミナ",
+      "occupation": "橋梁技師",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT056",
+      "occupation_family": "橋梁技師",
+      "given_name": "エルミナ",
+      "performance": {
+        "cost": {
+          "REN": 3,
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 2,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C105",
+      "card_name": "魔導装備の騎士 カリナ",
+      "occupation": "女騎士",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT088",
+      "occupation_family": "女騎士",
+      "given_name": "カリナ",
+      "performance": {
+        "cost": {
+          "MAT": 4,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "REL",
+        "fixed_vp": 3,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C106",
+      "card_name": "空路観光の旅行代理人 碧乃",
+      "occupation": "旅行代理人",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT060",
+      "occupation_family": "旅行代理人",
+      "given_name": "碧乃",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "REN": 3,
+          "MAT": 1,
+          "MANA": 2
+        },
+        "production": {
+          "REN": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C107",
+      "card_name": "工房網の設計者 アニカ",
+      "occupation": "生産網設計者",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT051",
+      "occupation_family": "生産網設計者",
+      "given_name": "アニカ",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 4,
+          "MANA": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C108",
+      "card_name": "星灯ラウンジのバニーガール ミモザ",
+      "occupation": "バニーガール",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT049",
+      "occupation_family": "バニーガール",
+      "given_name": "ミモザ",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1,
+          "MANA": 2,
+          "REN": 1
+        },
+        "production": {
+          "REN": 2
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 2,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C109",
+      "card_name": "食材市場の料理人 菜月",
+      "occupation": "料理人",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT052",
+      "occupation_family": "料理人",
+      "given_name": "菜月",
+      "performance": {
+        "cost": {
+          "MAT": 3,
+          "REN": 1,
+          "MANA": 1,
+          "KNOW": 2
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 6,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C110",
+      "card_name": "晶脈鉄道の開発総監 アルネ",
+      "occupation": "晶脈鉄道開発総監",
+      "old_attribute": "勇気",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT062",
+      "occupation_family": "晶脈鉄道開発総監",
+      "given_name": "アルネ",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 3,
+          "REN": 1,
+          "REL": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REL": 3
+        },
+        "recycle": "MANA",
+        "fixed_vp": 4,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C111",
+      "card_name": "礼装の仕立師 綾乃",
+      "occupation": "仕立師",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT053",
+      "occupation_family": "服飾職人",
+      "given_name": "綾乃",
+      "performance": {
+        "cost": {
+          "MAT": 3,
+          "KNOW": 2,
+          "REN": 1
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed_vp": 5,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C112",
+      "card_name": "巡回劇団の歌姫 リラ",
+      "occupation": "歌姫",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT060",
+      "occupation_family": "歌姫",
+      "given_name": "リラ",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "REN": 3,
+          "MAT": 1,
+          "MANA": 2
+        },
+        "production": {
+          "REN": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C113",
+      "card_name": "港町の女性料理長 アガタ",
+      "occupation": "料理人",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT054",
+      "occupation_family": "料理人",
+      "given_name": "アガタ",
+      "performance": {
+        "cost": {
+          "MAT": 3,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 6,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C114",
+      "card_name": "資材共同購買の主任 美織",
+      "occupation": "資材共同購買主任",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT012",
+      "occupation_family": "資材共同購買主任",
+      "given_name": "美織",
+      "performance": {
+        "cost": {
+          "REN": 2,
+          "MANA": 1,
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C115",
+      "card_name": "薬草園の薬剤師 ハルネ",
+      "occupation": "薬剤師",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT084",
+      "occupation_family": "薬剤師",
+      "given_name": "ハルネ",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 3,
+          "MANA": 2
+        },
+        "production": {
+          "MAT": 2,
+          "REL": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C116",
+      "card_name": "魔導機関の設計士 ティア",
+      "occupation": "機関設計士",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT057",
+      "occupation_family": "機関設計士",
+      "given_name": "ティア",
+      "performance": {
+        "cost": {
+          "MAT": 3,
+          "MANA": 3
+        },
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 3,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C117",
+      "card_name": "繊維農園の園芸家 イリス",
+      "occupation": "園芸家",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT012",
+      "occupation_family": "園芸家",
+      "given_name": "イリス",
+      "performance": {
+        "cost": {
+          "REN": 2,
+          "MANA": 1,
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C118",
+      "card_name": "遺跡観光事業の統括者 エルシア",
+      "occupation": "遺跡観光事業統括者",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT087",
+      "occupation_family": "遺跡観光事業統括者",
+      "given_name": "エルシア",
+      "performance": {
+        "cost": {
+          "KNOW": 4,
+          "MANA": 1,
+          "REN": 2
+        },
+        "production": {
+          "REN": 3
+        },
+        "recycle": "MANA",
+        "fixed_vp": 4,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C119",
+      "card_name": "空路の魔導探査士 ルフナ",
+      "occupation": "飛行探査士",
+      "old_attribute": "勇気",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT055",
+      "occupation_family": "飛行探査士",
+      "given_name": "ルフナ",
+      "performance": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 1,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2,
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C120",
+      "card_name": "街路灯の整備主任 ラナ",
+      "occupation": "魔導設備整備士",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT056",
+      "occupation_family": "魔導設備整備士",
+      "given_name": "ラナ",
+      "performance": {
+        "cost": {
+          "REN": 3,
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 2,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C121",
+      "card_name": "幻装工房の量産主任 ネヴァ",
+      "occupation": "幻装工房量産主任",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT018",
+      "occupation_family": "幻装工房量産主任",
+      "given_name": "ネヴァ",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "MANA": 1,
+          "REN": 2,
+          "KNOW": 2
+        },
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "REN",
+        "fixed_vp": 4,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C122",
+      "card_name": "晶灯工房の錬金術師 セフィ",
+      "occupation": "錬金術師",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT055",
+      "occupation_family": "錬金術師",
+      "given_name": "セフィ",
+      "performance": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 1,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2,
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C123",
+      "card_name": "鉱脈調査の主任 ドリア",
+      "occupation": "地質調査員",
+      "old_attribute": "勇気",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT084",
+      "occupation_family": "地質調査員",
+      "given_name": "ドリア",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 3,
+          "MANA": 2
+        },
+        "production": {
+          "MAT": 2,
+          "REL": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C124",
+      "card_name": "共同食材庫の料理長 奏恵",
+      "occupation": "料理人",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT012",
+      "occupation_family": "料理人",
+      "given_name": "奏恵",
+      "performance": {
+        "cost": {
+          "REN": 2,
+          "MANA": 1,
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C125",
+      "card_name": "街角を追う写真家 シエル",
+      "occupation": "地域記録写真家",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": true,
+      "r2_template": "PT058",
+      "occupation_family": "写真家",
+      "given_name": "シエル",
+      "performance": {
+        "cost": {
+          "REL": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "REL",
+        "fixed_vp": 2,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C126",
+      "card_name": "精霊契約の調停士 セレネ",
+      "occupation": "精霊通訳士",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT059",
+      "occupation_family": "通訳士",
+      "given_name": "セレネ",
+      "performance": {
+        "cost": {
+          "MANA": 1,
+          "MAT": 3,
+          "KNOW": 1,
+          "REN": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 5,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C127",
+      "card_name": "百花市の花屋 花澄",
+      "occupation": "花屋",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT060",
+      "occupation_family": "花屋",
+      "given_name": "花澄",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "REN": 3,
+          "MAT": 1,
+          "MANA": 2
+        },
+        "production": {
+          "REN": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C128",
+      "card_name": "交易夜会のバニーガール ルージュ",
+      "occupation": "バニーガール",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT061",
+      "occupation_family": "バニーガール",
+      "given_name": "ルージュ",
+      "performance": {
+        "cost": {
+          "REN": 2,
+          "KNOW": 2,
+          "MAT": 1,
+          "MANA": 1
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed_vp": 5,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C129",
+      "card_name": "星晶探査隊の記録主任 リュネ",
+      "occupation": "星晶探査記録主任",
+      "old_attribute": "勇気",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT062",
+      "occupation_family": "星晶探査記録主任",
+      "given_name": "リュネ",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 3,
+          "REN": 1,
+          "REL": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REL": 3
+        },
+        "recycle": "MANA",
+        "fixed_vp": 4,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C130",
+      "card_name": "古層文化の継承者 ヴァリス",
+      "occupation": "文化遺産継承者",
+      "old_attribute": "魅力",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT063",
+      "occupation_family": "文化遺産継承者",
+      "given_name": "ヴァリス",
+      "performance": {
+        "cost": {
+          "MANA": 2,
+          "MAT": 3,
+          "REN": 2,
+          "REL": 2,
+          "KNOW": 1
+        },
+        "production": {},
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 1
+      }
+    },
+    {
+      "id": "C131",
+      "card_name": "時計塔の修復職人 ラフィ",
+      "occupation": "時計職人",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT064",
+      "occupation_family": "時計職人",
+      "given_name": "ラフィ",
+      "performance": {
+        "cost": {
+          "MAT": 3,
+          "KNOW": 1,
+          "MANA": 3,
+          "REN": 3
+        },
+        "production": {
+          "MAT": 2
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 8,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C132",
+      "card_name": "気象情報の編集者 ミスト",
+      "occupation": "気象広報員",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT071",
+      "occupation_family": "気象広報員",
+      "given_name": "ミスト",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "REN": 3,
+          "MANA": 3,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 7,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C133",
+      "card_name": "遺跡宿の女主人 リュカ",
+      "occupation": "遺産宿経営者",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT065",
+      "occupation_family": "旅館経営者",
+      "given_name": "リュカ",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "REN": 2
+        },
+        "production": {},
+        "recycle": "KNOW",
+        "fixed_vp": 6,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C134",
+      "card_name": "幻樹の精霊女王 シェリカ",
+      "occupation": "精霊女王",
+      "old_attribute": "勇気",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT066",
+      "occupation_family": "精霊女王",
+      "given_name": "シェリカ",
+      "performance": {
+        "cost": {
+          "REL": 7
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed_vp": 12,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C135",
+      "card_name": "秘宝劇場の芸術監督 レイナ",
+      "occupation": "劇場芸術監督",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT067",
+      "occupation_family": "劇場芸術監督",
+      "given_name": "レイナ",
+      "performance": {
+        "cost": {
+          "REL": 6
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 10,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C136",
+      "card_name": "天空祭の巫女 天音",
+      "occupation": "巫女",
+      "old_attribute": "魅力",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT068",
+      "occupation_family": "巫女",
+      "given_name": "天音",
+      "performance": {
+        "cost": {
+          "REL": 5
+        },
+        "production": {},
+        "recycle": "MANA",
+        "fixed_vp": 8,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C137",
+      "card_name": "古船探索の女船長 ドラセナ",
+      "occupation": "船長",
+      "old_attribute": "勇気",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT069",
+      "occupation_family": "船長",
+      "given_name": "ドラセナ",
+      "performance": {
+        "cost": {
+          "REL": 4
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 6,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C138",
+      "card_name": "百年種子庫の学者 若葉",
+      "occupation": "植物保存研究者",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": true,
+      "r2_template": "PT070",
+      "occupation_family": "植物保存研究者",
+      "given_name": "若葉",
+      "performance": {
+        "cost": {
+          "REN": 1,
+          "MANA": 2,
+          "KNOW": 3,
+          "REL": 1,
+          "MAT": 2
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 11,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C139",
+      "card_name": "地域予報の気象士 雫",
+      "occupation": "気象研究員",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT071",
+      "occupation_family": "気象研究員",
+      "given_name": "雫",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "REN": 3,
+          "MANA": 3,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 7,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C140",
+      "card_name": "星門を開く冒険者 遥香",
+      "occupation": "冒険者",
+      "old_attribute": "勇気",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT072",
+      "occupation_family": "冒険者",
+      "given_name": "遥香",
+      "performance": {
+        "cost": {
+          "REL": 7
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 12,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C141",
+      "card_name": "千年結界の守護巫女 紫苑",
+      "occupation": "巫女",
+      "old_attribute": "勇気",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT073",
+      "occupation_family": "巫女",
+      "given_name": "紫苑",
+      "performance": {
+        "cost": {
+          "REL": 7
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 12,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C142",
+      "card_name": "環都大放送の制作総監 ノエリア",
+      "occupation": "公共放送制作総監",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT074",
+      "occupation_family": "公共放送制作総監",
+      "given_name": "ノエリア",
+      "performance": {
+        "cost": {
+          "MAT": 5,
+          "MANA": 3,
+          "REN": 1
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed_vp": 11,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C143",
+      "card_name": "都市事業の総監 レナータ",
+      "occupation": "事業統括者",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT075",
+      "occupation_family": "事業統括者",
+      "given_name": "レナータ",
+      "performance": {
+        "cost": {
+          "REN": 3,
+          "MANA": 2,
+          "KNOW": 2,
+          "MAT": 2,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 1
+      }
+    },
+    {
+      "id": "C144",
+      "card_name": "潮風の宿の女将 カトレア",
+      "occupation": "旅館経営者",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": true,
+      "r2_template": "PT076",
+      "occupation_family": "旅館経営者",
+      "given_name": "カトレア",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "REL": 1,
+          "MANA": 5
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 10,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C145",
+      "card_name": "星晶鉱脈の女探検家 ドリュア",
+      "occupation": "探検家",
+      "old_attribute": "勇気",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT077",
+      "occupation_family": "探検家",
+      "given_name": "ドリュア",
+      "performance": {
+        "cost": {
+          "REL": 6
+        },
+        "production": {},
+        "recycle": "KNOW",
+        "fixed_vp": 10,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C146",
+      "card_name": "気象観測網の事業総監 ヴェスナ",
+      "occupation": "気象観測事業総監",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT078",
+      "occupation_family": "気象観測事業総監",
+      "given_name": "ヴェスナ",
+      "performance": {
+        "cost": {
+          "MAT": 3,
+          "KNOW": 1,
+          "MANA": 1,
+          "REL": 1,
+          "REN": 2
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 10,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C147",
+      "card_name": "万国博覧会の主宰者 瑛美",
+      "occupation": "博覧会主宰者",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT079",
+      "occupation_family": "博覧会主宰者",
+      "given_name": "瑛美",
+      "performance": {
+        "cost": {
+          "REN": 4,
+          "MANA": 1,
+          "MAT": 5
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed_vp": 12,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C148",
+      "card_name": "環都の結界主任 イレーネ",
+      "occupation": "都市結界保守主任",
+      "old_attribute": "勇気",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": true,
+      "r2_template": "PT080",
+      "occupation_family": "都市結界保守主任",
+      "given_name": "イレーネ",
+      "performance": {
+        "cost": {
+          "REN": 2,
+          "MANA": 2,
+          "KNOW": 3,
+          "REL": 1,
+          "MAT": 2
+        },
+        "production": {},
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 1
+      }
+    },
+    {
+      "id": "C149",
+      "card_name": "大交易航路の商会長 ゼルダ",
+      "occupation": "交易商会長",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT091",
+      "occupation_family": "交易商会長",
+      "given_name": "ゼルダ",
+      "performance": {
+        "cost": {
+          "MANA": 2,
+          "REN": 3,
+          "MAT": 2,
+          "KNOW": 2,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 12,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C150",
+      "card_name": "臨床研究の看護師 美澄",
+      "occupation": "看護師",
+      "old_attribute": "英知",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT082",
+      "occupation_family": "看護師",
+      "given_name": "美澄",
+      "performance": {
+        "cost": {
+          "MAT": 3,
+          "KNOW": 3,
+          "REN": 1,
+          "MANA": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 10,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C151",
+      "card_name": "橋材の修繕士 有紗",
+      "occupation": "橋梁技師",
+      "old_attribute": "勇気",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT001",
+      "occupation_family": "橋梁技師",
+      "given_name": "有紗",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C152",
+      "card_name": "窯の動力技師 イザラ",
+      "occupation": "陶芸家",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT037",
+      "occupation_family": "陶芸家",
+      "given_name": "イザラ",
+      "performance": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C153",
+      "card_name": "建材回収の建築士 琴音",
+      "occupation": "建築士",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT001",
+      "occupation_family": "建築士",
+      "given_name": "琴音",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C154",
+      "card_name": "星晶の観測員 ソフィア",
+      "occupation": "天文観測員",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT002",
+      "occupation_family": "天文観測員",
+      "given_name": "ソフィア",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C155",
+      "card_name": "晶石店の鑑定士 実花",
+      "occupation": "晶石鑑定士",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT083",
+      "occupation_family": "晶石鑑定士",
+      "given_name": "実花",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 2
+        },
+        "production": {
+          "REL": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 2,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C156",
+      "card_name": "街角の花屋 メリア",
+      "occupation": "花屋",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT040",
+      "occupation_family": "花屋",
+      "given_name": "メリア",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C157",
+      "card_name": "魔導厨房の料理人 燈子",
+      "occupation": "料理人",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT037",
+      "occupation_family": "料理人",
+      "given_name": "燈子",
+      "performance": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C158",
+      "card_name": "魔導具店の販売員 シェナ",
+      "occupation": "販売員",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT040",
+      "occupation_family": "販売員",
+      "given_name": "シェナ",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "REL",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C159",
+      "card_name": "晶石工房の技師 マルネ",
+      "occupation": "晶石工房技師",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT002",
+      "occupation_family": "晶石工房技師",
+      "given_name": "マルネ",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C160",
+      "card_name": "食器庫の家政婦 紬乃",
+      "occupation": "家政婦",
+      "old_attribute": "技巧",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT045",
+      "occupation_family": "家政婦",
+      "given_name": "紬乃",
+      "performance": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C161",
+      "card_name": "駅の動力管理員 ユニカ",
+      "occupation": "交通設備管理員",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT037",
+      "occupation_family": "交通設備管理員",
+      "given_name": "ユニカ",
+      "performance": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C162",
+      "card_name": "薬草園の植物学者 芽衣",
+      "occupation": "植物学者",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT039",
+      "occupation_family": "植物学者",
+      "given_name": "芽衣",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 1,
+          "MAT": 1
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C163",
+      "card_name": "共同館のメイド 日和",
+      "occupation": "メイド",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT045",
+      "occupation_family": "メイド",
+      "given_name": "日和",
+      "performance": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C164",
+      "card_name": "衣装係のメイド 沙耶",
+      "occupation": "メイド",
+      "old_attribute": "技巧",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT045",
+      "occupation_family": "メイド",
+      "given_name": "沙耶",
+      "performance": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C165",
+      "card_name": "市場調査の分析員 エミル",
+      "occupation": "市場分析員",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT010",
+      "occupation_family": "市場分析員",
+      "given_name": "エミル",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 1,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C166",
+      "card_name": "薬晶精製の魔女 ルナリア",
+      "occupation": "魔女",
+      "old_attribute": "英知",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT002",
+      "occupation_family": "魔女",
+      "given_name": "ルナリア",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C167",
+      "card_name": "観測器の修繕士 ノエミ",
+      "occupation": "観測機器整備士",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT045",
+      "occupation_family": "観測機器整備士",
+      "given_name": "ノエミ",
+      "performance": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C168",
+      "card_name": "夜勤のメイド ノクタ",
+      "occupation": "メイド",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT045",
+      "occupation_family": "メイド",
+      "given_name": "ノクタ",
+      "performance": {
+        "cost": {
+          "MAT": 2
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C169",
+      "card_name": "星晶窯の宝石職人 セラ",
+      "occupation": "宝石職人",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT083",
+      "occupation_family": "宝石職人",
+      "given_name": "セラ",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1,
+          "KNOW": 2
+        },
+        "production": {
+          "REL": 2
+        },
+        "recycle": "MANA",
+        "fixed_vp": 2,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C170",
+      "card_name": "撮影灯の整備士 イリア",
+      "occupation": "撮影機材技師",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT003",
+      "occupation_family": "撮影機材技師",
+      "given_name": "イリア",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 1
+        },
+        "production": {
+          "MANA": 1
+        },
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C171",
+      "card_name": "魔導薬草園の薬師 ユフィ",
+      "occupation": "薬師",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT055",
+      "occupation_family": "薬師",
+      "given_name": "ユフィ",
+      "performance": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 1,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2,
+          "REL": 1
+        },
+        "recycle": "REN",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C172",
+      "card_name": "薬材再生工房の主任 アレシア",
+      "occupation": "薬材再生工房主任",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT084",
+      "occupation_family": "薬材再生工房主任",
+      "given_name": "アレシア",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 3,
+          "MANA": 2
+        },
+        "production": {
+          "MAT": 2,
+          "REL": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C173",
+      "card_name": "共同館連合の家政長 結乃",
+      "occupation": "家政婦",
+      "old_attribute": "技巧",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT012",
+      "occupation_family": "家政婦",
+      "given_name": "結乃",
+      "performance": {
+        "cost": {
+          "REN": 2,
+          "MANA": 1,
+          "MAT": 2,
+          "KNOW": 1
+        },
+        "production": {
+          "MAT": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C174",
+      "card_name": "晶材の錬金術師 ネリス",
+      "occupation": "錬金術師",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT084",
+      "occupation_family": "錬金術師",
+      "given_name": "ネリス",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 3,
+          "MANA": 2
+        },
+        "production": {
+          "MAT": 2,
+          "REL": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C175",
+      "card_name": "商業記録の編纂士 文乃",
+      "occupation": "商業資料編纂士",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT085",
+      "occupation_family": "商業資料編纂士",
+      "given_name": "文乃",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "MANA": 3,
+          "KNOW": 1,
+          "REN": 2
+        },
+        "production": {},
+        "recycle": "KNOW",
+        "fixed_vp": 6,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C176",
+      "card_name": "港湾護衛の騎士 ネリナ",
+      "occupation": "女騎士",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT016",
+      "occupation_family": "女騎士",
+      "given_name": "ネリナ",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "MAT",
+        "fixed_vp": 2,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C177",
+      "card_name": "晶材輸送網の補給長 フィオナ",
+      "occupation": "晶材輸送補給長",
+      "old_attribute": "勇気",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT084",
+      "occupation_family": "晶材輸送補給長",
+      "given_name": "フィオナ",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MAT": 3,
+          "MANA": 2
+        },
+        "production": {
+          "MAT": 2,
+          "REL": 1
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C178",
+      "card_name": "夜灯の錬金術師 リゼル",
+      "occupation": "錬金術師",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT088",
+      "occupation_family": "錬金術師",
+      "given_name": "リゼル",
+      "performance": {
+        "cost": {
+          "MAT": 4,
+          "REN": 2
+        },
+        "production": {
+          "MANA": 2
+        },
+        "recycle": "REL",
+        "fixed_vp": 3,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C179",
+      "card_name": "遺跡の調査研究員 由良",
+      "occupation": "遺跡研究員",
+      "old_attribute": "勇気",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT086",
+      "occupation_family": "遺跡研究員",
+      "given_name": "由良",
+      "performance": {
+        "cost": {
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 2,
+          "MAT": 1
+        },
+        "production": {
+          "KNOW": 1,
+          "REL": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C180",
+      "card_name": "事業財団の秘書 ヴェラーナ",
+      "occupation": "秘書",
+      "old_attribute": "献身",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT015",
+      "occupation_family": "秘書",
+      "given_name": "ヴェラーナ",
+      "performance": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 1,
+          "REN": 1,
+          "MANA": 1
+        },
+        "production": {
+          "REN": 2
+        },
+        "recycle": "REN",
+        "fixed_vp": 2,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C181",
+      "card_name": "幻影記録の研究者 美夜",
+      "occupation": "幻影研究員",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT086",
+      "occupation_family": "幻影研究員",
+      "given_name": "美夜",
+      "performance": {
+        "cost": {
+          "MANA": 1,
+          "KNOW": 1,
+          "REN": 2,
+          "MAT": 1
+        },
+        "production": {
+          "KNOW": 1,
+          "REL": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C182",
+      "card_name": "星晶宿場の探査主任 ルセラ",
+      "occupation": "宿場探査主任",
+      "old_attribute": "献身",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT062",
+      "occupation_family": "宿場探査主任",
+      "given_name": "ルセラ",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "MANA": 3,
+          "REN": 1,
+          "REL": 1,
+          "MAT": 1
+        },
+        "production": {
+          "REL": 3
+        },
+        "recycle": "MANA",
+        "fixed_vp": 4,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C183",
+      "card_name": "治癒術研究所の主任 アナベル",
+      "occupation": "治癒術研究主任",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT017",
+      "occupation_family": "治癒術研究主任",
+      "given_name": "アナベル",
+      "performance": {
+        "cost": {
+          "MANA": 2,
+          "REL": 3,
+          "KNOW": 2
+        },
+        "production": {
+          "KNOW": 3
+        },
+        "recycle": "MANA",
+        "fixed_vp": 4,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C184",
+      "card_name": "地域防災の救命士 イリナ",
+      "occupation": "救急救命士",
+      "old_attribute": "勇気",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT019",
+      "occupation_family": "救急救命士",
+      "given_name": "イリナ",
+      "performance": {
+        "cost": {
+          "MANA": 3,
+          "REN": 1,
+          "MAT": 1,
+          "KNOW": 1
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "MAT",
+        "fixed_vp": 3,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C185",
+      "card_name": "時計祭の踊り子 カノン",
+      "occupation": "踊り子",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT054",
+      "occupation_family": "踊り子",
+      "given_name": "カノン",
+      "performance": {
+        "cost": {
+          "MAT": 3,
+          "MANA": 2,
+          "REN": 2
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 6,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C186",
+      "card_name": "訪問看護の責任者 エリサ",
+      "occupation": "看護師",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT059",
+      "occupation_family": "看護師",
+      "given_name": "エリサ",
+      "performance": {
+        "cost": {
+          "MANA": 1,
+          "MAT": 3,
+          "KNOW": 1,
+          "REN": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 5,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C187",
+      "card_name": "環都放送の歌姫 晴乃",
+      "occupation": "歌姫",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT060",
+      "occupation_family": "歌姫",
+      "given_name": "晴乃",
+      "performance": {
+        "cost": {
+          "KNOW": 1,
+          "REN": 3,
+          "MAT": 1,
+          "MANA": 2
+        },
+        "production": {
+          "REN": 3
+        },
+        "recycle": "KNOW",
+        "fixed_vp": 0,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C188",
+      "card_name": "古文書修復の聖女 アリーナ",
+      "occupation": "聖女",
+      "old_attribute": "英知",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT058",
+      "occupation_family": "聖女",
+      "given_name": "アリーナ",
+      "performance": {
+        "cost": {
+          "REL": 2,
+          "MANA": 1,
+          "KNOW": 1,
+          "MAT": 1
+        },
+        "production": {
+          "KNOW": 2
+        },
+        "recycle": "REL",
+        "fixed_vp": 2,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C189",
+      "card_name": "環都防災予報の総監 オルティア",
+      "occupation": "防災予報事業総監",
+      "old_attribute": "勇気",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT089",
+      "occupation_family": "防災予報事業総監",
+      "given_name": "オルティア",
+      "performance": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 4,
+          "MANA": 1,
+          "REN": 2
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 11,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C190",
+      "card_name": "舞台芸術研究会の座長 真琴",
+      "occupation": "舞台芸術研究座長",
+      "old_attribute": "英知",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT090",
+      "occupation_family": "舞台芸術研究座長",
+      "given_name": "真琴",
+      "performance": {
+        "cost": {
+          "MAT": 3,
+          "REN": 1,
+          "KNOW": 3,
+          "MANA": 1
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 10,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C191",
+      "card_name": "大魔導灯の設計士 レオナ",
+      "occupation": "魔導設備設計士",
+      "old_attribute": "技巧",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT091",
+      "occupation_family": "魔導設備設計士",
+      "given_name": "レオナ",
+      "performance": {
+        "cost": {
+          "MANA": 2,
+          "REN": 3,
+          "MAT": 2,
+          "KNOW": 2,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "REL",
+        "fixed_vp": 12,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C192",
+      "card_name": "工房支援の財務総監 クラリス",
+      "occupation": "産業金融家",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT092",
+      "occupation_family": "産業金融家",
+      "given_name": "クラリス",
+      "performance": {
+        "cost": {
+          "MANA": 2,
+          "REN": 2,
+          "MAT": 5,
+          "KNOW": 1
+        },
+        "production": {},
+        "recycle": "MANA",
+        "fixed_vp": 0,
+        "count_character": 1
+      }
+    },
+    {
+      "id": "C193",
+      "card_name": "星晶宮殿の女王 ミレイア",
+      "occupation": "女王",
+      "old_attribute": "魅力",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT093",
+      "occupation_family": "女王",
+      "given_name": "ミレイア",
+      "performance": {
+        "cost": {
+          "REL": 8
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed_vp": 14,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C194",
+      "card_name": "中央市場再編の事業総監 柚葉",
+      "occupation": "中央市場事業総監",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT094",
+      "occupation_family": "中央市場事業総監",
+      "given_name": "柚葉",
+      "performance": {
+        "cost": {
+          "MAT": 1,
+          "REN": 3,
+          "MANA": 2,
+          "KNOW": 1,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 10,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C195",
+      "card_name": "古層鉄道の復元総監 クロエ",
+      "occupation": "歴史鉄道復元総監",
+      "old_attribute": "勇気",
+      "attribute": "技巧",
+      "color": "黒",
+      "protected_representative": false,
+      "r2_template": "PT095",
+      "occupation_family": "歴史鉄道復元総監",
+      "given_name": "クロエ",
+      "performance": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 5,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "REN",
+        "fixed_vp": 10,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C196",
+      "card_name": "学術院のメイド長 エレナ",
+      "occupation": "メイド",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT096",
+      "occupation_family": "メイド",
+      "given_name": "エレナ",
+      "performance": {
+        "cost": {
+          "KNOW": 4,
+          "MANA": 1,
+          "MAT": 2,
+          "REL": 1
+        },
+        "production": {},
+        "recycle": "MAT",
+        "fixed_vp": 0,
+        "count_character": 1
+      }
+    },
+    {
+      "id": "C197",
+      "card_name": "星晶遺跡の女探偵 ミュラ",
+      "occupation": "探偵",
+      "old_attribute": "勇気",
+      "attribute": "英知",
+      "color": "緑",
+      "protected_representative": false,
+      "r2_template": "PT097",
+      "occupation_family": "探偵",
+      "given_name": "ミュラ",
+      "performance": {
+        "cost": {
+          "MAT": 2,
+          "KNOW": 2,
+          "REN": 1,
+          "REL": 2
+        },
+        "production": {},
+        "recycle": "KNOW",
+        "fixed_vp": 12,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C198",
+      "card_name": "古代星都の継承姫 珠紀",
+      "occupation": "継承姫",
+      "old_attribute": "英知",
+      "attribute": "神秘",
+      "color": "青",
+      "protected_representative": false,
+      "r2_template": "PT098",
+      "occupation_family": "継承姫",
+      "given_name": "珠紀",
+      "performance": {
+        "cost": {
+          "REL": 8
+        },
+        "production": {},
+        "recycle": "KNOW",
+        "fixed_vp": 14,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C199",
+      "card_name": "魔導具展示会の企画者 オリヴィア",
+      "occupation": "展示企画者",
+      "old_attribute": "魅力",
+      "attribute": "社交",
+      "color": "黄",
+      "protected_representative": false,
+      "r2_template": "PT099",
+      "occupation_family": "展示企画者",
+      "given_name": "オリヴィア",
+      "performance": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 5,
+          "REN": 1,
+          "MANA": 1
+        },
+        "production": {
+          "REN": 1
+        },
+        "recycle": "MAT",
+        "fixed_vp": 7,
+        "count_character": 0
+      }
+    },
+    {
+      "id": "C200",
+      "card_name": "共同館の菓子職人 優奈",
+      "occupation": "菓子職人",
+      "old_attribute": "献身",
+      "attribute": "献身",
+      "color": "白",
+      "protected_representative": false,
+      "r2_template": "PT100",
+      "occupation_family": "菓子職人",
+      "given_name": "優奈",
+      "performance": {
+        "cost": {
+          "KNOW": 2,
+          "MAT": 3,
+          "REN": 2,
+          "MANA": 1
+        },
+        "production": {
+          "MAT": 1
+        },
+        "recycle": "MANA",
+        "fixed_vp": 6,
+        "count_character": 0
+      }
+    }
+  ],
+  "stats": {
+    "W4": {
+      "groups": {
+        "献身": {
+          "cards": 40,
+          "cheap": 17,
+          "pure": 22,
+          "hybrid": 8,
+          "score": 10,
+          "output": {
+            "MAT": 23,
+            "MANA": 12,
+            "KNOW": 7,
+            "REN": 4,
+            "REL": 2
+          }
+        },
+        "技巧": {
+          "cards": 57,
+          "cheap": 22,
+          "pure": 38,
+          "hybrid": 13,
+          "score": 6,
+          "output": {
+            "MAT": 37,
+            "MANA": 34,
+            "KNOW": 3,
+            "REN": 8,
+            "REL": 16
+          }
+        },
+        "英知": {
+          "cards": 37,
+          "cheap": 15,
+          "pure": 15,
+          "hybrid": 13,
+          "score": 9,
+          "output": {
+            "MAT": 3,
+            "MANA": 2,
+            "KNOW": 36,
+            "REN": 1,
+            "REL": 8
+          }
+        },
+        "社交": {
+          "cards": 35,
+          "cheap": 11,
+          "pure": 13,
+          "hybrid": 9,
+          "score": 13,
+          "output": {
+            "MAT": 2,
+            "MANA": 2,
+            "KNOW": 6,
+            "REN": 27,
+            "REL": 1
+          }
+        },
+        "神秘": {
+          "cards": 31,
+          "cheap": 9,
+          "pure": 12,
+          "hybrid": 4,
+          "score": 15,
+          "output": {
+            "MAT": 0,
+            "MANA": 5,
+            "KNOW": 7,
+            "REN": 0,
+            "REL": 16
+          }
+        }
+      },
+      "normalized_occupation_conflicts": [],
+      "exact_occupations": 145,
+      "normalized_occupations": 134,
+      "firefighters": 4,
+      "police": 4,
+      "changed_cards": 0
+    },
+    "W4A": {
+      "groups": {
+        "献身": {
+          "cards": 47,
+          "cheap": 20,
+          "pure": 29,
+          "hybrid": 8,
+          "score": 10,
+          "output": {
+            "MAT": 35,
+            "MANA": 12,
+            "KNOW": 8,
+            "REN": 4,
+            "REL": 3
+          }
+        },
+        "技巧": {
+          "cards": 47,
+          "cheap": 19,
+          "pure": 30,
+          "hybrid": 12,
+          "score": 5,
+          "output": {
+            "MAT": 25,
+            "MANA": 34,
+            "KNOW": 2,
+            "REN": 2,
+            "REL": 15
+          }
+        },
+        "英知": {
+          "cards": 40,
+          "cheap": 15,
+          "pure": 16,
+          "hybrid": 13,
+          "score": 11,
+          "output": {
+            "MAT": 3,
+            "MANA": 2,
+            "KNOW": 37,
+            "REN": 1,
+            "REL": 9
+          }
+        },
+        "社交": {
+          "cards": 38,
+          "cheap": 11,
+          "pure": 14,
+          "hybrid": 10,
+          "score": 14,
+          "output": {
+            "MAT": 2,
+            "MANA": 2,
+            "KNOW": 6,
+            "REN": 33,
+            "REL": 1
+          }
+        },
+        "神秘": {
+          "cards": 28,
+          "cheap": 9,
+          "pure": 11,
+          "hybrid": 4,
+          "score": 13,
+          "output": {
+            "MAT": 0,
+            "MANA": 5,
+            "KNOW": 6,
+            "REN": 0,
+            "REL": 15
+          }
+        }
+      },
+      "normalized_occupation_conflicts": [],
+      "exact_occupations": 141,
+      "normalized_occupations": 129,
+      "firefighters": 4,
+      "police": 4,
+      "changed_cards": 13
+    },
+    "W4B": {
+      "groups": {
+        "献身": {
+          "cards": 40,
+          "cheap": 17,
+          "pure": 22,
+          "hybrid": 8,
+          "score": 10,
+          "output": {
+            "MAT": 23,
+            "MANA": 12,
+            "KNOW": 7,
+            "REN": 4,
+            "REL": 2
+          }
+        },
+        "技巧": {
+          "cards": 57,
+          "cheap": 22,
+          "pure": 38,
+          "hybrid": 13,
+          "score": 6,
+          "output": {
+            "MAT": 37,
+            "MANA": 34,
+            "KNOW": 3,
+            "REN": 8,
+            "REL": 16
+          }
+        },
+        "英知": {
+          "cards": 37,
+          "cheap": 15,
+          "pure": 15,
+          "hybrid": 13,
+          "score": 9,
+          "output": {
+            "MAT": 3,
+            "MANA": 2,
+            "KNOW": 36,
+            "REN": 1,
+            "REL": 8
+          }
+        },
+        "社交": {
+          "cards": 35,
+          "cheap": 11,
+          "pure": 13,
+          "hybrid": 9,
+          "score": 13,
+          "output": {
+            "MAT": 2,
+            "MANA": 2,
+            "KNOW": 6,
+            "REN": 27,
+            "REL": 1
+          }
+        },
+        "神秘": {
+          "cards": 31,
+          "cheap": 9,
+          "pure": 12,
+          "hybrid": 4,
+          "score": 15,
+          "output": {
+            "MAT": 0,
+            "MANA": 5,
+            "KNOW": 7,
+            "REN": 0,
+            "REL": 16
+          }
+        }
+      },
+      "normalized_occupation_conflicts": [],
+      "exact_occupations": 147,
+      "normalized_occupations": 136,
+      "firefighters": 2,
+      "police": 2,
+      "changed_cards": 4
+    },
+    "W4C": {
+      "groups": {
+        "献身": {
+          "cards": 40,
+          "cheap": 17,
+          "pure": 22,
+          "hybrid": 8,
+          "score": 10,
+          "output": {
+            "MAT": 23,
+            "MANA": 12,
+            "KNOW": 7,
+            "REN": 4,
+            "REL": 2
+          }
+        },
+        "技巧": {
+          "cards": 57,
+          "cheap": 22,
+          "pure": 38,
+          "hybrid": 13,
+          "score": 6,
+          "output": {
+            "MAT": 37,
+            "MANA": 34,
+            "KNOW": 3,
+            "REN": 8,
+            "REL": 16
+          }
+        },
+        "英知": {
+          "cards": 37,
+          "cheap": 15,
+          "pure": 15,
+          "hybrid": 13,
+          "score": 9,
+          "output": {
+            "MAT": 3,
+            "MANA": 2,
+            "KNOW": 36,
+            "REN": 1,
+            "REL": 8
+          }
+        },
+        "社交": {
+          "cards": 35,
+          "cheap": 11,
+          "pure": 13,
+          "hybrid": 9,
+          "score": 13,
+          "output": {
+            "MAT": 2,
+            "MANA": 2,
+            "KNOW": 6,
+            "REN": 27,
+            "REL": 1
+          }
+        },
+        "神秘": {
+          "cards": 31,
+          "cheap": 9,
+          "pure": 12,
+          "hybrid": 4,
+          "score": 15,
+          "output": {
+            "MAT": 0,
+            "MANA": 5,
+            "KNOW": 7,
+            "REN": 0,
+            "REL": 16
+          }
+        }
+      },
+      "normalized_occupation_conflicts": [],
+      "exact_occupations": 144,
+      "normalized_occupations": 133,
+      "firefighters": 4,
+      "police": 4,
+      "changed_cards": 7
+    },
+    "W4ABC": {
+      "groups": {
+        "献身": {
+          "cards": 47,
+          "cheap": 20,
+          "pure": 29,
+          "hybrid": 8,
+          "score": 10,
+          "output": {
+            "MAT": 35,
+            "MANA": 12,
+            "KNOW": 8,
+            "REN": 4,
+            "REL": 3
+          }
+        },
+        "技巧": {
+          "cards": 47,
+          "cheap": 19,
+          "pure": 30,
+          "hybrid": 12,
+          "score": 5,
+          "output": {
+            "MAT": 25,
+            "MANA": 34,
+            "KNOW": 2,
+            "REN": 2,
+            "REL": 15
+          }
+        },
+        "英知": {
+          "cards": 40,
+          "cheap": 15,
+          "pure": 16,
+          "hybrid": 13,
+          "score": 11,
+          "output": {
+            "MAT": 3,
+            "MANA": 2,
+            "KNOW": 37,
+            "REN": 1,
+            "REL": 9
+          }
+        },
+        "社交": {
+          "cards": 38,
+          "cheap": 11,
+          "pure": 14,
+          "hybrid": 10,
+          "score": 14,
+          "output": {
+            "MAT": 2,
+            "MANA": 2,
+            "KNOW": 6,
+            "REN": 33,
+            "REL": 1
+          }
+        },
+        "神秘": {
+          "cards": 28,
+          "cheap": 9,
+          "pure": 11,
+          "hybrid": 4,
+          "score": 13,
+          "output": {
+            "MAT": 0,
+            "MANA": 5,
+            "KNOW": 6,
+            "REN": 0,
+            "REL": 15
+          }
+        }
+      },
+      "normalized_occupation_conflicts": [],
+      "exact_occupations": 142,
+      "normalized_occupations": 130,
+      "firefighters": 2,
+      "police": 2,
+      "changed_cards": 24
+    }
+  },
+  "occupation_aliases": {
+    "時計修理職人": "時計職人",
+    "織物・服飾職人": "服飾職人",
+    "織物職人": "服飾職人",
+    "縫製職人": "服飾職人",
+    "仕立師": "服飾職人",
+    "魔導写真家": "写真家",
+    "地域記録写真家": "写真家",
+    "精霊通訳士": "通訳士",
+    "地域ラジオ司会者": "司会者",
+    "公共放送番組司会者": "司会者",
+    "遺産宿経営者": "旅館経営者",
+    "技術講師": "教師",
+    "教授": "教師",
+    "空路案内講習員": "教師",
+    "福祉相談員": "生活相談員"
+  },
+  "checks": {
+    "ids": 200,
+    "changed_cards": 24,
+    "protected_unchanged": 30,
+    "mechanical_changes": 0,
+    "exact_and_selected_alias_conflicts": 0
+  },
+  "notes": "W4Aは職業構成13件、W4Bは消防/警官削減4件、W4Cは青5件と職業境界2件の肩書き案。W4ABC全24件。個人名・種族・ID・性能を維持。種族と王族/精霊女王設定は要確認、画像は別設計。職業同義語は限定辞書であり完全な分類ではない。W2S3のB/C/D数値を比較集計に仮適用、S3A名称は競合のため未適用。W4以前の原本・W2S3・R3/R3D/Eは変更しない。色キューブT1の候補維持。新しい職業の意味整合性と青の希少性、収録配分、ゲームバランスは未検証。"
+}
