@@ -1,0 +1,7958 @@
+{
+  "version": "1.0",
+  "decision": "SYNC-004",
+  "status": "comparison_only",
+  "sources": {
+    "ledger": "33fc06cbe7c4c0b2334cd5bbe34fc093c8eb506d",
+    "review": "d6ce3dc883b54b51d68ae8d87b868f9f5b490314",
+    "icons_json": "3477f1b4dac9f986e444d4c4d9962d9e8d83936c",
+    "icons_svg": "e12696f457caa790534b716ecf03321c1be9c2dd"
+  },
+  "approved": {
+    "attribute_order": [
+      "献身",
+      "技巧",
+      "英知",
+      "社交",
+      "神秘"
+    ],
+    "color_order": [
+      "白",
+      "黒",
+      "緑",
+      "黄",
+      "青"
+    ],
+    "resource_order": [
+      "MAT",
+      "MANA",
+      "KNOW",
+      "REN",
+      "REL"
+    ],
+    "placement": "UI-007"
+  },
+  "candidate_terms": [
+    {
+      "id": "MAT",
+      "color": "白",
+      "preferred": "物資",
+      "alternative": "資材",
+      "status": "pending"
+    },
+    {
+      "id": "MANA",
+      "color": "黒",
+      "preferred": "動力",
+      "alternative": "魔力",
+      "status": "pending"
+    },
+    {
+      "id": "KNOW",
+      "color": "緑",
+      "preferred": "知識",
+      "alternative": null,
+      "status": "pending"
+    },
+    {
+      "id": "REN",
+      "color": "黄",
+      "preferred": "資金",
+      "alternative": "名声",
+      "status": "pending"
+    },
+    {
+      "id": "REL",
+      "color": "青",
+      "preferred": "秘宝",
+      "alternative": "魔力／影響力",
+      "status": "pending"
+    }
+  ],
+  "person": {
+    "patron": {
+      "label": "パトロン",
+      "shape": "八角冠と共通人物顔",
+      "color": "金"
+    },
+    "ace": {
+      "label": "エース",
+      "shape": "盾と階級章と共通人物顔",
+      "preferred": "深紅",
+      "control": "銀青"
+    },
+    "wild": {
+      "label": "虹晶",
+      "shape": "透明六角晶・中央に稜線",
+      "kind": "wild; distinct from blue resource"
+    }
+  },
+  "checks": {
+    "remaining_proposals": 9,
+    "flavor_supplements": 36,
+    "unique_names": 200,
+    "exact_occupation_attribute_mixed": 0,
+    "cost_total": 910,
+    "projected_cards": 200,
+    "required_icons": [
+      "attr-craft",
+      "attr-devotion",
+      "attr-mystery",
+      "attr-society",
+      "attr-wisdom",
+      "person-ace",
+      "person-patron",
+      "ref-all-characters",
+      "res-KNOW",
+      "res-MANA",
+      "res-MAT",
+      "res-REL",
+      "res-REN",
+      "wild-rainbow"
+    ],
+    "missing_v12": [
+      "ref-all-characters",
+      "wild-rainbow"
+    ],
+    "max_cost_slots": 10,
+    "max_production_groups": 2,
+    "capped_score_cards": 25,
+    "set_score_cards": 2,
+    "portrait_assets_verified": 0
+  },
+  "notes": [
+    "資源名・人物配色・図柄は試作比較候補であり正式採用ではない。黒の動力に稲妻、黄の資金に硬貨、社交の冠はパトロンの冠と誤認リスクがあるため会話吹き出しを対照候補とする。",
+    "得点上限と可変生産上限は省略不可。セット倍率は集合として括る。本人肖像は共通アイコンで代用しない。",
+    "表示用投影はD067の試験値と名称候補のみ。カードデータ、能力、エンジンは変更しない。"
+  ],
+  "remaining_proposals": [
+    {
+      "id": "C048",
+      "before": {
+        "name": "共同資料庫の管理人 マティナ",
+        "occupation": "資料庫管理者",
+        "given_name": "マティナ"
+      },
+      "proposal": {
+        "name": "広域共同館の備品管理長 マティナ",
+        "given_name": "マティナ",
+        "title": "広域共同館の備品管理長",
+        "occupation": "施設管理者"
+      },
+      "flavor": "各地の共同館が必要とする生活備品を一括調達し、支援拠点へ配分する。",
+      "reason": "費用9・白2・8点の大規模な生活支援事業。",
+      "performance_unchanged": true,
+      "protected": false,
+      "approval": "pending"
+    },
+    {
+      "id": "C060",
+      "before": {
+        "name": "工房連盟の代表 マルヴァ",
+        "occupation": "工芸職人組合代表",
+        "given_name": "マルヴァ"
+      },
+      "proposal": {
+        "name": "工房連盟の代表 マルヴァ",
+        "occupation": "工芸職人組合代表",
+        "given_name": "マルヴァ"
+      },
+      "flavor": "各工房の代表をまとめ、共同事業の参加者を増やす工房連盟の代表。",
+      "reason": "費用10・所属総数×1は要効率検証。保護性能を変更しない。",
+      "performance_unchanged": true,
+      "protected": true,
+      "approval": "pending"
+    },
+    {
+      "id": "C067",
+      "before": {
+        "name": "街の診療所の女医 エルザ",
+        "occupation": "医師",
+        "given_name": "エルザ"
+      },
+      "proposal": {
+        "name": "地域医療の研究医 エルザ",
+        "given_name": "エルザ",
+        "title": "地域医療の研究医",
+        "occupation": "医師"
+      },
+      "flavor": "診療所の症例を分析し、地域医療向けの術式や治療手順を研究する。",
+      "reason": "英知・緑1青1。患者ケア主担当の看護師とは役割を分ける。",
+      "performance_unchanged": true,
+      "protected": false,
+      "approval": "pending"
+    },
+    {
+      "id": "C068",
+      "before": {
+        "name": "魔導燃料の商人 サビーネ",
+        "occupation": "燃料商",
+        "given_name": "サビーネ"
+      },
+      "proposal": {
+        "name": "魔導燃料の調製技師 サビーネ",
+        "given_name": "サビーネ",
+        "title": "魔導燃料の調製技師",
+        "occupation": "燃料調製技師"
+      },
+      "flavor": "設備用の魔導燃料を調製し、安定した供給を支える。",
+      "reason": "技巧・黒1。販売より燃料加工を主活動とする。",
+      "performance_unchanged": true,
+      "protected": false,
+      "approval": "pending"
+    },
+    {
+      "id": "C085",
+      "before": {
+        "name": "魔獣晶の採取士 ニーヴ",
+        "occupation": "使い魔訓練士",
+        "given_name": "ニーヴ"
+      },
+      "proposal": {
+        "name": "魔獣晶の採取調教師 ニーヴ",
+        "given_name": "ニーヴ",
+        "title": "魔獣晶の採取調教師",
+        "occupation": "使い魔訓練士"
+      },
+      "flavor": "魔獣を訓練し、危険な晶脈から希少な結晶を回収する。",
+      "reason": "神秘・青1・エース1。訓練技術を評価する。",
+      "performance_unchanged": true,
+      "protected": false,
+      "approval": "pending"
+    },
+    {
+      "id": "C114",
+      "before": {
+        "name": "資材共同購買の主任 美織",
+        "occupation": "資材共同購買主任",
+        "given_name": "美織"
+      },
+      "proposal": {
+        "name": "共同館の生活資材調達主任 美織",
+        "given_name": "美織",
+        "title": "共同館の生活資材調達主任",
+        "occupation": "生活資材調達主任"
+      },
+      "flavor": "共同館の生活物資を共同購入し、必要な人へ均等に届ける。",
+      "reason": "献身・白3。営利取引ではなく生活支援が目的。",
+      "performance_unchanged": true,
+      "protected": false,
+      "approval": "pending"
+    },
+    {
+      "id": "C132",
+      "before": {
+        "name": "気象情報の編集者 ミスト",
+        "occupation": "気象広報員",
+        "given_name": "ミスト"
+      },
+      "proposal": {
+        "name": "気象解析の主任研究員 ミスト",
+        "given_name": "ミスト",
+        "title": "気象解析の主任研究員",
+        "occupation": "気象研究員"
+      },
+      "flavor": "希少結晶を使う観測装置の解析手法を研究し、予報精度を高める。",
+      "reason": "英知・緑1・7点・虹晶1費用。加入率は別途検証。",
+      "performance_unchanged": true,
+      "protected": false,
+      "approval": "pending"
+    },
+    {
+      "id": "C148",
+      "before": {
+        "name": "環都の結界主任 イレーネ",
+        "occupation": "都市結界保守主任",
+        "given_name": "イレーネ"
+      },
+      "proposal": {
+        "name": "環都結界設備の保守主任 イレーネ",
+        "given_name": "イレーネ",
+        "title": "環都結界設備の保守主任",
+        "occupation": "都市結界保守主任"
+      },
+      "flavor": "都市結界をインフラとして保守し、居住区全体の稼働を支える。",
+      "reason": "技巧・費用10・所属総数×1は要効率検証。保護性能を変更しない。",
+      "performance_unchanged": true,
+      "protected": true,
+      "approval": "pending"
+    },
+    {
+      "id": "C152",
+      "before": {
+        "name": "窯の動力技師 イザラ",
+        "occupation": "陶芸家",
+        "given_name": "イザラ"
+      },
+      "proposal": {
+        "name": "魔導窯の動力技師 イザラ",
+        "given_name": "イザラ",
+        "title": "魔導窯の動力技師",
+        "occupation": "窯設備技師"
+      },
+      "flavor": "陶磁器工房の魔導窯を整備し、安定した熱源を供給する。",
+      "reason": "技巧・黒1。陶芸作品の制作より設備運用を主とする。",
+      "performance_unchanged": true,
+      "protected": false,
+      "approval": "pending"
+    }
+  ],
+  "flavor_supplements": [
+    {
+      "id": "C006",
+      "flavor": "動力馬車の護衛を務め、移動に必要な魔導機関の運用も支える。",
+      "previous_reason": "女騎士の主活動は護衛。黒1は動力馬車の運用支援。",
+      "approval": "pending"
+    },
+    {
+      "id": "C007",
+      "flavor": "異なる種族の体格に合う衣装の型紙と仕立て技術を、工房仲間と共有する。",
+      "previous_reason": "服飾職人の緑2は技法・型紙の共有。技巧と生産色は別。保護ID。",
+      "approval": "pending"
+    },
+    {
+      "id": "C010",
+      "flavor": "巡回警らを通じて街の困り事を把握し、地域の相談窓口へつなぐ。",
+      "previous_reason": "警察官の地域安全支援を主活動とし黄1は地域連絡とする。",
+      "approval": "pending"
+    },
+    {
+      "id": "C013",
+      "flavor": "魔導診療の症例を集め、治療術式と希少な薬材の研究を続ける。",
+      "previous_reason": "医師を英知に分類するなら診療より医学研究・術式開発を主活動として明記。",
+      "approval": "pending"
+    },
+    {
+      "id": "C015",
+      "flavor": "夜間も開く相談窓口で、住民や工房の生活物資調達を金融面から支える。",
+      "previous_reason": "金融相談員の白1は調達支援。保護ID。",
+      "approval": "pending"
+    },
+    {
+      "id": "C022",
+      "flavor": "巡礼者に秘術による治療を施し、その術式を伝承する活動に協賛を得る。",
+      "previous_reason": "聖女は秘術治療を主活動とし看護師・医師と区別。",
+      "approval": "pending"
+    },
+    {
+      "id": "C035",
+      "flavor": "港湾設備と船の入出港を管理し、円滑な物流と交易を支える。",
+      "previous_reason": "港湾管制は技術運用が主、黄2は物流を通じた交流。保護ID。",
+      "approval": "pending"
+    },
+    {
+      "id": "C037",
+      "flavor": "港湾取引の帳簿を分析し、商会の会計知識と取引の信頼を積み上げる。",
+      "previous_reason": "会計士の緑3は商業実務の知識。保護ID。",
+      "approval": "pending"
+    },
+    {
+      "id": "C042",
+      "flavor": "医療用魔導機器の研究を率い、研究助成を受けて治療技術を発展させる。",
+      "previous_reason": "魔導医工学研究・パトロン獲得は研究助成で説明。",
+      "approval": "pending"
+    },
+    {
+      "id": "C043",
+      "flavor": "夜市の照明演出を手掛け、職人と文化活動家の協業で祭典を完成させる。",
+      "previous_reason": "照明演出家は文化制作が主、技巧と社交の組得点で技術者との協業を表す。",
+      "approval": "pending"
+    },
+    {
+      "id": "C047",
+      "flavor": "異文化間の言葉と慣習を研究し、商談の専門通訳を務める。",
+      "previous_reason": "通訳士は言語知識の専門職として英知。商談の社交とは役割を区別。",
+      "approval": "pending"
+    },
+    {
+      "id": "C049",
+      "flavor": "小さな遺物館で古代の秘術資料を解説し、失われた儀礼の価値を伝える。",
+      "previous_reason": "遺物展示員は古代秘術資料の解説を主活動とし一般観光案内と区別。",
+      "approval": "pending"
+    },
+    {
+      "id": "C062",
+      "flavor": "地域の事件を調べる鑑識担当として、捜査に必要な専門知識を蓄積する。",
+      "previous_reason": "鑑識は英知にも見えるが地域安全の職務が主活動。緑1を鑑識知識とする。",
+      "approval": "pending"
+    },
+    {
+      "id": "C063",
+      "flavor": "商会の連絡調整と備品手配を担当し、日々の業務を滞りなく進める。",
+      "previous_reason": "秘書の白1は社交職の業務支援。",
+      "approval": "pending"
+    },
+    {
+      "id": "C065",
+      "flavor": "夜晶を用いた撮影で、街の夜景や文化を記録する。",
+      "previous_reason": "魔導写真家は文化記録を主活動とし青1は希少な撮影素材。",
+      "approval": "pending"
+    },
+    {
+      "id": "C066",
+      "flavor": "星を観測し、得られた情報を公開して各地の観測者との交流を広げる。",
+      "previous_reason": "天文観測員の黄1は観測情報の公開・交流。保護ID。",
+      "approval": "pending"
+    },
+    {
+      "id": "C075",
+      "flavor": "魔導屋敷の設備を日々維持し、その働きによって支援者との信頼を築く。",
+      "previous_reason": "魔導屋敷の維持管理で黒1、主人からの支援をパトロン獲得と説明。",
+      "approval": "pending"
+    },
+    {
+      "id": "C079",
+      "flavor": "旅客の案内と安全を担当し、地域間の交流を支える。",
+      "previous_reason": "鉄道乗務員は交通案内・生活支援を主活動とし黄1は旅客交流。",
+      "approval": "pending"
+    },
+    {
+      "id": "C083",
+      "flavor": "療養院で秘術による治癒を施し、伝承された治療法を守る。",
+      "previous_reason": "療養院の聖女は宗教的・魔法的治癒を主活動にする。",
+      "approval": "pending"
+    },
+    {
+      "id": "C087",
+      "flavor": "研究室の連絡や資料の整理を担当し、研究者同士の情報交換を支える。",
+      "previous_reason": "研究室秘書は研究者と異なり連絡調整を主とする。",
+      "approval": "pending"
+    },
+    {
+      "id": "C109",
+      "flavor": "市場で調達した食材を共同給食に活かし、生活支援の輪を広げる。",
+      "previous_reason": "献身倍率は調理・給食の支援網を参照。市場販売を主活動にしない。",
+      "approval": "pending"
+    },
+    {
+      "id": "C110",
+      "flavor": "晶脈を貫く鉄道の開発を統括し、開削時に回収した希少結晶を供給する。",
+      "previous_reason": "鉄道開発が青3と虹晶を供給する理由を晶脈の開削・回収技術で説明。",
+      "approval": "pending"
+    },
+    {
+      "id": "C113",
+      "flavor": "港町の大厨房を取り仕切り、熟練料理人との連携で食事を提供する。",
+      "previous_reason": "料理長の技能連携でエース獲得。固定6点との関係を説明。",
+      "approval": "pending"
+    },
+    {
+      "id": "C123",
+      "flavor": "鉱脈の地質を調査し、建材となる鉱石と希少な研究試料を回収する。",
+      "previous_reason": "地質調査員の白2青1は調査で得る資材と希少試料。",
+      "approval": "pending"
+    },
+    {
+      "id": "C125",
+      "flavor": "街の暮らしを写真に残し、撮影・現像用の機材を整えて記録活動を続ける。",
+      "previous_reason": "地域記録写真家の黒2は撮影機材・現像技術の供給。保護ID。",
+      "approval": "pending"
+    },
+    {
+      "id": "C126",
+      "flavor": "精霊語の意味を解析し、誤解のない契約を結べるように専門知識を提供する。",
+      "previous_reason": "調停士は精霊語解析を主活動とし、社交とは区別。",
+      "approval": "pending"
+    },
+    {
+      "id": "C129",
+      "flavor": "秘境探索隊の記録を統括し、精鋭隊員の協力で希少な星晶を回収する。",
+      "previous_reason": "探査記録主任は研究より秘境探索が主。エース1費用は探査隊員の協力。",
+      "approval": "pending"
+    },
+    {
+      "id": "C131",
+      "flavor": "都市の時計塔を復元する事業を率い、修復用資材の調達も担当する。",
+      "previous_reason": "費用9・白2・8点は都市時計塔の大規模復元事業として説明。",
+      "approval": "pending"
+    },
+    {
+      "id": "C133",
+      "flavor": "遺跡近くの宿を営み、探索隊の拠点として熟練者との協力関係を築く。",
+      "previous_reason": "宿の女主人がエース2を獲得する理由を探索隊支援・専門人材への協力にする。",
+      "approval": "pending"
+    },
+    {
+      "id": "C146",
+      "flavor": "観測網の資金調達・運営・情報配信を統括し、地域間の事業をまとめる。",
+      "previous_reason": "気象観測事業総監は観測研究そのものではなく事業運営が主。",
+      "approval": "pending"
+    },
+    {
+      "id": "C150",
+      "flavor": "臨床研究に参加する患者のケアを担当し、長期の医療支援を実現する。",
+      "previous_reason": "臨床研究ではなく患者ケアを主活動に固定し、研究担当医師との境界を明示。",
+      "approval": "pending"
+    },
+    {
+      "id": "C165",
+      "flavor": "市場の動向を統計的に分析し、商会へ調査結果と知見を提供する。",
+      "previous_reason": "市場分析員は商業そのものではなく統計分析が主活動。",
+      "approval": "pending"
+    },
+    {
+      "id": "C172",
+      "flavor": "使用済み薬材を再生加工し、工房向け素材と希少成分を供給する。",
+      "previous_reason": "薬材再生は医療支援と区別し製造・再生加工を主活動とする。",
+      "approval": "pending"
+    },
+    {
+      "id": "C177",
+      "flavor": "晶材の輸送設備を運用し、工房へ安定して素材と希少結晶を届ける。",
+      "previous_reason": "輸送補給と技巧の関係は晶材輸送設備運用を主活動にする。",
+      "approval": "pending"
+    },
+    {
+      "id": "C188",
+      "flavor": "聖典に記された秘術を失わないよう、古文書の修復と伝承を担う。",
+      "previous_reason": "聖女の古文書修復は聖典・秘術の継承に限定し一般司書と区別。",
+      "approval": "pending"
+    },
+    {
+      "id": "C192",
+      "flavor": "工房への資金支援を統括し、技術者の事業成果を自身の評価につなげる。",
+      "previous_reason": "産業金融家の技巧倍率は工房支援への投資成果として整合。",
+      "approval": "pending"
+    }
+  ],
+  "display_projection": [
+    {
+      "id": "C001",
+      "art_id": "A001",
+      "display_name": "遺物庫の巫女 澄香",
+      "occupation": "巫女",
+      "given_name": "澄香",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A001",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C002",
+      "art_id": "A002",
+      "display_name": "晶薬の魔女 リネット",
+      "occupation": "魔女",
+      "given_name": "リネット",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A002",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C003",
+      "art_id": "A003",
+      "display_name": "思い出の時計職人 ミレナ",
+      "occupation": "時計修理職人",
+      "given_name": "ミレナ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A003",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C004",
+      "art_id": "A004",
+      "display_name": "灯りの魔導職人 フィーネ",
+      "occupation": "魔導灯修理職人",
+      "given_name": "フィーネ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A004",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C005",
+      "art_id": "A005",
+      "display_name": "備品係のメイド こよみ",
+      "occupation": "メイド",
+      "given_name": "こよみ",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A005",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C006",
+      "art_id": "A006",
+      "display_name": "動力馬車の騎士 アストラ",
+      "occupation": "女騎士",
+      "given_name": "アストラ",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A006",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C007",
+      "art_id": "A007",
+      "display_name": "異種族の仕立師 紬希",
+      "occupation": "織物・服飾職人",
+      "given_name": "紬希",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A007",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C008",
+      "art_id": "A008",
+      "display_name": "灯術の魔女 メルヴィ",
+      "occupation": "魔女",
+      "given_name": "メルヴィ",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A008",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C009",
+      "art_id": "A009",
+      "display_name": "発掘現場の修復士 セイラ",
+      "occupation": "遺構修復士",
+      "given_name": "セイラ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A009",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C010",
+      "art_id": "A010",
+      "display_name": "巡回警らの警察官 夏帆",
+      "occupation": "女性警察官",
+      "given_name": "夏帆",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A010",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C011",
+      "art_id": "A011",
+      "display_name": "風車の魔導技師 風音",
+      "occupation": "風力魔導技師",
+      "given_name": "風音",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A011",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C012",
+      "art_id": "A012",
+      "display_name": "工房写真の記録士 璃子",
+      "occupation": "写真家",
+      "given_name": "璃子",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A012",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C013",
+      "art_id": "A013",
+      "display_name": "魔導診療の女医 ラミア",
+      "occupation": "医師",
+      "given_name": "ラミア",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A013",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C014",
+      "art_id": "A014",
+      "display_name": "古層の測量士 澪那",
+      "occupation": "考古遺跡測量士",
+      "given_name": "澪那",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A014",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C015",
+      "art_id": "A015",
+      "display_name": "夜の融資相談員 ベルナ",
+      "occupation": "地域金融相談員",
+      "given_name": "ベルナ",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A015",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C016",
+      "art_id": "A016",
+      "display_name": "交易商会の秘書 オルネ",
+      "occupation": "秘書",
+      "given_name": "オルネ",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A016",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REL",
+      "production": [
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C017",
+      "art_id": "A017",
+      "display_name": "数理教室の先生 史織",
+      "occupation": "教師",
+      "given_name": "史織",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A017",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C018",
+      "art_id": "A018",
+      "display_name": "魔導救急のナース ミーナ",
+      "occupation": "看護師",
+      "given_name": "ミーナ",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A018",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C019",
+      "art_id": "A019",
+      "display_name": "街角の受付嬢 杏奈",
+      "occupation": "受付係",
+      "given_name": "杏奈",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A019",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C020",
+      "art_id": "A020",
+      "display_name": "魔導時計の修理士 メリッサ",
+      "occupation": "時計職人",
+      "given_name": "メリッサ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A020",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C021",
+      "art_id": "A021",
+      "display_name": "朝風のラジオ娘 陽菜乃",
+      "occupation": "地域ラジオ司会者",
+      "given_name": "陽菜乃",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A021",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 1
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C022",
+      "art_id": "A022",
+      "display_name": "巡礼診療の聖女 聖良",
+      "occupation": "聖女",
+      "given_name": "聖良",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A022",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 1
+      },
+      "join_reward": {
+        "icon": "person-patron",
+        "n": 1
+      }
+    },
+    {
+      "id": "C023",
+      "art_id": "A023",
+      "display_name": "診療所のナース 紗良",
+      "occupation": "看護師",
+      "given_name": "紗良",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A023",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 1
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C024",
+      "art_id": "A024",
+      "display_name": "演劇教室の先生 芹奈",
+      "occupation": "教師",
+      "given_name": "芹奈",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A024",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 1
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C025",
+      "art_id": "A025",
+      "display_name": "循環資材工場の主任 ブリナ",
+      "occupation": "資材工場長",
+      "given_name": "ブリナ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A025",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C026",
+      "art_id": "A026",
+      "display_name": "晶器量産の工房長 陶子",
+      "occupation": "陶磁魔導具工房長",
+      "given_name": "陶子",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A026",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        },
+        {
+          "icon": "person-ace",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C027",
+      "art_id": "A027",
+      "display_name": "共同館の備品管理長 瑠羽",
+      "occupation": "施設管理者",
+      "given_name": "瑠羽",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A027",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 3
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C028",
+      "art_id": "A028",
+      "display_name": "星晶祭壇の巫女 ルチアナ",
+      "occupation": "巫女",
+      "given_name": "ルチアナ",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A028",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REL",
+      "production": [
+        {
+          "icon": "res-REL",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C029",
+      "art_id": "A029",
+      "display_name": "空路食堂の料理長 ルディア",
+      "occupation": "料理人",
+      "given_name": "ルディア",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A029",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 3
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C030",
+      "art_id": "A030",
+      "display_name": "大魔導炉の開発主任 ラウネ",
+      "occupation": "魔導炉開発者",
+      "given_name": "ラウネ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A030",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-REL",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 3
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C031",
+      "art_id": "A031",
+      "display_name": "旅団の家政婦 フェルネ",
+      "occupation": "家政婦",
+      "given_name": "フェルネ",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A031",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 3
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C032",
+      "art_id": "A032",
+      "display_name": "晶炉の研究技師 ネリア",
+      "occupation": "結晶研究者",
+      "given_name": "ネリア",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A032",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C033",
+      "art_id": "A033",
+      "display_name": "夜晶の鑑定士 セラフィナ",
+      "occupation": "魔導結晶鑑定士",
+      "given_name": "セラフィナ",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A033",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 3
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REL",
+      "production": [
+        {
+          "icon": "res-REL",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C034",
+      "art_id": "A034",
+      "display_name": "晶灯製造所の工房長 灯里",
+      "occupation": "魔導灯製造工房長",
+      "given_name": "灯里",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A034",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C035",
+      "art_id": "A035",
+      "display_name": "港湾管制官 ノアリス",
+      "occupation": "港湾物流管制官",
+      "given_name": "ノアリス",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A035",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 2
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C036",
+      "art_id": "A036",
+      "display_name": "始発の機関技師 エルネ",
+      "occupation": "魔導交通機関技師",
+      "given_name": "エルネ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A036",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 2
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C037",
+      "art_id": "A037",
+      "display_name": "潮路の会計士 ナミエ",
+      "occupation": "港湾会計士",
+      "given_name": "ナミエ",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A037",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        },
+        {
+          "icon": "res-REL",
+          "n": 3
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 3
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 4
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C038",
+      "art_id": "A038",
+      "display_name": "魔導護衛隊の騎士 エリネ",
+      "occupation": "女騎士",
+      "given_name": "エリネ",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A038",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 3
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 2
+      },
+      "join_reward": {
+        "icon": "person-ace",
+        "n": 1
+      }
+    },
+    {
+      "id": "C039",
+      "art_id": "A039",
+      "display_name": "航路研究所の主任技師 マリス",
+      "occupation": "航路研究技師",
+      "given_name": "マリス",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A039",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 3
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-REL",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 3
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 3
+      },
+      "join_reward": {
+        "icon": "res-KNOW",
+        "n": 1
+      }
+    },
+    {
+      "id": "C040",
+      "art_id": "A040",
+      "display_name": "環状物流網の整備総監 紗綾",
+      "occupation": "物流網整備総監",
+      "given_name": "紗綾",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A040",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        },
+        {
+          "icon": "person-patron",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 3
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 4
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C041",
+      "art_id": "A041",
+      "display_name": "時報放送の人気司会者 千歳",
+      "occupation": "司会者",
+      "given_name": "千歳",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A041",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-KNOW",
+          "n": 4
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 3
+      },
+      "join_reward": {
+        "icon": "res-REN",
+        "n": 1
+      }
+    },
+    {
+      "id": "C042",
+      "art_id": "A042",
+      "display_name": "魔導医工学の女医 佳乃",
+      "occupation": "医師",
+      "given_name": "佳乃",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A042",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 2
+      },
+      "join_reward": {
+        "icon": "person-patron",
+        "n": 1
+      }
+    },
+    {
+      "id": "C043",
+      "art_id": "A043",
+      "display_name": "夜市の照明演出家 莉央",
+      "occupation": "照明演出家",
+      "given_name": "莉央",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A043",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "set_multiplier",
+        "refs": [
+          "attr-society",
+          "attr-craft"
+        ],
+        "per": 5,
+        "cap": 8
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C044",
+      "art_id": "A044",
+      "display_name": "古文書の解読士 アリゼ",
+      "occupation": "古文書解読士",
+      "given_name": "アリゼ",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A044",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REL",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "multiplier",
+        "refs": [
+          "attr-wisdom"
+        ],
+        "per": 2,
+        "cap": 7
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C045",
+      "art_id": "A045",
+      "display_name": "翼の園の先生 アメリア",
+      "occupation": "保育士",
+      "given_name": "アメリア",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A045",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 3
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REL",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 5
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C046",
+      "art_id": "A046",
+      "display_name": "街史写真の編纂者 望実",
+      "occupation": "写真家",
+      "given_name": "望実",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A046",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "multiplier",
+        "refs": [
+          "attr-society"
+        ],
+        "per": 3,
+        "cap": 8
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C047",
+      "art_id": "A047",
+      "display_name": "異文化商談の通訳士 アリシア",
+      "occupation": "通訳士",
+      "given_name": "アリシア",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A047",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 3
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 6
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C048",
+      "art_id": "A048",
+      "display_name": "広域共同館の備品管理長 マティナ",
+      "occupation": "施設管理者",
+      "given_name": "マティナ",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A048",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 3
+        },
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 3
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 8
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C049",
+      "art_id": "A049",
+      "display_name": "小さな遺物館の案内人 穂乃",
+      "occupation": "遺物展示員",
+      "given_name": "穂乃",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A049",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-REL",
+          "n": 4
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 6
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C050",
+      "art_id": "A050",
+      "display_name": "環都大劇場の座長 ロゼッタ",
+      "occupation": "劇場座長",
+      "given_name": "ロゼッタ",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A050",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 4
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "multiplier",
+        "refs": [
+          "person-patron"
+        ],
+        "per": 4,
+        "cap": 28
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C051",
+      "art_id": "A051",
+      "display_name": "幻灯研究の教授 ユーネ",
+      "occupation": "教授",
+      "given_name": "ユーネ",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A051",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 3
+        },
+        {
+          "icon": "res-REN",
+          "n": 3
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "multiplier",
+        "refs": [
+          "attr-wisdom"
+        ],
+        "per": 4,
+        "cap": 26
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C052",
+      "art_id": "A052",
+      "display_name": "古層文庫の司書 ヴェリナ",
+      "occupation": "古文書司書",
+      "given_name": "ヴェリナ",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A052",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-REL",
+          "n": 5
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 8
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C053",
+      "art_id": "A053",
+      "display_name": "大航路開拓の総船長 セレナ",
+      "occupation": "船長",
+      "given_name": "セレナ",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A053",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-REN",
+          "n": 3
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "multiplier",
+        "refs": [
+          "person-ace"
+        ],
+        "per": 4,
+        "cap": 28
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C054",
+      "art_id": "A054",
+      "display_name": "使い魔航路の召喚術師 瑠璃奈",
+      "occupation": "召喚術師",
+      "given_name": "瑠璃奈",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A054",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 3
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 9
+      },
+      "join_reward": {
+        "icon": "wild-rainbow",
+        "n": 1
+      }
+    },
+    {
+      "id": "C055",
+      "art_id": "A055",
+      "display_name": "古代美術の鑑定士 エルマ",
+      "occupation": "古美術鑑定士",
+      "given_name": "エルマ",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A055",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-REL",
+          "n": 5
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 8
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C056",
+      "art_id": "A056",
+      "display_name": "秘花庭園の主宰者 フローラ",
+      "occupation": "秘花庭園主宰者",
+      "given_name": "フローラ",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A056",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-REL",
+          "n": 6
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 10
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C057",
+      "art_id": "A057",
+      "display_name": "地域医療の総看護師長 フェリカ",
+      "occupation": "看護師",
+      "given_name": "フェリカ",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A057",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "multiplier",
+        "refs": [
+          "attr-devotion"
+        ],
+        "per": 4,
+        "cap": 26
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C058",
+      "art_id": "A058",
+      "display_name": "対話の司会者 エヴァンジュ",
+      "occupation": "公共放送番組司会者",
+      "given_name": "エヴァンジュ",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A058",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 4
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REL",
+          "n": 2
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 10
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C059",
+      "art_id": "A059",
+      "display_name": "環都研究会の議長 琴葉",
+      "occupation": "研究統括者",
+      "given_name": "琴葉",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A059",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-REL",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "multiplier",
+        "refs": [
+          "attr-wisdom"
+        ],
+        "per": 4,
+        "cap": 28
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C060",
+      "art_id": "A060",
+      "display_name": "工房連盟の代表 マルヴァ",
+      "occupation": "工芸職人組合代表",
+      "given_name": "マルヴァ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A060",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 3
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 4
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "multiplier",
+        "refs": [
+          "ref-all-characters"
+        ],
+        "per": 1,
+        "cap": null
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C061",
+      "art_id": "A061",
+      "display_name": "機関実習の先生 ミリア",
+      "occupation": "教師",
+      "given_name": "ミリア",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A061",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C062",
+      "art_id": "A062",
+      "display_name": "鑑識課の警察官 怜奈",
+      "occupation": "女性警察官",
+      "given_name": "怜奈",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A062",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 1
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C063",
+      "art_id": "A063",
+      "display_name": "備品管理の秘書 佳澄",
+      "occupation": "秘書",
+      "given_name": "佳澄",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A063",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C064",
+      "art_id": "A064",
+      "display_name": "精霊語の通訳士 ルミナ",
+      "occupation": "精霊通訳士",
+      "given_name": "ルミナ",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A064",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 1
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C065",
+      "art_id": "A065",
+      "display_name": "夜晶撮影の観測士 イヴ",
+      "occupation": "魔導写真家",
+      "given_name": "イヴ",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A065",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C066",
+      "art_id": "A066",
+      "display_name": "星待ちの観測員 リシア",
+      "occupation": "天文観測員",
+      "given_name": "リシア",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A066",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C067",
+      "art_id": "A067",
+      "display_name": "地域医療の研究医 エルザ",
+      "occupation": "医師",
+      "given_name": "エルザ",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A067",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C068",
+      "art_id": "A068",
+      "display_name": "魔導燃料の調製技師 サビーネ",
+      "occupation": "燃料調製技師",
+      "given_name": "サビーネ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A068",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C069",
+      "art_id": "A069",
+      "display_name": "星晶の宝石細工師 花梨",
+      "occupation": "宝石職人",
+      "given_name": "花梨",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A069",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C070",
+      "art_id": "A070",
+      "display_name": "防災設備の消防士 セリス",
+      "occupation": "消防士",
+      "given_name": "セリス",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A070",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-KNOW",
+          "n": 3
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C071",
+      "art_id": "A071",
+      "display_name": "空路実習の先生 紗月",
+      "occupation": "教師",
+      "given_name": "紗月",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A071",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 1
+      },
+      "join_reward": {
+        "icon": "person-patron",
+        "n": 1
+      }
+    },
+    {
+      "id": "C072",
+      "art_id": "A072",
+      "display_name": "港の動力機関士 莉緒奈",
+      "occupation": "船舶機関士",
+      "given_name": "莉緒奈",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A072",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C073",
+      "art_id": "A073",
+      "display_name": "奉納晶の巫女 伊織",
+      "occupation": "巫女",
+      "given_name": "伊織",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A073",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C074",
+      "art_id": "A074",
+      "display_name": "補給隊の騎士 明莉",
+      "occupation": "女騎士",
+      "given_name": "明莉",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A074",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MANA",
+          "n": 3
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C075",
+      "art_id": "A075",
+      "display_name": "魔導屋敷のメイド 鈴乃",
+      "occupation": "メイド",
+      "given_name": "鈴乃",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A075",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": {
+        "icon": "person-patron",
+        "n": 1
+      }
+    },
+    {
+      "id": "C076",
+      "art_id": "A076",
+      "display_name": "翼ある修理士 ユリエ",
+      "occupation": "魔導具修理士",
+      "given_name": "ユリエ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A076",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 2
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C077",
+      "art_id": "A077",
+      "display_name": "晶花栽培の魔女 エミリア",
+      "occupation": "魔女",
+      "given_name": "エミリア",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A077",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C078",
+      "art_id": "A078",
+      "display_name": "研究広報の聞き手 エコラ",
+      "occupation": "科学広報員",
+      "given_name": "エコラ",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A078",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C079",
+      "art_id": "A079",
+      "display_name": "鉄道案内の乗務員 フレア",
+      "occupation": "鉄道乗務員",
+      "given_name": "フレア",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A079",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C080",
+      "art_id": "A080",
+      "display_name": "月灯の魔女 カーミラ",
+      "occupation": "魔女",
+      "given_name": "カーミラ",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A080",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C081",
+      "art_id": "A081",
+      "display_name": "魔導鉄道の整備士 茉帆",
+      "occupation": "鉄道整備士",
+      "given_name": "茉帆",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A081",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C082",
+      "art_id": "A082",
+      "display_name": "飛行具の整備士 リディア",
+      "occupation": "飛行具整備士",
+      "given_name": "リディア",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A082",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C083",
+      "art_id": "A083",
+      "display_name": "療養院の聖女 アンジェラ",
+      "occupation": "聖女",
+      "given_name": "アンジェラ",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A083",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C084",
+      "art_id": "A084",
+      "display_name": "空港案内の講習員 ルシェ",
+      "occupation": "空路案内講習員",
+      "given_name": "ルシェ",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A084",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 1
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C085",
+      "art_id": "A085",
+      "display_name": "魔獣晶の採取調教師 ニーヴ",
+      "occupation": "使い魔訓練士",
+      "given_name": "ニーヴ",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A085",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": {
+        "icon": "person-ace",
+        "n": 1
+      }
+    },
+    {
+      "id": "C086",
+      "art_id": "A086",
+      "display_name": "動力織機の職人 セイネ",
+      "occupation": "織物職人",
+      "given_name": "セイネ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A086",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C087",
+      "art_id": "A087",
+      "display_name": "研究室の秘書 シルヴィ",
+      "occupation": "秘書",
+      "given_name": "シルヴィ",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A087",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 1
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C088",
+      "art_id": "A088",
+      "display_name": "魔導消防隊の機関員 梢",
+      "occupation": "消防士",
+      "given_name": "梢",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A088",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C089",
+      "art_id": "A089",
+      "display_name": "夜会のバニーガール リリカ",
+      "occupation": "バニーガール",
+      "given_name": "リリカ",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A089",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C090",
+      "art_id": "A090",
+      "display_name": "時計技術の講師 時雨",
+      "occupation": "技術講師",
+      "given_name": "時雨",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A090",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C091",
+      "art_id": "A091",
+      "display_name": "舞台装置の技師 エルナ",
+      "occupation": "舞台技師",
+      "given_name": "エルナ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A091",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C092",
+      "art_id": "A092",
+      "display_name": "劇場のバニーガール 桃香",
+      "occupation": "バニーガール",
+      "given_name": "桃香",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A092",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": {
+        "icon": "person-patron",
+        "n": 1
+      }
+    },
+    {
+      "id": "C093",
+      "art_id": "A093",
+      "display_name": "衣装室のメイド ローネ",
+      "occupation": "メイド",
+      "given_name": "ローネ",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A093",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C094",
+      "art_id": "A094",
+      "display_name": "修理店の受付嬢 ユリア",
+      "occupation": "受付係",
+      "given_name": "ユリア",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A094",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REL",
+      "production": [
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C095",
+      "art_id": "A095",
+      "display_name": "旅館の備品係 小夜",
+      "occupation": "宿泊施設管理員",
+      "given_name": "小夜",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A095",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C096",
+      "art_id": "A096",
+      "display_name": "共同館の営繕係 マリベル",
+      "occupation": "施設管理者",
+      "given_name": "マリベル",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A096",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C097",
+      "art_id": "A097",
+      "display_name": "晶鉱選別所の主任技師 ガーネ",
+      "occupation": "晶鉱選別技師",
+      "given_name": "ガーネ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A097",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C098",
+      "art_id": "A098",
+      "display_name": "星図解析官 オルカ",
+      "occupation": "観測データ研究員",
+      "given_name": "オルカ",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A098",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 4
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-REL",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 3
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 4
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C099",
+      "art_id": "A099",
+      "display_name": "共鳴研究の主任 理緒",
+      "occupation": "共鳴研究者",
+      "given_name": "理緒",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A099",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [],
+      "variable_production": {
+        "ref": "attr-wisdom",
+        "output": "res-KNOW",
+        "per": 1,
+        "cap": 4
+      },
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C100",
+      "art_id": "A100",
+      "display_name": "巡礼宿の女将 ソレイユ",
+      "occupation": "旅館経営者",
+      "given_name": "ソレイユ",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A100",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C101",
+      "art_id": "A101",
+      "display_name": "信用組合の秘書 ロザリン",
+      "occupation": "秘書",
+      "given_name": "ロザリン",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A101",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 1
+      },
+      "join_reward": {
+        "icon": "person-patron",
+        "n": 1
+      }
+    },
+    {
+      "id": "C102",
+      "art_id": "A102",
+      "display_name": "鉱業商会の専属広報モデル 志帆",
+      "occupation": "モデル",
+      "given_name": "志帆",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A102",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        },
+        {
+          "icon": "person-patron",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-REN",
+          "n": 3
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C103",
+      "art_id": "A103",
+      "display_name": "地域福祉の相談員 悠里",
+      "occupation": "福祉相談員",
+      "given_name": "悠里",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A103",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "multiplier",
+        "refs": [
+          "attr-devotion"
+        ],
+        "per": 3,
+        "cap": 9
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C104",
+      "art_id": "A104",
+      "display_name": "動力橋の設計士 エルミナ",
+      "occupation": "橋梁技師",
+      "given_name": "エルミナ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A104",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 1
+      },
+      "join_reward": {
+        "icon": "person-ace",
+        "n": 1
+      }
+    },
+    {
+      "id": "C105",
+      "art_id": "A105",
+      "display_name": "魔導装備の騎士 カリナ",
+      "occupation": "女騎士",
+      "given_name": "カリナ",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A105",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 3
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-REL",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 2
+      },
+      "join_reward": {
+        "icon": "person-ace",
+        "n": 1
+      }
+    },
+    {
+      "id": "C106",
+      "art_id": "A106",
+      "display_name": "空路観光の旅行代理人 碧乃",
+      "occupation": "旅行代理人",
+      "given_name": "碧乃",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A106",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-REN",
+          "n": 3
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-REN",
+          "n": 3
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C107",
+      "art_id": "A107",
+      "display_name": "工房網の設計者 アニカ",
+      "occupation": "生産網設計者",
+      "given_name": "アニカ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A107",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 3
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [],
+      "variable_production": {
+        "ref": "attr-craft",
+        "output": "res-MAT",
+        "per": 1,
+        "cap": 4
+      },
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C108",
+      "art_id": "A108",
+      "display_name": "星灯ラウンジのバニーガール ミモザ",
+      "occupation": "バニーガール",
+      "given_name": "ミモザ",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A108",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 1
+      },
+      "join_reward": {
+        "icon": "person-patron",
+        "n": 1
+      }
+    },
+    {
+      "id": "C109",
+      "art_id": "A109",
+      "display_name": "食材市場の料理人 菜月",
+      "occupation": "料理人",
+      "given_name": "菜月",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A109",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "multiplier",
+        "refs": [
+          "attr-devotion"
+        ],
+        "per": 3,
+        "cap": 9
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C110",
+      "art_id": "A110",
+      "display_name": "晶脈鉄道の開発総監 アルネ",
+      "occupation": "晶脈鉄道開発総監",
+      "given_name": "アルネ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A110",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-REL",
+          "n": 3
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 2
+      },
+      "join_reward": {
+        "icon": "wild-rainbow",
+        "n": 1
+      }
+    },
+    {
+      "id": "C111",
+      "art_id": "A111",
+      "display_name": "礼装の仕立師 綾乃",
+      "occupation": "仕立師",
+      "given_name": "綾乃",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A111",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 3
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "multiplier",
+        "refs": [
+          "attr-craft"
+        ],
+        "per": 3,
+        "cap": 8
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C112",
+      "art_id": "A112",
+      "display_name": "巡回劇団の歌姫 リラ",
+      "occupation": "歌姫",
+      "given_name": "リラ",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A112",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-REN",
+          "n": 3
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C113",
+      "art_id": "A113",
+      "display_name": "港町の女性料理長 アガタ",
+      "occupation": "料理人",
+      "given_name": "アガタ",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A113",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 6
+      },
+      "join_reward": {
+        "icon": "person-ace",
+        "n": 1
+      }
+    },
+    {
+      "id": "C114",
+      "art_id": "A114",
+      "display_name": "共同館の生活資材調達主任 美織",
+      "occupation": "生活資材調達主任",
+      "given_name": "美織",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A114",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 3
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C115",
+      "art_id": "A115",
+      "display_name": "薬草園の薬剤師 ハルネ",
+      "occupation": "薬剤師",
+      "given_name": "ハルネ",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A115",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C116",
+      "art_id": "A116",
+      "display_name": "魔導機関の設計士 ティア",
+      "occupation": "機関設計士",
+      "given_name": "ティア",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A116",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 2
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "multiplier",
+        "refs": [
+          "attr-craft"
+        ],
+        "per": 1,
+        "cap": 5
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C117",
+      "art_id": "A117",
+      "display_name": "繊維農園の園芸家 イリス",
+      "occupation": "園芸家",
+      "given_name": "イリス",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A117",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C118",
+      "art_id": "A118",
+      "display_name": "遺跡観光事業の統括者 エルシア",
+      "occupation": "遺跡観光事業統括者",
+      "given_name": "エルシア",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A118",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-REN",
+          "n": 3
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 3
+      },
+      "join_reward": {
+        "icon": "person-patron",
+        "n": 1
+      }
+    },
+    {
+      "id": "C119",
+      "art_id": "A119",
+      "display_name": "空路の魔導探査士 ルフナ",
+      "occupation": "飛行探査士",
+      "given_name": "ルフナ",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A119",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C120",
+      "art_id": "A120",
+      "display_name": "街路灯の整備主任 ラナ",
+      "occupation": "魔導設備整備士",
+      "given_name": "ラナ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A120",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "multiplier",
+        "refs": [
+          "attr-craft"
+        ],
+        "per": 1,
+        "cap": 4
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C121",
+      "art_id": "A121",
+      "display_name": "幻装工房の量産主任 ネヴァ",
+      "occupation": "幻装工房量産主任",
+      "given_name": "ネヴァ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A121",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 3
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 3
+      },
+      "join_reward": {
+        "icon": "person-ace",
+        "n": 1
+      }
+    },
+    {
+      "id": "C122",
+      "art_id": "A122",
+      "display_name": "晶灯工房の錬金術師 セフィ",
+      "occupation": "錬金術師",
+      "given_name": "セフィ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A122",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C123",
+      "art_id": "A123",
+      "display_name": "鉱脈調査の主任 ドリア",
+      "occupation": "地質調査員",
+      "given_name": "ドリア",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A123",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C124",
+      "art_id": "A124",
+      "display_name": "共同食材庫の料理長 奏恵",
+      "occupation": "料理人",
+      "given_name": "奏恵",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A124",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 3
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C125",
+      "art_id": "A125",
+      "display_name": "街角を追う写真家 シエル",
+      "occupation": "地域記録写真家",
+      "given_name": "シエル",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A125",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REL",
+          "n": 2
+        }
+      ],
+      "recycle": "res-REL",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 2
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C126",
+      "art_id": "A126",
+      "display_name": "精霊契約の調停士 セレネ",
+      "occupation": "精霊通訳士",
+      "given_name": "セレネ",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A126",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "multiplier",
+        "refs": [
+          "attr-wisdom"
+        ],
+        "per": 3,
+        "cap": 8
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C127",
+      "art_id": "A127",
+      "display_name": "百花市の花屋 花澄",
+      "occupation": "花屋",
+      "given_name": "花澄",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A127",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-REN",
+          "n": 3
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-REN",
+          "n": 3
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C128",
+      "art_id": "A128",
+      "display_name": "交易夜会のバニーガール ルージュ",
+      "occupation": "バニーガール",
+      "given_name": "ルージュ",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A128",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 5
+      },
+      "join_reward": {
+        "icon": "person-patron",
+        "n": 1
+      }
+    },
+    {
+      "id": "C129",
+      "art_id": "A129",
+      "display_name": "星晶探査隊の記録主任 リュネ",
+      "occupation": "星晶探査記録主任",
+      "given_name": "リュネ",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A129",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        },
+        {
+          "icon": "person-ace",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-REL",
+          "n": 3
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 4
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C130",
+      "art_id": "A130",
+      "display_name": "古層文化の継承者 ヴァリス",
+      "occupation": "文化遺産継承者",
+      "given_name": "ヴァリス",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A130",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        },
+        {
+          "icon": "res-REL",
+          "n": 2
+        },
+        {
+          "icon": "wild-rainbow",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "multiplier",
+        "refs": [
+          "attr-mystery"
+        ],
+        "per": 4,
+        "cap": 28
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C131",
+      "art_id": "A131",
+      "display_name": "時計塔の修復職人 ラフィ",
+      "occupation": "時計職人",
+      "given_name": "ラフィ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A131",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 3
+        },
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 3
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 8
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C132",
+      "art_id": "A132",
+      "display_name": "気象解析の主任研究員 ミスト",
+      "occupation": "気象研究員",
+      "given_name": "ミスト",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A132",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        },
+        {
+          "icon": "wild-rainbow",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 7
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C133",
+      "art_id": "A133",
+      "display_name": "遺跡宿の女主人 リュカ",
+      "occupation": "遺産宿経営者",
+      "given_name": "リュカ",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A133",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 6
+      },
+      "join_reward": {
+        "icon": "person-ace",
+        "n": 2
+      }
+    },
+    {
+      "id": "C134",
+      "art_id": "A134",
+      "display_name": "幻樹の守護女王 シェリカ",
+      "occupation": "守護女王",
+      "given_name": "シェリカ",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A134",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-REL",
+          "n": 4
+        },
+        {
+          "icon": "person-ace",
+          "n": 2
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 12
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C135",
+      "art_id": "A135",
+      "display_name": "秘宝劇場の芸術監督 レイナ",
+      "occupation": "劇場芸術監督",
+      "given_name": "レイナ",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A135",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-REL",
+          "n": 6
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 10
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C136",
+      "art_id": "A136",
+      "display_name": "天空祭の巫女 天音",
+      "occupation": "巫女",
+      "given_name": "天音",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A136",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-REL",
+          "n": 5
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 8
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C137",
+      "art_id": "A137",
+      "display_name": "古船探索の女船長 ドラセナ",
+      "occupation": "船長",
+      "given_name": "ドラセナ",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A137",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-REL",
+          "n": 4
+        }
+      ],
+      "recycle": "res-REL",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 6
+      },
+      "join_reward": {
+        "icon": "person-patron",
+        "n": 2
+      }
+    },
+    {
+      "id": "C138",
+      "art_id": "A138",
+      "display_name": "百年種子庫の学者 若葉",
+      "occupation": "植物保存研究者",
+      "given_name": "若葉",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A138",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 3
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 11
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C139",
+      "art_id": "A139",
+      "display_name": "地域予報の気象士 雫",
+      "occupation": "気象研究員",
+      "given_name": "雫",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A139",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 3
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 7
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C140",
+      "art_id": "A140",
+      "display_name": "星門を開く冒険者 遥香",
+      "occupation": "冒険者",
+      "given_name": "遥香",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A140",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-REL",
+          "n": 6
+        }
+      ],
+      "recycle": "res-REL",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 12
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C141",
+      "art_id": "A141",
+      "display_name": "千年結界の守護巫女 紫苑",
+      "occupation": "巫女",
+      "given_name": "紫苑",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A141",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-REL",
+          "n": 6
+        },
+        {
+          "icon": "wild-rainbow",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 12
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C142",
+      "art_id": "A142",
+      "display_name": "環都大放送の制作総監 ノエリア",
+      "occupation": "公共放送制作総監",
+      "given_name": "ノエリア",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A142",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 5
+        },
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "set_multiplier",
+        "refs": [
+          "attr-devotion",
+          "attr-craft",
+          "attr-wisdom",
+          "attr-society",
+          "attr-mystery"
+        ],
+        "per": 15,
+        "cap": 28
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C143",
+      "art_id": "A143",
+      "display_name": "都市事業の総監 レナータ",
+      "occupation": "事業統括者",
+      "given_name": "レナータ",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A143",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        },
+        {
+          "icon": "res-REN",
+          "n": 3
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "multiplier",
+        "refs": [
+          "attr-society"
+        ],
+        "per": 4,
+        "cap": 28
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C144",
+      "art_id": "A144",
+      "display_name": "潮風の宿の女将 カトレア",
+      "occupation": "旅館経営者",
+      "given_name": "カトレア",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A144",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 5
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 10
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C145",
+      "art_id": "A145",
+      "display_name": "星晶鉱脈の女探検家 ドリュア",
+      "occupation": "探検家",
+      "given_name": "ドリュア",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A145",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-REL",
+          "n": 6
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 8
+      },
+      "join_reward": {
+        "icon": "wild-rainbow",
+        "n": 1
+      }
+    },
+    {
+      "id": "C146",
+      "art_id": "A146",
+      "display_name": "気象観測網の事業総監 ヴェスナ",
+      "occupation": "気象観測事業総監",
+      "given_name": "ヴェスナ",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A146",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 3
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 10
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C147",
+      "art_id": "A147",
+      "display_name": "万国博覧会の主宰者 瑛美",
+      "occupation": "博覧会主宰者",
+      "given_name": "瑛美",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A147",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 3
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 3
+        },
+        {
+          "icon": "person-patron",
+          "n": 2
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "multiplier",
+        "refs": [
+          "attr-society"
+        ],
+        "per": 4,
+        "cap": 26
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C148",
+      "art_id": "A148",
+      "display_name": "環都結界設備の保守主任 イレーネ",
+      "occupation": "都市結界保守主任",
+      "given_name": "イレーネ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A148",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 3
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "multiplier",
+        "refs": [
+          "ref-all-characters"
+        ],
+        "per": 1,
+        "cap": null
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C149",
+      "art_id": "A149",
+      "display_name": "大交易航路の商会長 ゼルダ",
+      "occupation": "交易商会長",
+      "given_name": "ゼルダ",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A149",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        },
+        {
+          "icon": "person-patron",
+          "n": 2
+        }
+      ],
+      "recycle": "res-REL",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 12
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C150",
+      "art_id": "A150",
+      "display_name": "臨床研究の看護師 美澄",
+      "occupation": "看護師",
+      "given_name": "美澄",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A150",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 3
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 10
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C151",
+      "art_id": "A151",
+      "display_name": "橋材の修繕士 有紗",
+      "occupation": "橋梁技師",
+      "given_name": "有紗",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A151",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": {
+        "icon": "person-ace",
+        "n": 1
+      }
+    },
+    {
+      "id": "C152",
+      "art_id": "A152",
+      "display_name": "魔導窯の動力技師 イザラ",
+      "occupation": "窯設備技師",
+      "given_name": "イザラ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A152",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C153",
+      "art_id": "A153",
+      "display_name": "建材回収の建築士 琴音",
+      "occupation": "建築士",
+      "given_name": "琴音",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A153",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C154",
+      "art_id": "A154",
+      "display_name": "星晶の観測員 ソフィア",
+      "occupation": "天文観測員",
+      "given_name": "ソフィア",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A154",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C155",
+      "art_id": "A155",
+      "display_name": "晶石店の鑑定士 実花",
+      "occupation": "晶石鑑定士",
+      "given_name": "実花",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A155",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-REL",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 1
+      },
+      "join_reward": {
+        "icon": "person-ace",
+        "n": 1
+      }
+    },
+    {
+      "id": "C156",
+      "art_id": "A156",
+      "display_name": "街角の花屋 メリア",
+      "occupation": "花屋",
+      "given_name": "メリア",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A156",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C157",
+      "art_id": "A157",
+      "display_name": "魔導厨房の料理人 燈子",
+      "occupation": "料理人",
+      "given_name": "燈子",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A157",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C158",
+      "art_id": "A158",
+      "display_name": "魔導具店の販売員 シェナ",
+      "occupation": "販売員",
+      "given_name": "シェナ",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A158",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REL",
+      "production": [
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C159",
+      "art_id": "A159",
+      "display_name": "晶石工房の技師 マルネ",
+      "occupation": "晶石工房技師",
+      "given_name": "マルネ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A159",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C160",
+      "art_id": "A160",
+      "display_name": "食器庫の家政婦 紬乃",
+      "occupation": "家政婦",
+      "given_name": "紬乃",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A160",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C161",
+      "art_id": "A161",
+      "display_name": "駅の動力管理員 ユニカ",
+      "occupation": "交通設備管理員",
+      "given_name": "ユニカ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A161",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C162",
+      "art_id": "A162",
+      "display_name": "薬草園の植物学者 芽衣",
+      "occupation": "植物学者",
+      "given_name": "芽衣",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A162",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C163",
+      "art_id": "A163",
+      "display_name": "共同館のメイド 日和",
+      "occupation": "メイド",
+      "given_name": "日和",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A163",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C164",
+      "art_id": "A164",
+      "display_name": "衣装係のメイド 沙耶",
+      "occupation": "メイド",
+      "given_name": "沙耶",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A164",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C165",
+      "art_id": "A165",
+      "display_name": "市場調査の分析員 エミル",
+      "occupation": "市場分析員",
+      "given_name": "エミル",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A165",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 1
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C166",
+      "art_id": "A166",
+      "display_name": "薬晶精製の魔女 ルナリア",
+      "occupation": "魔女",
+      "given_name": "ルナリア",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A166",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C167",
+      "art_id": "A167",
+      "display_name": "観測器の修繕士 ノエミ",
+      "occupation": "観測機器整備士",
+      "given_name": "ノエミ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A167",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C168",
+      "art_id": "A168",
+      "display_name": "夜勤のメイド ノクタ",
+      "occupation": "メイド",
+      "given_name": "ノクタ",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A168",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C169",
+      "art_id": "A169",
+      "display_name": "星晶窯の宝石職人 セラ",
+      "occupation": "宝石職人",
+      "given_name": "セラ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A169",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-REL",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 1
+      },
+      "join_reward": {
+        "icon": "res-REL",
+        "n": 1
+      }
+    },
+    {
+      "id": "C170",
+      "art_id": "A170",
+      "display_name": "撮影灯の整備士 イリア",
+      "occupation": "撮影機材技師",
+      "given_name": "イリア",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A170",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C171",
+      "art_id": "A171",
+      "display_name": "魔導薬草園の薬師 ユフィ",
+      "occupation": "薬師",
+      "given_name": "ユフィ",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A171",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C172",
+      "art_id": "A172",
+      "display_name": "薬材再生工房の主任 アレシア",
+      "occupation": "薬材再生工房主任",
+      "given_name": "アレシア",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A172",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 3
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C173",
+      "art_id": "A173",
+      "display_name": "共同館連合の家政長 結乃",
+      "occupation": "家政婦",
+      "given_name": "結乃",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A173",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 3
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C174",
+      "art_id": "A174",
+      "display_name": "晶材の錬金術師 ネリス",
+      "occupation": "錬金術師",
+      "given_name": "ネリス",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A174",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 3
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C175",
+      "art_id": "A175",
+      "display_name": "商業記録の編纂士 文乃",
+      "occupation": "商業資料編纂士",
+      "given_name": "文乃",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A175",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 3
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "multiplier",
+        "refs": [
+          "attr-wisdom"
+        ],
+        "per": 3,
+        "cap": 9
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C176",
+      "art_id": "A176",
+      "display_name": "港湾護衛の騎士 ネリナ",
+      "occupation": "女騎士",
+      "given_name": "ネリナ",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A176",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 1
+      },
+      "join_reward": {
+        "icon": "res-MANA",
+        "n": 1
+      }
+    },
+    {
+      "id": "C177",
+      "art_id": "A177",
+      "display_name": "晶材輸送網の補給長 フィオナ",
+      "occupation": "晶材輸送補給長",
+      "given_name": "フィオナ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A177",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C178",
+      "art_id": "A178",
+      "display_name": "夜灯の錬金術師 リゼル",
+      "occupation": "錬金術師",
+      "given_name": "リゼル",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A178",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 3
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-REL",
+      "production": [
+        {
+          "icon": "res-MANA",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 1
+      },
+      "join_reward": {
+        "icon": "wild-rainbow",
+        "n": 1
+      }
+    },
+    {
+      "id": "C179",
+      "art_id": "A179",
+      "display_name": "遺跡の調査研究員 由良",
+      "occupation": "遺跡研究員",
+      "given_name": "由良",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A179",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C180",
+      "art_id": "A180",
+      "display_name": "事業財団の秘書 ヴェラーナ",
+      "occupation": "秘書",
+      "given_name": "ヴェラーナ",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A180",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 1
+      },
+      "join_reward": {
+        "icon": "res-MAT",
+        "n": 1
+      }
+    },
+    {
+      "id": "C181",
+      "art_id": "A181",
+      "display_name": "幻影記録の研究者 美夜",
+      "occupation": "幻影研究員",
+      "given_name": "美夜",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A181",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C182",
+      "art_id": "A182",
+      "display_name": "星晶宿場の探査主任 ルセラ",
+      "occupation": "宿場探査主任",
+      "given_name": "ルセラ",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A182",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-REN",
+          "n": 1
+        },
+        {
+          "icon": "res-REL",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 4
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C183",
+      "art_id": "A183",
+      "display_name": "治癒術研究所の主任 アナベル",
+      "occupation": "治癒術研究主任",
+      "given_name": "アナベル",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A183",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        },
+        {
+          "icon": "res-REL",
+          "n": 2
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 3
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 3
+      },
+      "join_reward": {
+        "icon": "res-KNOW",
+        "n": 1
+      }
+    },
+    {
+      "id": "C184",
+      "art_id": "A184",
+      "display_name": "地域防災の救命士 イリナ",
+      "occupation": "救急救命士",
+      "given_name": "イリナ",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A184",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 2
+      },
+      "join_reward": {
+        "icon": "person-ace",
+        "n": 1
+      }
+    },
+    {
+      "id": "C185",
+      "art_id": "A185",
+      "display_name": "時計祭の踊り子 カノン",
+      "occupation": "踊り子",
+      "given_name": "カノン",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A185",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 6
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C186",
+      "art_id": "A186",
+      "display_name": "訪問看護の責任者 エリサ",
+      "occupation": "看護師",
+      "given_name": "エリサ",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A186",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 2
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "multiplier",
+        "refs": [
+          "attr-devotion"
+        ],
+        "per": 3,
+        "cap": 8
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C187",
+      "art_id": "A187",
+      "display_name": "環都放送の歌姫 晴乃",
+      "occupation": "歌姫",
+      "given_name": "晴乃",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A187",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 3
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [
+        {
+          "icon": "res-REN",
+          "n": 3
+        }
+      ],
+      "variable_production": null,
+      "score": null,
+      "join_reward": null
+    },
+    {
+      "id": "C188",
+      "art_id": "A188",
+      "display_name": "古文書修復の聖女 アリーナ",
+      "occupation": "聖女",
+      "given_name": "アリーナ",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A188",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REL",
+      "production": [
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 2
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C189",
+      "art_id": "A189",
+      "display_name": "環都防災予報の総監 オルティア",
+      "occupation": "防災予報事業総監",
+      "given_name": "オルティア",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A189",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 4
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 11
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C190",
+      "art_id": "A190",
+      "display_name": "舞台芸術研究会の座長 真琴",
+      "occupation": "舞台芸術研究座長",
+      "given_name": "真琴",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A190",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 3
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REL",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 10
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C191",
+      "art_id": "A191",
+      "display_name": "大魔導灯の主任設計士 レオナ",
+      "occupation": "魔導設備設計士",
+      "given_name": "レオナ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A191",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        },
+        {
+          "icon": "person-ace",
+          "n": 2
+        }
+      ],
+      "recycle": "res-REL",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "multiplier",
+        "refs": [
+          "attr-craft"
+        ],
+        "per": 4,
+        "cap": 26
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C192",
+      "art_id": "A192",
+      "display_name": "工房支援の財務総監 クラリス",
+      "occupation": "産業金融家",
+      "given_name": "クラリス",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A192",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 4
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "multiplier",
+        "refs": [
+          "attr-craft"
+        ],
+        "per": 4,
+        "cap": 28
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C193",
+      "art_id": "A193",
+      "display_name": "星晶聖殿の祭儀女王 ミレイア",
+      "occupation": "祭儀女王",
+      "given_name": "ミレイア",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A193",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-REL",
+          "n": 7
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "multiplier",
+        "refs": [
+          "attr-mystery"
+        ],
+        "per": 4,
+        "cap": 26
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C194",
+      "art_id": "A194",
+      "display_name": "中央市場再編の事業総監 柚葉",
+      "occupation": "中央市場事業総監",
+      "given_name": "柚葉",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A194",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 2
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 2
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 10
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C195",
+      "art_id": "A195",
+      "display_name": "古層鉄道の復元総監 クロエ",
+      "occupation": "歴史鉄道復元総監",
+      "given_name": "クロエ",
+      "attribute_icon": "attr-craft",
+      "portrait": {
+        "art_id": "A195",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 5
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "recycle": "res-REN",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "multiplier",
+        "refs": [
+          "person-ace"
+        ],
+        "per": 4,
+        "cap": 28
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C196",
+      "art_id": "A196",
+      "display_name": "学術院のメイド長 エレナ",
+      "occupation": "メイド",
+      "given_name": "エレナ",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A196",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 4
+        },
+        {
+          "icon": "res-REL",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "multiplier",
+        "refs": [
+          "attr-devotion"
+        ],
+        "per": 4,
+        "cap": 28
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C197",
+      "art_id": "A197",
+      "display_name": "星晶遺跡の女探偵 ミュラ",
+      "occupation": "探偵",
+      "given_name": "ミュラ",
+      "attribute_icon": "attr-wisdom",
+      "portrait": {
+        "art_id": "A197",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        },
+        {
+          "icon": "res-REL",
+          "n": 2
+        },
+        {
+          "icon": "wild-rainbow",
+          "n": 1
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 12
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C198",
+      "art_id": "A198",
+      "display_name": "古代星都の秘術継承姫 珠紀",
+      "occupation": "秘術継承者",
+      "given_name": "珠紀",
+      "attribute_icon": "attr-mystery",
+      "portrait": {
+        "art_id": "A198",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-REL",
+          "n": 7
+        }
+      ],
+      "recycle": "res-KNOW",
+      "production": [],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 14
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C199",
+      "art_id": "A199",
+      "display_name": "魔導具展示会の企画者 オリヴィア",
+      "occupation": "展示企画者",
+      "given_name": "オリヴィア",
+      "attribute_icon": "attr-society",
+      "portrait": {
+        "art_id": "A199",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 5
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 1
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MAT",
+      "production": [
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 7
+      },
+      "join_reward": null
+    },
+    {
+      "id": "C200",
+      "art_id": "A200",
+      "display_name": "共同館の製菓工房長 優奈",
+      "occupation": "菓子職人",
+      "given_name": "優奈",
+      "attribute_icon": "attr-devotion",
+      "portrait": {
+        "art_id": "A200",
+        "status": "pending_asset"
+      },
+      "cost": [
+        {
+          "icon": "res-MAT",
+          "n": 3
+        },
+        {
+          "icon": "res-MANA",
+          "n": 1
+        },
+        {
+          "icon": "res-KNOW",
+          "n": 2
+        },
+        {
+          "icon": "res-REN",
+          "n": 1
+        }
+      ],
+      "recycle": "res-MANA",
+      "production": [
+        {
+          "icon": "res-MAT",
+          "n": 1
+        }
+      ],
+      "variable_production": null,
+      "score": {
+        "type": "fixed",
+        "points": 6
+      },
+      "join_reward": null
+    }
+  ]
+}
