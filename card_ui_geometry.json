@@ -1,0 +1,53 @@
+{
+  "version": "0.8",
+  "status": "prototype_unvalidated_physical",
+  "card_mm": {
+    "width": 63,
+    "height": 88
+  },
+  "safe_mm": {
+    "left": 3,
+    "right": 3,
+    "bottom": 3
+  },
+  "gap_mm": 1,
+  "zones": [
+    {
+      "id": "score",
+      "x": 3,
+      "width": 19
+    },
+    {
+      "id": "production",
+      "x": 23,
+      "width": 21
+    },
+    {
+      "id": "attribute",
+      "x": 45,
+      "width": 5
+    },
+    {
+      "id": "portrait",
+      "x": 51,
+      "width": 9
+    }
+  ],
+  "variants": [
+    {
+      "pitch": 10,
+      "content_y": 3,
+      "content_height": 6,
+      "portrait_diameter": 6,
+      "two_row_glyph": 2.6
+    },
+    {
+      "pitch": 12,
+      "content_y": 3,
+      "content_height": 8,
+      "portrait_diameter": 8,
+      "two_row_glyph": 3.4
+    }
+  ],
+  "preferred_pitch_mm": 12
+}

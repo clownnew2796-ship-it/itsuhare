@@ -1,0 +1,172 @@
+{
+  "version": "1.1",
+  "status": "candidate",
+  "resourceNames": "legacy IDs retained; candidate names not adopted",
+  "attributeColors": "proposed only",
+  "items": [
+    {
+      "id": "res-MAT",
+      "kind": "resource",
+      "color": "white",
+      "bg": "#F2EFE6",
+      "ink": "#262A2E",
+      "name": "物資／資材"
+    },
+    {
+      "id": "res-MANA",
+      "kind": "resource",
+      "color": "black",
+      "bg": "#292D35",
+      "ink": "#FFFFFF",
+      "name": "魔力"
+    },
+    {
+      "id": "res-KNOW",
+      "kind": "resource",
+      "color": "green",
+      "bg": "#24744E",
+      "ink": "#FFFFFF",
+      "name": "知識"
+    },
+    {
+      "id": "res-REN",
+      "kind": "resource",
+      "color": "yellow",
+      "bg": "#E3B53D",
+      "ink": "#30250B",
+      "name": "名声（資金案）"
+    },
+    {
+      "id": "res-REL",
+      "kind": "resource",
+      "color": "blue",
+      "bg": "#285E9B",
+      "ink": "#FFFFFF",
+      "name": "秘宝（影響力案）"
+    },
+    {
+      "id": "attr-industry",
+      "kind": "attribute",
+      "color": "white",
+      "bg": "#F2EFE6",
+      "ink": "#262A2E",
+      "name": "産業"
+    },
+    {
+      "id": "attr-magic",
+      "kind": "attribute",
+      "color": "black",
+      "bg": "#292D35",
+      "ink": "#FFFFFF",
+      "name": "魔導"
+    },
+    {
+      "id": "attr-social",
+      "kind": "attribute",
+      "color": "green",
+      "bg": "#24744E",
+      "ink": "#FFFFFF",
+      "name": "社会"
+    },
+    {
+      "id": "attr-economy",
+      "kind": "attribute",
+      "color": "yellow",
+      "bg": "#E3B53D",
+      "ink": "#30250B",
+      "name": "経済"
+    },
+    {
+      "id": "attr-academia",
+      "kind": "attribute",
+      "color": "blue",
+      "bg": "#285E9B",
+      "ink": "#FFFFFF",
+      "name": "学術"
+    },
+    {
+      "id": "person-patron",
+      "kind": "person",
+      "color": "gold",
+      "bg": "#C8A15F",
+      "ink": "#30250B",
+      "name": "パトロン"
+    },
+    {
+      "id": "person-ace",
+      "kind": "person",
+      "color": "steel",
+      "bg": "#B1C6DC",
+      "ink": "#223A54",
+      "name": "エース"
+    }
+  ],
+  "contrastChecks": [
+    {
+      "id": "res-MAT",
+      "contrast": 12.57
+    },
+    {
+      "id": "res-MANA",
+      "contrast": 13.81
+    },
+    {
+      "id": "res-KNOW",
+      "contrast": 5.7
+    },
+    {
+      "id": "res-REN",
+      "contrast": 7.84
+    },
+    {
+      "id": "res-REL",
+      "contrast": 6.64
+    },
+    {
+      "id": "attr-industry",
+      "contrast": 12.57
+    },
+    {
+      "id": "attr-magic",
+      "contrast": 13.81
+    },
+    {
+      "id": "attr-social",
+      "contrast": 5.7
+    },
+    {
+      "id": "attr-economy",
+      "contrast": 7.84
+    },
+    {
+      "id": "attr-academia",
+      "contrast": 6.64
+    },
+    {
+      "id": "person-patron",
+      "contrast": 6.25
+    },
+    {
+      "id": "person-ace",
+      "contrast": 6.65
+    }
+  ],
+  "nominalStrokeMM": [
+    {
+      "size": 9,
+      "stroke": 0.6749999999999999
+    },
+    {
+      "size": 5,
+      "stroke": 0.375
+    },
+    {
+      "size": 3.4,
+      "stroke": 0.255
+    },
+    {
+      "size": 2.6,
+      "stroke": 0.19500000000000003
+    }
+  ]
+}
