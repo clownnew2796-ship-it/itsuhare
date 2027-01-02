@@ -1,0 +1,308 @@
+{
+  "ref": "eeace423fce41b099e2749d549d113ea1d240959",
+  "seeds": [
+    783000,
+    783001,
+    783002,
+    783003,
+    783004,
+    783005,
+    783006,
+    783007,
+    783008,
+    783009,
+    783010,
+    783011
+  ],
+  "checks": [
+    "join reward once",
+    "preview isolated",
+    "no repeat",
+    "scrap no reward",
+    "merit multiplier",
+    "merit cap",
+    "attribute self counts",
+    "dynamic production snapshot",
+    "later snapshot updates",
+    "full mask optimal",
+    "default target stable",
+    "priority favors later production",
+    "equal choice patron",
+    "balance choice ace",
+    "separate multiplier",
+    "choice follows marginal score",
+    "capped multiplier chooses other",
+    "join token once",
+    "no token repeat",
+    "scrap grants no token",
+    "token preview isolated",
+    "award tie",
+    "award zero",
+    "threshold3 blocks two",
+    "threshold1 white patron",
+    "black ace",
+    "cap2 blocks third",
+    "cap5 permits third",
+    "green gives one",
+    "yellow patron blue ace",
+    "special paid once",
+    "spend removes base point",
+    "spend preview isolated",
+    "wild or ace cannot pay patron",
+    "later token completes",
+    "no repeat payment",
+    "spending reduces multiplier",
+    "two tokens atomic shortage",
+    "two tokens exact payment",
+    "no double spending two",
+    "two tokens removes ten points before new card",
+    "two ace payment"
+  ],
+  "auditChanges": {
+    "MIX15": [],
+    "SHIHO15": [
+      {
+        "id": "C102",
+        "before": 0,
+        "after": 2
+      }
+    ],
+    "ZELDA15": [
+      {
+        "id": "C149",
+        "before": 12,
+        "after": 14
+      }
+    ],
+    "BOTH15": [
+      {
+        "id": "C102",
+        "before": 0,
+        "after": 2
+      },
+      {
+        "id": "C149",
+        "before": 12,
+        "after": 14
+      }
+    ]
+  },
+  "summary": [
+    {
+      "profile": "MIX15",
+      "mode": 7,
+      "n": 36,
+      "seats": 72,
+      "avg": 59.833333333333336,
+      "selfAvg": 58.708333333333336,
+      "max": 91,
+      "spend": 0.3888888888888889,
+      "joined": 11.055555555555555,
+      "r1two": 0.8333333333333334,
+      "absMargin": 11.944444444444445,
+      "usage": {
+        "C102": {
+          "picked": 12,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C149": {
+          "picked": 6,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        }
+      }
+    },
+    {
+      "profile": "MIX15",
+      "mode": 10,
+      "n": 36,
+      "seats": 72,
+      "avg": 73.88888888888889,
+      "selfAvg": 76,
+      "max": 108,
+      "spend": 0.5694444444444444,
+      "joined": 12.63888888888889,
+      "r1two": 0.9583333333333334,
+      "absMargin": 12.5,
+      "usage": {
+        "C102": {
+          "picked": 9,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C149": {
+          "picked": 7,
+          "kept": 4,
+          "joined": 4,
+          "spent": 8
+        }
+      }
+    },
+    {
+      "profile": "SHIHO15",
+      "mode": 7,
+      "n": 36,
+      "seats": 72,
+      "avg": 59.638888888888886,
+      "selfAvg": 58.708333333333336,
+      "max": 91,
+      "spend": 0.4305555555555556,
+      "joined": 11.097222222222221,
+      "r1two": 0.8333333333333334,
+      "absMargin": 12.222222222222221,
+      "usage": {
+        "C102": {
+          "picked": 12,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C149": {
+          "picked": 6,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        }
+      }
+    },
+    {
+      "profile": "SHIHO15",
+      "mode": 10,
+      "n": 36,
+      "seats": 72,
+      "avg": 73.81944444444444,
+      "selfAvg": 75.5,
+      "max": 108,
+      "spend": 0.5833333333333334,
+      "joined": 12.555555555555555,
+      "r1two": 0.9583333333333334,
+      "absMargin": 12.805555555555555,
+      "usage": {
+        "C102": {
+          "picked": 11,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C149": {
+          "picked": 7,
+          "kept": 3,
+          "joined": 3,
+          "spent": 6
+        }
+      }
+    },
+    {
+      "profile": "ZELDA15",
+      "mode": 7,
+      "n": 36,
+      "seats": 72,
+      "avg": 59.84722222222222,
+      "selfAvg": 59.291666666666664,
+      "max": 91,
+      "spend": 0.4166666666666667,
+      "joined": 11.11111111111111,
+      "r1two": 0.8333333333333334,
+      "absMargin": 12.194444444444445,
+      "usage": {
+        "C102": {
+          "picked": 12,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C149": {
+          "picked": 6,
+          "kept": 2,
+          "joined": 1,
+          "spent": 2
+        }
+      }
+    },
+    {
+      "profile": "ZELDA15",
+      "mode": 10,
+      "n": 36,
+      "seats": 72,
+      "avg": 73.95833333333333,
+      "selfAvg": 76.08333333333333,
+      "max": 108,
+      "spend": 0.5416666666666666,
+      "joined": 12.666666666666666,
+      "r1two": 0.9583333333333334,
+      "absMargin": 12.63888888888889,
+      "usage": {
+        "C102": {
+          "picked": 9,
+          "kept": 0,
+          "joined": 0,
+          "spent": 0
+        },
+        "C149": {
+          "picked": 7,
+          "kept": 3,
+          "joined": 3,
+          "spent": 6
+        }
+      }
+    },
+    {
+      "profile": "BOTH15",
+      "mode": 7,
+      "n": 36,
+      "seats": 72,
+      "avg": 59.84722222222222,
+      "selfAvg": 59.291666666666664,
+      "max": 91,
+      "spend": 0.4861111111111111,
+      "joined": 11.11111111111111,
+      "r1two": 0.8333333333333334,
+      "absMargin": 12.194444444444445,
+      "usage": {
+        "C102": {
+          "picked": 12,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C149": {
+          "picked": 6,
+          "kept": 2,
+          "joined": 2,
+          "spent": 4
+        }
+      }
+    },
+    {
+      "profile": "BOTH15",
+      "mode": 10,
+      "n": 36,
+      "seats": 72,
+      "avg": 73.90277777777777,
+      "selfAvg": 75.58333333333333,
+      "max": 108,
+      "spend": 0.5833333333333334,
+      "joined": 12.583333333333334,
+      "r1two": 0.9583333333333334,
+      "absMargin": 12.972222222222221,
+      "usage": {
+        "C102": {
+          "picked": 11,
+          "kept": 2,
+          "joined": 2,
+          "spent": 2
+        },
+        "C149": {
+          "picked": 7,
+          "kept": 3,
+          "joined": 3,
+          "spent": 6
+        }
+      }
+    }
+  ]
+}
